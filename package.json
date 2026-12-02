@@ -1,0 +1,19 @@
+{
+  "name": "yutinghao-finance-daily",
+  "version": "1.0.0",
+  "private": true,
+  "description": "財經皓角 × 每日股市快報（支援 GitHub Actions 每日自動更新與 GitHub Pages 託管）",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "update:daily": "node scripts/update_daily.mjs",
+    "update:dry-run": "node scripts/update_daily.mjs --dry-run",
+    "build:data": "node scripts/build_site_data.mjs",
+    "check": "node --check scripts/update_daily.mjs && node --check scripts/build_site_data.mjs && node --check data/site_data.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.2.0"
+  }
+}

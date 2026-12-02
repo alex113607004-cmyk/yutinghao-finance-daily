@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-color-convention="tw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var storedScheme = localStorage.getItem("color-scheme");
+        if (storedScheme === "light" || storedScheme === "dark") {
+          document.querySelector('meta[name="color-scheme"]').content = storedScheme;
+        }
+        var storedConv = localStorage.getItem("market-color-convention");
+        if (storedConv === "tw" || storedConv === "us") {
+          document.documentElement.dataset.colorConvention = storedConv;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <title>財經皓角 × 每日股市快報</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23163a5f'/%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='none' stroke='%23e2b86d' stroke-width='2.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-weight='700' font-family='serif' fill='%23ffffff'%3E%E7%9A%93%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="結合游庭皓的財經皓角最新影片重點、台美股行情儀表板、總經匯市指標與當日重點財經新聞的繁體中文每日股市快報。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="data/site_data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <!-- Compact Single-Row Sticky Utility Bar (content-first-noise-reduction) -->
+  <header class="top-bar" aria-label="頂部工具列">
+    <div class="top-bar__inner container">
+      <div class="top-bar__brand">
+        <a href="#top" class="brand-mini" aria-label="回到頁面頂部">
+          <span class="brand-mini__mark" aria-hidden="true">皓</span>
+          <span class="brand-mini__text">財經皓角 × 每日股市快報</span>
+        </a>
+        <nav class="top-nav" aria-label="章節快速導覽">
+          <a href="#section-youtube">皓角快報</a>
+          <a href="#section-markets">盤勢行情</a>
+          <a href="#section-news">財經新聞</a>
+        </nav>
+      </div>
+
+      <div class="top-bar__controls">
+        <button
+          type="button"
+          id="btn-color-convention"
+          class="control-btn"
+          aria-pressed="false"
+          title="切換台股紅漲綠跌 / 國際綠漲紅跌配色"
+        >
+          <span class="conv-dots" aria-hidden="true">
+            <span class="conv-dot conv-dot--up">▲</span>
+            <span class="conv-dot conv-dot--down">▼</span>
+          </span>
+          <span class="control-btn__label" id="label-color-convention">紅漲綠跌</span>
+        </button>
+
+        <button
+          type="button"
+          id="btn-theme-toggle"
+          class="control-btn control-btn--theme"
+          title="切換淺色日報 / 深色看盤主題"
+        >
+          <span class="theme-option theme-option--to-dark">
+            <span aria-hidden="true">☾</span>
+            <span class="control-btn__label">深色看盤</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <span aria-hidden="true">☀</span>
+            <span class="control-btn__label">淺色日報</span>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="control-btn control-btn--icon"
+          popovertarget="data-notes-popover"
+          aria-label="查看資料基準時間與說明"
+          title="資料基準與說明"
+        >
+          <span aria-hidden="true">i</span>
+          <span class="control-btn__label control-btn__label--desktop">基準說明</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Native Popover for Secondary Data Verification Notes -->
+  <aside id="data-notes-popover" popover class="info-popover" aria-labelledby="popover-title">
+    <div class="info-popover__header">
+      <h2 id="popover-title">資料基準與更新說明</h2>
+      <button type="button" class="popover-close" popovertarget="data-notes-popover" popovertargetaction="hide" aria-label="關閉說明">✕</button>
+    </div>
+    <div id="popover-body" class="info-popover__body">
+      <p>載入資料說明中…</p>
+    </div>
+  </aside>
+
+  <!-- Editorial Masthead & Market Ticker Strip -->
+  <div id="top" class="masthead-wrap">
+    <div class="container">
+      <div class="masthead">
+        <div class="masthead__meta-row">
+          <span class="edition-tag">DAILY FINANCIAL BRIEFING · 每日財經晨報</span>
+          <div class="masthead__dates" id="masthead-dates">
+            <span class="meta-chip" id="as-of-date">基準日載入中…</span>
+            <span class="meta-chip meta-chip--muted" id="last-updated">最後更新：—</span>
+          </div>
+        </div>
+
+        <div class="masthead__title-row">
+          <h1 class="masthead__title">財經皓角 <span class="masthead__amp" aria-hidden="true">×</span> 每日股市快報</h1>
+          <p class="masthead__subtitle">游庭皓 24 小時影音解讀、台美股焦點行情、總經匯市脈動與精選財經要聞</p>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable Market Ticker Strip -->
+      <section class="ticker-section" aria-label="全球重點市場行情條">
+        <div class="ticker-strip scroller" id="ticker-strip" tabindex="0" role="region" aria-label="主要指數與匯率行情">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <main id="main-content" class="main-content container">
+    <!-- Fallback Error Banner if data/site_data.js failed to load -->
+    <div id="data-error-banner" class="error-banner" hidden role="alert">
+      <h2>無法載入快報資料</h2>
+      <p>請確認 <code>data/site_data.js</code> 檔案存在於專案目錄中，並重新整理頁面。</p>
+    </div>
+
+    <!-- Section 1: Hero Feature — 游庭皓的財經皓角 -->
+    <section id="section-youtube" class="section section--hero" aria-labelledby="heading-youtube">
+      <div class="section-header">
+        <div class="section-header__left">
+          <span class="section-kicker">FEATURED BRIEF · 主焦點追蹤</span>
+          <h2 id="heading-youtube" class="section-title">游庭皓的財經皓角 — 過去 24 小時最新影片摘要</h2>
+        </div>
+        <div class="section-header__right" id="youtube-window-badge"></div>
+      </div>
+
+      <div id="youtube-root" class="youtube-root">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+    </section>
+
+    <!-- Section 2: Daily Market Pulse & Interactive Market Dashboard -->
+    <section id="section-markets" class="section" aria-labelledby="heading-markets">
+      <div class="section-header">
+        <div class="section-header__left">
+          <span class="section-kicker">MARKET PULSE &amp; DASHBOARD · 盤勢與行情</span>
+          <h2 id="heading-markets" class="section-title">當日盤勢總評 &amp; 股市行情儀表板</h2>
+        </div>
+        <div class="section-header__right">
+          <span class="legend-inline" id="color-convention-note">目前配色：台股慣例（紅漲綠跌）</span>
+        </div>
+      </div>
+
+      <!-- Market Pulse Summary Lead Box -->
+      <article class="pulse-card" aria-labelledby="pulse-heading">
+        <div class="pulse-card__eyebrow">
+          <h3 id="pulse-heading">當日盤勢總評</h3>
+          <span class="pulse-card__tag" id="pulse-date-tag"></span>
+        </div>
+        <p id="market-pulse-text" class="pulse-card__text"></p>
+      </article>
+
+      <!-- Accessible Tabs Interface (modern-web-guidance: tabs) -->
+      <div class="tabs" id="market-tabs">
+        <div
+          class="tablist scroller"
+          role="tablist"
+          focusgroup="tablist nomemory"
+          aria-label="市場行情分類頁籤"
+        >
+          <button
+            type="button"
+            role="tab"
+            id="tab-tw"
+            class="tab-btn"
+            aria-selected="true"
+            focusgroupstart
+            data-panel="panel-tw"
+          >
+            <span>台股焦點</span>
+            <span class="tab-badge" id="tab-badge-tw"></span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-us"
+            class="tab-btn"
+            aria-selected="false"
+            data-panel="panel-us"
+          >
+            <span>美股行情</span>
+            <span class="tab-badge" id="tab-badge-us"></span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-macro"
+            class="tab-btn"
+            aria-selected="false"
+            data-panel="panel-macro"
+          >
+            <span>匯市與原物料</span>
+            <span class="tab-badge" id="tab-badge-macro"></span>
+          </button>
+        </div>
+
+        <!-- Panels share a single grid cell so hidden="until-found" adds zero gaps -->
+        <div class="tabpanels-stack">
+          <div id="panel-tw" role="tabpanel" aria-labelledby="tab-tw" class="tabpanel" tabindex="0">
+            <div class="tabpanel__body" id="panel-tw-body"></div>
+          </div>
+
+          <div id="panel-us" role="tabpanel" aria-labelledby="tab-us" class="tabpanel" hidden="until-found">
+            <div class="tabpanel__body" id="panel-us-body"></div>
+          </div>
+
+          <div id="panel-macro" role="tabpanel" aria-labelledby="tab-macro" class="tabpanel" hidden="until-found">
+            <div class="tabpanel__body" id="panel-macro-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Daily Financial News Feed -->
+    <section id="section-news" class="section" aria-labelledby="heading-news">
+      <div class="section-header">
+        <div class="section-header__left">
+          <span class="section-kicker">CURATED WIRE · 重點財經要聞</span>
+          <h2 id="heading-news" class="section-title">當日財經重點新聞流</h2>
+        </div>
+        <div class="section-header__right">
+          <span class="news-count" id="news-count" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="news-toolbar" role="search" aria-label="篩選與搜尋財經新聞">
+        <div class="news-search">
+          <label for="news-search-input" class="visually-hidden">搜尋新聞標題、摘要或來源關鍵字</label>
+          <span class="news-search__icon" aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="news-search-input"
+            class="news-search__input"
+            placeholder="搜尋關鍵字（如：台積電、AI、Fed、PMI、聯發科…）"
+            autocomplete="off"
+          >
+          <button type="button" id="news-search-clear" class="news-search__clear" hidden aria-label="清除搜尋字詞">✕</button>
+        </div>
+
+        <div class="news-filters-row">
+          <div class="filter-group" role="group" aria-label="依新聞分類篩選" id="news-category-filters"></div>
+          <div class="filter-group filter-group--sentiment" role="group" aria-label="依市場偏向篩選" id="news-sentiment-filters">
+            <button type="button" class="filter-pill filter-pill--subtle" data-sentiment="全部" aria-pressed="true">全部偏向</button>
+            <button type="button" class="filter-pill filter-pill--subtle" data-sentiment="偏多" aria-pressed="false">偏多</button>
+            <button type="button" class="filter-pill filter-pill--subtle" data-sentiment="中性" aria-pressed="false">中性</button>
+            <button type="button" class="filter-pill filter-pill--subtle" data-sentiment="偏空" aria-pressed="false">偏空</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="news-grid" class="news-grid"></div>
+      <div id="news-empty" class="empty-state" hidden>
+        <p>找不到符合篩選條件的財經新聞。</p>
+        <button type="button" id="btn-reset-news" class="btn-secondary">重設所有篩選條件</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer & Disclaimer -->
+  <footer class="site-footer" aria-label="免責聲明與資料來源">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-disclaimer">
+          <h2 class="footer-heading">免責聲明</h2>
+          <p id="footer-disclaimer-text">本頁面所有數據、影音重點摘要與財經新聞均整理自公開資訊與媒體報導，僅供財經資訊學習與市場動態參考，絕不構成任何形式之投資建議或買賣依據。投資人應審慎評估自身風險承受能力，並以各交易所及官方最新公告為準。</p>
+        </div>
+        <div class="footer-provenance">
+          <h2 class="footer-heading">資料基準與來源時間戳</h2>
+          <dl class="provenance-list" id="footer-provenance-list"></dl>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>財經皓角 × 每日股市快報</span>
+        <span id="footer-generated-at"></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
