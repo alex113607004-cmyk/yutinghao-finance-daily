@@ -1,0 +1,122 @@
+name: 每日自動更新與部署財經日報
+
+on:
+  schedule:
+    # 每日台灣時間 09:30（UTC 01:30）自動更新游庭皓晨報與台美股行情
+    - cron: '30 1 * * *'
+    # 若希望平日盤後 15:30（UTC 07:30）也自動再更新一次，可取消下方註解：
+    # - cron: '30 7 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      skip_data_update:
+        description: '僅重新部署靜態網站（略過呼叫 Gemini 更新資料）'
+        type: boolean
+        default: false
+      model:
+        description: '使用的 Gemini 模型'
+        type: choice
+        default: 'gemini-4-hydrogen'
+        options:
+          - 'gemini-4-hydrogen'
+          - 'gemini-4-argon'
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: finance-daily-pages
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    name: 抓取游庭皓最新影片與台美股新聞
+    if: >-
+      github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && inputs.skip_data_update != true)
+    runs-on: ubuntu-latest
+    steps:
+      - name: 檢出程式碼
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 設定 Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 安裝依賴 (@google/genai)
+        run: npm install --no-audit --no-fund
+
+      - name: 檢查 GEMINI_API_KEY 是否已設定
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::尚未設定 GEMINI_API_KEY！請至 GitHub Repo Settings -> Secrets and variables -> Actions 新增 GEMINI_API_KEY。"
+            exit 1
+          fi
+
+      - name: 執行每日資料更新腳本
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ inputs.model || 'gemini-4-hydrogen' }}
+        run: node scripts/update_daily.mjs
+
+      - name: 驗證產出資料與語法
+        run: |
+          node --check data/site_data.js
+          node scripts/update_daily.mjs --dry-run
+
+      - name: 自動提交並推送最新資料
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/youtube_brief.json data/market_brief.json data/site_data.js
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            TODAY_CST=$(TZ='Asia/Taipei' date '+%Y-%m-%d %H:%M')
+            git commit -m "chore(data): daily finance briefing update (${TODAY_CST} CST)"
+            git push origin HEAD:main
+          fi
+
+  deploy-pages:
+    name: 部署至 GitHub Pages
+    needs: update-data
+    if: >-
+      always() &&
+      (needs.update-data.result == 'success' || needs.update-data.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 檢出最新程式碼（含剛更新的資料）
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 打包靜態網站至 _site
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html .nojekyll _site/
+          cp -r styles js data _site/
+
+      - name: 設定 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上傳 GitHub Pages 成品
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: 發布至 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
