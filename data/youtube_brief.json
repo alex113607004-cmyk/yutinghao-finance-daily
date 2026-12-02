@@ -1,0 +1,168 @@
+{
+  "channel": {
+    "name": "游庭皓的財經皓角",
+    "handle": "@yutinghaofinance",
+    "host": "游庭皓",
+    "program": "早晨財經速解讀",
+    "schedule": "每週一至週五 08:30–09:00（台股開盤前 30 分鐘固定直播）",
+    "channel_url": "https://www.youtube.com/@yutinghaofinance",
+    "streams_url": "https://www.youtube.com/@yutinghaofinance/streams",
+    "videos_url": "https://www.youtube.com/@yutinghaofinance/videos",
+    "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
+  },
+  "check_metadata": {
+    "reference_date": "2026-12-02",
+    "reference_weekday": "星期三",
+    "checked_at": "2026-12-02T20:38:00+08:00",
+    "window_start": "2026-12-01T20:38:00+08:00",
+    "window_end": "2026-12-02T20:38:00+08:00",
+    "date_verification_note": "已透過即時網路搜尋比對 YouTube @yutinghaofinance 直播清單、Apple Podcasts／SoundOn／KKBOX 單集上架紀錄，以及 2026/12/1 美股收盤與 2026/12/2 台股收盤報導，確認查詢基準日為 2026-12-02（星期三）。",
+    "tabs_checked": [
+      "YouTube 直播分頁 (@yutinghaofinance/streams)",
+      "YouTube 影片分頁 (@yutinghaofinance/videos)",
+      "Apple Podcasts 同步音頻清單 (id1473187214)",
+      "SoundOn / KKBOX 同步上架紀錄"
+    ]
+  },
+  "has_new_video_last_24h": true,
+  "status_summary": "過去 24 小時內確認有 1 支最新早晨財經直播更新（2026/12/2 星期三 08:30 開播），並已同步上架至各大 Podcast 平台。",
+  "latest_video": {
+    "title": "2026/12/2(三)巴菲特辭世老黃新起點?股神落幕AI盛世能否延續?【早晨財經速解讀】",
+    "short_title": "巴菲特辭世老黃新起點？股神落幕 AI 盛世能否延續？",
+    "type": "直播",
+    "type_en": "live_stream",
+    "published_date": "2026-12-02",
+    "published_time_cst": "2026-12-02T08:30:00+08:00",
+    "published_display": "2026/12/2（三）08:30 直播",
+    "duration": "約 32 分鐘",
+    "views_approx": "已上線（YouTube 直播存檔與 Podcast 同步上架）",
+    "youtube_url": "https://www.youtube.com/@yutinghaofinance/streams",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F2%28%E4%B8%89%29%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BE%AD%E4%B8%96%E8%80%81%E9%BB%83%E6%96%B0%E8%B5%B7%E9%BB%9E",
+    "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
+    "url_note": "受限於檢索環境回傳之網址跳轉機制，未能直接驗證單片 11 碼 Video ID；主連結導向頻道官方直播頁（該集置頂），另附 YouTube 精準標題搜尋與 Apple Podcasts 官方連結。",
+    "core_thesis": "波克夏宣布「股神」華倫·巴菲特於美國時間 12 月 1 日辭世（享耆壽 96 歲），象徵橫跨一甲子的價值投資時代落幕；同一時間，輝達執行長黃仁勳赴美眾院閉門聽證初步化解恐慌並於 GTC 宣布攜手 SpaceX 進軍太空 AI，帶動費半暴漲 4.71%。本集聚焦兩大世代符號交替下，AI 盛世能否抵禦高利率與高檔震盪而延續。",
+    "analysis_points": [
+      {
+        "id": 1,
+        "category": "投資典範交替",
+        "title": "股神巴菲特 96 歲辭世，波克夏平穩交棒象徵價值投資時代落幕",
+        "summary": "波克夏·海瑟威正式宣布華倫·巴菲特於美國時間 2026 年 12 月 1 日安詳辭世，享耆壽 96 歲。巴菲特掌舵波克夏長達 60 年、締造逾 1.1 兆美元商業帝國，並早於 2025 年底交棒執行長予 Greg Abel、2026 年 9 月交棒董事長予長子 Howard Buffett，公司治理與營運過渡平穩，同時履行捐出逾 99% 財富予慈善信託的承諾。",
+        "key_metrics": [
+          "享耆壽 96 歲（掌舵波克夏 60 年）",
+          "波克夏市值逾 1.1 兆美元",
+          "CEO Greg Abel／董事長 Howard Buffett 早已完成交棒"
+        ],
+        "sentiment": "中性"
+      },
+      {
+        "id": 2,
+        "category": "AI 產業焦點",
+        "title": "「老黃新起點」：國會閉門質詢止血，攜手 SpaceX 開拓太空 AI 算力",
+        "summary": "輝達執行長黃仁勳於美東 12/1 出席眾議院閉門聽證會，明確澄清未向中企洩漏機密亦非間諜，市場初步給予正面解讀，激勵輝達（NVDA）上漲 2.70% 收報 156.67 美元。同時輝達在華府 GTC 重磅宣布與 SpaceX 合作，計畫將專為外太空設計的 AI 運算平台送上軌道，為 AI 基礎建設打開全新敘事空間。",
+        "key_metrics": [
+          "NVDA 12/1 收 156.67 美元（+2.70%）",
+          "華府 GTC 宣布攜手 SpaceX 布局太空 AI",
+          "市場持續關注 12/3 參院銀行委員會公開聽證"
+        ],
+        "sentiment": "偏多"
+      },
+      {
+        "id": 3,
+        "category": "美股半導體",
+        "title": "晶片股迎近 30 年最強 12 月開局，費半單日飆漲 4.71%",
+        "summary": "在 11 月深度修正後，資金 12 月初強勢回流半導體板塊。12/1 費城半導體指數大漲 444.48 點（+4.71%）收 9,883.19 點，全球晶片股單日總市值激增逾 5,000 億美元；AMD 狂飆 8.40%、博通（AVGO）勁揚 5.41%、台積電 ADR 大漲 3.54% 收 378.32 美元，帶動標普 500 連三紅、那指站上 24,800 點。",
+        "key_metrics": [
+          "費半單日 +4.71%（9,883.19）",
+          "AMD +8.40%｜AVGO +5.41%｜TSM ADR +3.54%",
+          "全球晶片股單日市值大增逾 5,000 億美元"
+        ],
+        "sentiment": "偏多"
+      },
+      {
+        "id": 4,
+        "category": "台股盤勢對照",
+        "title": "AI 盛世能否延續？12/2 台股震盪 1,771 點印證高檔獲利了結壓力",
+        "summary": "儘管美股晶片股氣勢如虹，12/2 台股早盤一度狂飆逾 1,115 點衝上 42,655.36 點後卻遭遇沉重獲利與解套賣壓，盤中高低震盪高達 1,771 點，終場收跌 288.03 點報 41,252.01 點，形成「台積電一檔撐盤（+1.32%）、中小型與千金股重挫」的劇烈分歧，顯示 AI 盛世雖仍在延續，但高檔籌碼換手波動劇烈。",
+        "key_metrics": [
+          "12/2 加權指數高低震盪 1,771 點",
+          "台積電收 2,310 元（+1.32%）逆勢撐盤",
+          "櫃買指數重挫 2.06%、近 8 成個股收黑"
+        ],
+        "sentiment": "觀望偏謹慎"
+      },
+      {
+        "id": 5,
+        "category": "總經與債匯風險",
+        "title": "美國 11 月 ISM PMI 優於預期，10 年期美債殖利率突破 5% 關卡",
+        "summary": "美國 12/1 公布 11 月 ISM 製造業 PMI 為 55.4%（高於預期的 55.0%，連 11 個月擴張），搭配波斯灣油輪襲擊事件推升國際油價大漲逾 4%，強化市場對聯準會鷹派定價。10 年期美債殖利率單日大漲逾 12 個基點突破 5% 大關收報 5.082%，美元指數創 20 個月新高 104.73，高利率風險持續牽動科技股評價。",
+        "key_metrics": [
+          "美國 11 月 ISM 製造業 PMI 55.4%（連 11 月擴張）",
+          "10 年期美債殖利率突破 5% 報 5.082%",
+          "美元指數創 20 個月新高 104.73｜WTI 原油 +4.62%"
+        ],
+        "sentiment": "中性偏空"
+      }
+    ],
+    "key_data_and_perspectives": [
+      {
+        "label": "股神傳奇落幕",
+        "value": "巴菲特 96 歲辭世｜波克夏 60 年 1.1 兆美元帝國",
+        "context": "波克夏早於 2025–2026 年完成執行長與董事長交棒，市場致敬價值投資與複利哲學。"
+      },
+      {
+        "label": "半導體 12 月強勢開局",
+        "value": "費半 +4.71%｜AMD +8.40%｜TSM ADR +3.54%",
+        "context": "黃仁勳眾院閉門作證暫解恐慌並攜手 SpaceX 推太空 AI，全球晶片股單日市值增逾 5,000 億美元。"
+      },
+      {
+        "label": "債息與油價升溫警訊",
+        "value": "US10Y 5.082%｜DXY 104.73｜WTI +4.62%",
+        "context": "ISM 製造業 PMI 55.4% 展現韌性加上地緣衝突推高油價，無風險利率破 5% 考驗股市估值。"
+      },
+      {
+        "label": "台股大怒神籌碼換手",
+        "value": "盤中震幅 1,771 點｜台積電 +1.32% vs. 櫃買 -2.06%",
+        "context": "高檔解套與獲利了結賣壓湧現，資金高度集中龍頭權值與低軌衛星／機器人特定題材。"
+      }
+    ],
+    "investment_watchpoints": [
+      "追蹤美東 12/3（台灣時間 12/3 晚間 23:00）黃仁勳出席美國參議院銀行委員會公開聽證會的實質問答與出口管制風向。",
+      "嚴密盯緊 10 年期美債殖利率站上 5% 後的延續性，以及本週五（12/4）美國 11 月非農就業報告對聯準會 12 月利率決策的最終定錨。",
+      "面對台股高檔單日逾 1,700 點劇烈震盪，避開過度追高高本益比且籌碼鬆動的個股，留意具實質獲利護城河的核心半導體與低基期題材輪動。",
+      "關注波斯灣航運油輪遇襲對國際油價與通膨預期的連鎖效應，以及中國限制腿式機器人出口帶來的供應鏈重組機會。"
+    ],
+    "source_transparency": {
+      "has_full_transcript": false,
+      "scope_label": "官方節目中繼資料＋當日對應公開財經報導查證（未取得完整逐字稿）",
+      "explanation": "本摘要已核實 YouTube《游庭皓的財經皓角》(@yutinghaofinance) 與 Apple Podcasts／SoundOn／KKBOX 公開索引之 2026/12/2 單集標題、播出日期時段（08:30）與約 32 分鐘時長。因未取得完整逐字稿，分析內容係緊扣本集標題主軸（巴菲特辭世、黃仁勳國會與太空 AI 新局、AI 盛世能否延續），結合 2026/12/1–12/2 公開財經新聞與收盤數據整理而成，不捏造未經查證的主持人逐字原話。",
+      "sources_referenced": [
+        "YouTube《游庭皓的財經皓角》(@yutinghaofinance) 2026/12/2 直播索引",
+        "Apple Podcasts / SoundOn / KKBOX《游庭皓的財經皓角》2026/12/2 單集資訊",
+        "Berkshire Hathaway、商業周刊、天下雜誌、玉山證券（巴菲特辭世與波克夏接班資訊）",
+        "聯合新聞網、鉅亨網、群益期貨、PR Newswire（12/1 美股收盤、ISM PMI、美債破 5% 與 12/2 台股盤後報導）"
+      ]
+    }
+  },
+  "recent_episodes_reference": [
+    {
+      "date": "2026-12-01",
+      "weekday": "星期二",
+      "within_24h": false,
+      "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會AI能翻身?【早晨財經速解讀】",
+      "type": "直播",
+      "views_approx": "約 6.6 萬次以上",
+      "youtube_url": "https://www.youtube.com/@yutinghaofinance/streams",
+      "brief_recap": "解讀 11/30 美股止跌反彈、12 月歷史上漲機率與年底作帳行情，並前瞻黃仁勳本週赴美國國會聽證對 AI 板塊的影響（前一個交易日更新，超出過去 24 小時區間，供脈絡參考）。"
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "星期一",
+      "within_24h": false,
+      "title": "2026/11/30(一)台韓國家隊大護盤誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
+      "type": "直播",
+      "views_approx": "約 26.2 萬次",
+      "youtube_url": "https://www.youtube.com/@yutinghaofinance/streams",
+      "brief_recap": "剖析外資大舉提款亞股之際，台灣與韓國國家隊進場護盤能否抗衡外資賣壓，並檢視市場恐慌情緒退潮與波段低點浮現訊號（非過去 24 小時更新，供前情參考）。"
+    }
+  ]
+}
