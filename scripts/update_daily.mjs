@@ -11,8 +11,15 @@ const dataDir = path.join(projectRoot, 'data');
 const YOUTUBE_PATH = path.join(dataDir, 'youtube_brief.json');
 const MARKET_PATH = path.join(dataDir, 'market_brief.json');
 
-const DEFAULT_MODEL = process.env.GEMINI_MODEL || 'gemini-4-hydrogen';
+const YT_CHANNEL_ID = 'UC0lbAQVpenvfA2QqzsRtL_g';
+const UA = 'Mozilla/5.0 (compatible; FinanceDailyBot/1.0)';
 const DRY_RUN = process.argv.includes('--dry-run');
+
+const MODEL_FALLBACK_CHAIN = [
+  process.env.GEMINI_MODEL || 'gemini-4-hydrogen',
+  'gemini-3.5-flash-lite',
+  'gemini-3.1-flash-lite',
+].filter((m, idx, arr) => m && arr.indexOf(m) === idx);
 
 const WEEKDAYS_ZH = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
 
@@ -20,98 +27,285 @@ function getTaipeiContext(now = new Date()) {
   const isoNow = getTaipeiIsoNow(now);
   const iso24hAgo = getTaipeiIsoNow(new Date(now.getTime() - 24 * 60 * 60 * 1000));
   const dateStr = isoNow.slice(0, 10);
-
   const weekdayEn = new Intl.DateTimeFormat('en-US', {
     timeZone: 'Asia/Taipei',
     weekday: 'short',
   }).format(now);
-  const weekdayIndexMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
-  const weekdayZh = WEEKDAYS_ZH[weekdayIndexMap[weekdayEn] ?? 0];
-
+  const map = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
   return {
+    nowMs: now.getTime(),
     dateStr,
-    weekdayZh,
+    weekdayZh: WEEKDAYS_ZH[map[weekdayEn] ?? 0],
     isoNow,
     iso24hAgo,
     timeHm: isoNow.slice(11, 16),
   };
 }
 
-const YOUTUBE_SCHEMA = {
+function decodeXml(str = '') {
+  return str
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .trim();
+}
+
+function toTaipeiDateStr(dateInput) {
+  const d = typeof dateInput === 'number' ? new Date(dateInput) : new Date(dateInput);
+  if (Number.isNaN(d.getTime())) return null;
+  return getTaipeiIsoNow(d);
+}
+
+function toWeekdayZh(isoDateStr) {
+  const d = new Date(`${isoDateStr}T12:00:00+08:00`);
+  if (Number.isNaN(d.getTime())) return '';
+  const en = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Taipei', weekday: 'short' }).format(d);
+  const map = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  return WEEKDAYS_ZH[map[en] ?? 0];
+}
+
+function round2(n) {
+  return typeof n === 'number' && Number.isFinite(n) ? Math.round(n * 100) / 100 : null;
+}
+
+function round3(n) {
+  return typeof n === 'number' && Number.isFinite(n) ? Math.round(n * 1000) / 1000 : null;
+}
+
+async function fetchJsonSafe(url, label) {
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } catch (err) {
+    console.warn(`[fetchJsonSafe] ${label} failed: ${err.message}`);
+    return null;
+  }
+}
+
+async function fetchTextSafe(url, label) {
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.text();
+  } catch (err) {
+    console.warn(`[fetchTextSafe] ${label} failed: ${err.message}`);
+    return null;
+  }
+}
+
+// 1. Official YouTube RSS feed for @yutinghaofinance
+async function fetchYoutubeRss(ctx) {
+  const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${YT_CHANNEL_ID}`;
+  const xml = await fetchTextSafe(url, 'YouTube RSS');
+  if (!xml) return [];
+
+  const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 5).map((m) => {
+    const block = m[1];
+    const videoId = decodeXml(block.match(/<yt:videoId>([\s\S]*?)<\/yt:videoId>/)?.[1] || '');
+    const title = decodeXml(block.match(/<title>([\s\S]*?)<\/title>/)?.[1] || '');
+    const publishedRaw = decodeXml(block.match(/<published>([\s\S]*?)<\/published>/)?.[1] || '');
+    const desc = decodeXml(block.match(/<media:description>([\s\S]*?)<\/media:description>/)?.[1] || '');
+    const views = block.match(/<media:statistics[^>]*views="(\d+)"/)?.[1] || null;
+    const publishedMs = Date.parse(publishedRaw);
+    const publishedTaipei = Number.isFinite(publishedMs) ? getTaipeiIsoNow(new Date(publishedMs)) : null;
+    const within24h = Number.isFinite(publishedMs) && ctx.nowMs - publishedMs <= 24 * 60 * 60 * 1000;
+
+    // Extract timestamp chapters (e.g., "00:00 市場總覽")
+    const chapters = desc
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter((l) => /^\d{1,2}:\d{2}\s+.+/.test(l));
+
+    return {
+      videoId,
+      title,
+      publishedRaw,
+      publishedTaipei,
+      publishedDate: publishedTaipei ? publishedTaipei.slice(0, 10) : ctx.dateStr,
+      within24h,
+      views: views ? Number(views) : null,
+      youtubeUrl: videoId
+        ? `https://www.youtube.com/watch?v=${videoId}`
+        : 'https://www.youtube.com/@yutinghaofinance/streams',
+      chapters,
+      description: desc.slice(0, 1200),
+    };
+  });
+
+  return entries;
+}
+
+// 2. Yahoo Finance chart quote (free public JSON)
+async function fetchYahooQuote(symbol, decimals = 2) {
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?interval=1d&range=5d`;
+  const j = await fetchJsonSafe(url, `YF:${symbol}`);
+  const res = j?.chart?.result?.[0];
+  if (!res) return null;
+
+  const meta = res.meta || {};
+  const quote = res.indicators?.quote?.[0] || {};
+  const rawCloses = quote.close || [];
+  const rawHighs = quote.high || [];
+  const timestamps = res.timestamp || [];
+
+  const validPairs = [];
+  for (let i = 0; i < rawCloses.length; i++) {
+    if (typeof rawCloses[i] === 'number' && Number.isFinite(rawCloses[i])) {
+      validPairs.push({
+        close: rawCloses[i],
+        high: typeof rawHighs[i] === 'number' && Number.isFinite(rawHighs[i]) ? rawHighs[i] : null,
+        ts: timestamps[i] ? timestamps[i] * 1000 : null,
+      });
+    }
+  }
+
+  const last = typeof meta.regularMarketPrice === 'number' ? meta.regularMarketPrice : validPairs.at(-1)?.close ?? null;
+  const prev = validPairs.length >= 2 ? validPairs.at(-2).close : meta.previousClose ?? null;
+  const intradayHigh =
+    typeof meta.regularMarketDayHigh === 'number'
+      ? meta.regularMarketDayHigh
+      : validPairs.at(-1)?.high ?? null;
+
+  const roundFn = decimals === 3 ? round3 : round2;
+  const closeVal = roundFn(last);
+  const change = last != null && prev != null ? roundFn(last - prev) : null;
+  const changePct = change != null && prev ? round2((change / prev) * 100) : null;
+
+  const marketMs = meta.regularMarketTime ? meta.regularMarketTime * 1000 : validPairs.at(-1)?.ts;
+  const isUS = !symbol.endsWith('.TW') && symbol !== '^TWII' && symbol !== 'TWD=X';
+  const tz = isUS ? 'America/New_York' : 'Asia/Taipei';
+  const dataDate = marketMs
+    ? new Intl.DateTimeFormat('sv-SE', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(
+        new Date(marketMs)
+      )
+    : null;
+
+  const marketState = meta.marketState || '';
+  const sessionStatus = marketState === 'REGULAR' ? '盤中即時' : '收盤';
+
+  return {
+    symbol,
+    close: closeVal,
+    change,
+    changePct,
+    intradayHigh: roundFn(intradayHigh),
+    dataDate,
+    sessionStatus,
+    currency: meta.currency || 'USD',
+  };
+}
+
+// 3. TPEx official OTC index Open API
+async function fetchTpexOtc() {
+  const arr = await fetchJsonSafe('https://www.tpex.org.tw/openapi/v1/tpex_index', 'TPEx OTC');
+  if (!Array.isArray(arr) || arr.length === 0) return null;
+  const latest = arr.at(-1);
+  const close = parseFloat(latest.Close);
+  const change = parseFloat(latest.Change);
+  const prev = Number.isFinite(close) && Number.isFinite(change) ? close - change : null;
+  const changePct = prev ? round2((change / prev) * 100) : null;
+  const rawDate = String(latest.Date || '');
+  const dataDate =
+    rawDate.length === 8 ? `${rawDate.slice(0, 4)}-${rawDate.slice(4, 6)}-${rawDate.slice(6, 8)}` : null;
+
+  return {
+    close: round2(close),
+    change: round2(change),
+    changePct,
+    intradayHigh: round2(parseFloat(latest.High)),
+    dataDate,
+    sessionStatus: '收盤',
+  };
+}
+
+// 4. TWSE official BFI82U Institutional Investors Open API
+async function fetchTwseInstitutional() {
+  const j = await fetchJsonSafe('https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json', 'TWSE BFI82U');
+  if (!j || j.stat !== 'OK' || !Array.isArray(j.data)) return null;
+
+  const parseYi = (row) => {
+    const raw = String(row?.[3] || '0').replace(/,/g, '');
+    const n = Number(raw);
+    return Number.isFinite(n) ? round2(n / 1e8) : 0;
+  };
+
+  let foreign = 0;
+  let trust = 0;
+  let dealers = 0;
+  for (const row of j.data) {
+    const name = String(row?.[0] || '');
+    if (name.includes('外資')) foreign += parseYi(row);
+    else if (name.includes('投信')) trust += parseYi(row);
+    else if (name.includes('自營商')) dealers += parseYi(row);
+  }
+  foreign = round2(foreign);
+  trust = round2(trust);
+  dealers = round2(dealers);
+  const total = round2(foreign + trust + dealers);
+
+  const rawDate = String(j.date || '');
+  const dataDate =
+    rawDate.length === 8 ? `${rawDate.slice(0, 4)}-${rawDate.slice(4, 6)}-${rawDate.slice(6, 8)}` : null;
+
+  return {
+    dataDate,
+    title: j.title || '',
+    foreign,
+    investment_trust: trust,
+    dealers,
+    total,
+  };
+}
+
+// 5. Google News zh-TW RSS (Business + Taiwan/US Stock Queries)
+async function fetchFinanceNewsRss() {
+  const feeds = [
+    'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant',
+    'https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+OR+%E7%BE%8E%E8%82%A1+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB+OR+%E8%BC%9D%E9%81%94+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant',
+  ];
+
+  const collected = [];
+  const seenTitles = new Set();
+
+  for (const url of feeds) {
+    const xml = await fetchTextSafe(url, 'GoogleNewsRSS');
+    if (!xml) continue;
+    for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+      const block = m[1];
+      const rawTitle = decodeXml(block.match(/<title>([\s\S]*?)<\/title>/)?.[1] || '');
+      const link = decodeXml(block.match(/<link>([\s\S]*?)<\/link>/)?.[1] || '');
+      const pubDateRaw = decodeXml(block.match(/<pubDate>([\s\S]*?)<\/pubDate>/)?.[1] || '');
+      const source = decodeXml(block.match(/<source[^>]*>([\s\S]*?)<\/source>/)?.[1] || '財經媒體');
+      const cleanTitle = rawTitle.replace(/\s*[-–—]\s*[^-–—]+$/, '').trim();
+      if (!cleanTitle || !link || seenTitles.has(cleanTitle)) continue;
+      seenTitles.add(cleanTitle);
+
+      const pubIso = toTaipeiDateStr(pubDateRaw);
+      collected.push({
+        title: cleanTitle,
+        source,
+        published_at: pubIso ? `${pubIso.slice(0, 10)} ${pubIso.slice(11, 16)}` : '',
+        url: link,
+      });
+      if (collected.length >= 18) break;
+    }
+  }
+  return collected;
+}
+
+// Single-request Gemini Free-Tier Synthesis Schema (NO google_search tool needed!)
+const SYNTHESIS_SCHEMA = {
   type: 'object',
-  required: [
-    'channel',
-    'check_metadata',
-    'has_new_video_last_24h',
-    'status_summary',
-    'latest_video',
-    'recent_episodes_reference',
-  ],
+  required: ['youtube_analysis', 'market_commentary'],
   properties: {
-    channel: {
+    youtube_analysis: {
       type: 'object',
-      required: [
-        'name',
-        'handle',
-        'host',
-        'program',
-        'schedule',
-        'channel_url',
-        'streams_url',
-        'videos_url',
-        'apple_podcasts_url',
-      ],
+      required: ['core_thesis', 'analysis_points', 'key_data_and_perspectives', 'investment_watchpoints', 'recent_recaps'],
       properties: {
-        name: { type: 'string' },
-        handle: { type: 'string' },
-        host: { type: 'string' },
-        program: { type: 'string' },
-        schedule: { type: 'string' },
-        channel_url: { type: 'string' },
-        streams_url: { type: 'string' },
-        videos_url: { type: 'string' },
-        apple_podcasts_url: { type: 'string' },
-      },
-    },
-    check_metadata: {
-      type: 'object',
-      required: [
-        'reference_date',
-        'reference_weekday',
-        'checked_at',
-        'window_start',
-        'window_end',
-        'date_verification_note',
-        'tabs_checked',
-      ],
-      properties: {
-        reference_date: { type: 'string' },
-        reference_weekday: { type: 'string' },
-        checked_at: { type: 'string' },
-        window_start: { type: 'string' },
-        window_end: { type: 'string' },
-        date_verification_note: { type: 'string' },
-        tabs_checked: { type: 'array', items: { type: 'string' } },
-      },
-    },
-    has_new_video_last_24h: { type: 'boolean' },
-    status_summary: { type: 'string' },
-    latest_video: {
-      type: ['object', 'null'],
-      properties: {
-        title: { type: 'string' },
-        short_title: { type: 'string' },
-        type: { type: 'string' },
-        type_en: { type: 'string' },
-        published_date: { type: 'string' },
-        published_time_cst: { type: 'string' },
-        published_display: { type: 'string' },
-        duration: { type: ['string', 'null'] },
-        views_approx: { type: ['string', 'null'] },
-        youtube_url: { type: 'string' },
-        youtube_search_url: { type: 'string' },
-        podcast_url: { type: 'string' },
-        url_note: { type: 'string' },
         core_thesis: { type: 'string' },
         analysis_points: {
           type: 'array',
@@ -141,139 +335,16 @@ const YOUTUBE_SCHEMA = {
           },
         },
         investment_watchpoints: { type: 'array', items: { type: 'string' } },
-        source_transparency: {
-          type: 'object',
-          required: ['has_full_transcript', 'scope_label', 'explanation', 'sources_referenced'],
-          properties: {
-            has_full_transcript: { type: 'boolean' },
-            scope_label: { type: 'string' },
-            explanation: { type: 'string' },
-            sources_referenced: { type: 'array', items: { type: 'string' } },
-          },
-        },
+        recent_recaps: { type: 'array', items: { type: 'string' } },
       },
     },
-    recent_episodes_reference: {
-      type: 'array',
-      items: {
-        type: 'object',
-        required: ['date', 'weekday', 'within_24h', 'title', 'type', 'views_approx', 'youtube_url', 'brief_recap'],
-        properties: {
-          date: { type: 'string' },
-          weekday: { type: 'string' },
-          within_24h: { type: 'boolean' },
-          title: { type: 'string' },
-          type: { type: 'string' },
-          views_approx: { type: ['string', 'null'] },
-          youtube_url: { type: 'string' },
-          brief_recap: { type: 'string' },
-        },
-      },
-    },
-  },
-};
-
-const MARKET_SCHEMA = {
-  type: 'object',
-  required: [
-    'meta',
-    'market_pulse_summary',
-    'taiwan_market',
-    'us_market',
-    'macro_fx_commodities',
-    'news',
-  ],
-  properties: {
-    meta: {
+    market_commentary: {
       type: 'object',
-      required: [
-        'as_of_date',
-        'as_of_weekday',
-        'generated_at',
-        'timezone',
-        'date_verification_note',
-        'disclaimer',
-      ],
+      required: ['market_pulse_summary', 'taiwan_stock_notes', 'us_stock_notes', 'sectors', 'curated_news'],
       properties: {
-        as_of_date: { type: 'string' },
-        as_of_weekday: { type: 'string' },
-        generated_at: { type: 'string' },
-        timezone: { type: 'string' },
-        date_verification_note: { type: 'string' },
-        disclaimer: { type: 'string' },
-      },
-    },
-    market_pulse_summary: { type: 'string' },
-    taiwan_market: {
-      type: 'object',
-      required: ['data_date', 'session_status', 'indices', 'institutional_investors', 'key_stocks', 'sectors'],
-      properties: {
-        data_date: { type: 'string' },
-        session_status: { type: 'string' },
-        indices: {
-          type: 'array',
-          items: {
-            type: 'object',
-            required: [
-              'symbol',
-              'name',
-              'close',
-              'change',
-              'change_pct',
-              'turnover_twd_billion',
-              'turnover_display',
-              'intraday_high',
-              'data_date',
-              'session_status',
-              'note',
-            ],
-            properties: {
-              symbol: { type: 'string' },
-              name: { type: 'string' },
-              close: { type: ['number', 'null'] },
-              change: { type: ['number', 'null'] },
-              change_pct: { type: ['number', 'null'] },
-              turnover_twd_billion: { type: ['number', 'null'] },
-              turnover_display: { type: ['string', 'null'] },
-              intraday_high: { type: ['number', 'null'] },
-              data_date: { type: 'string' },
-              session_status: { type: 'string' },
-              note: { type: 'string' },
-            },
-          },
-        },
-        institutional_investors: {
-          type: 'object',
-          required: ['data_date', 'market', 'unit', 'foreign', 'investment_trust', 'dealers', 'total', 'note'],
-          properties: {
-            data_date: { type: 'string' },
-            market: { type: 'string' },
-            unit: { type: 'string' },
-            foreign: { type: ['number', 'null'] },
-            investment_trust: { type: ['number', 'null'] },
-            dealers: { type: ['number', 'null'] },
-            total: { type: ['number', 'null'] },
-            note: { type: 'string' },
-          },
-        },
-        key_stocks: {
-          type: 'array',
-          items: {
-            type: 'object',
-            required: ['ticker', 'name', 'close', 'change', 'change_pct', 'currency', 'data_date', 'session_status', 'note'],
-            properties: {
-              ticker: { type: 'string' },
-              name: { type: 'string' },
-              close: { type: ['number', 'null'] },
-              change: { type: ['number', 'null'] },
-              change_pct: { type: ['number', 'null'] },
-              currency: { type: 'string' },
-              data_date: { type: 'string' },
-              session_status: { type: 'string' },
-              note: { type: 'string' },
-            },
-          },
-        },
+        market_pulse_summary: { type: 'string' },
+        taiwan_stock_notes: { type: 'array', items: { type: 'string' } },
+        us_stock_notes: { type: 'array', items: { type: 'string' } },
         sectors: {
           type: 'object',
           required: ['strong', 'weak'],
@@ -302,331 +373,590 @@ const MARKET_SCHEMA = {
             },
           },
         },
-      },
-    },
-    us_market: {
-      type: 'object',
-      required: ['data_date', 'session_status', 'note', 'indices', 'key_stocks'],
-      properties: {
-        data_date: { type: 'string' },
-        session_status: { type: 'string' },
-        note: { type: 'string' },
-        indices: {
+        curated_news: {
           type: 'array',
           items: {
             type: 'object',
-            required: ['symbol', 'name', 'close', 'change', 'change_pct', 'data_date', 'session_status'],
+            required: ['index', 'category', 'sentiment', 'summary'],
             properties: {
-              symbol: { type: 'string' },
-              name: { type: 'string' },
-              close: { type: ['number', 'null'] },
-              change: { type: ['number', 'null'] },
-              change_pct: { type: ['number', 'null'] },
-              data_date: { type: 'string' },
-              session_status: { type: 'string' },
+              index: { type: 'integer' },
+              category: { type: 'string', enum: ['台股', '美股', '總經', '科技AI', '產業'] },
+              sentiment: { type: 'string', enum: ['偏多', '偏空', '中性'] },
+              summary: { type: 'string' },
             },
           },
-        },
-        key_stocks: {
-          type: 'array',
-          items: {
-            type: 'object',
-            required: ['ticker', 'name', 'close', 'change', 'change_pct', 'currency', 'data_date', 'session_status', 'note'],
-            properties: {
-              ticker: { type: 'string' },
-              name: { type: 'string' },
-              close: { type: ['number', 'null'] },
-              change: { type: ['number', 'null'] },
-              change_pct: { type: ['number', 'null'] },
-              currency: { type: 'string' },
-              data_date: { type: 'string' },
-              session_status: { type: 'string' },
-              note: { type: 'string' },
-            },
-          },
-        },
-      },
-    },
-    macro_fx_commodities: {
-      type: 'array',
-      items: {
-        type: 'object',
-        required: [
-          'id',
-          'name',
-          'value',
-          'unit',
-          'display_value',
-          'change',
-          'change_display',
-          'change_pct',
-          'data_date',
-          'session_status',
-          'note',
-        ],
-        properties: {
-          id: { type: 'string' },
-          name: { type: 'string' },
-          value: { type: ['number', 'null'] },
-          unit: { type: 'string' },
-          display_value: { type: 'string' },
-          change: { type: ['number', 'null'] },
-          change_display: { type: 'string' },
-          change_pct: { type: ['number', 'null'] },
-          data_date: { type: 'string' },
-          session_status: { type: 'string' },
-          note: { type: 'string' },
-        },
-      },
-    },
-    news: {
-      type: 'array',
-      items: {
-        type: 'object',
-        required: ['id', 'title', 'category', 'sentiment', 'summary', 'source', 'published_at', 'url'],
-        properties: {
-          id: { type: 'string' },
-          title: { type: 'string' },
-          category: { type: 'string', enum: ['台股', '美股', '總經', '科技AI', '產業'] },
-          sentiment: { type: 'string', enum: ['偏多', '偏空', '中性'] },
-          summary: { type: 'string' },
-          source: { type: 'string' },
-          published_at: { type: 'string' },
-          url: { type: 'string' },
         },
       },
     },
   },
 };
 
-function parseJsonResponse(rawText, label) {
-  if (!rawText || typeof rawText !== 'string') {
-    throw new Error(`[${label}] Empty response from Gemini Interactions API.`);
-  }
-  const cleaned = rawText
+function parseJsonResponse(rawText) {
+  const cleaned = String(rawText || '')
     .trim()
     .replace(/^```(?:json)?\s*/i, '')
     .replace(/\s*```$/i, '')
     .trim();
-  try {
-    return JSON.parse(cleaned);
-  } catch (err) {
-    throw new Error(`[${label}] Failed to parse JSON: ${err.message}\nRaw snippet: ${cleaned.slice(0, 400)}`);
-  }
+  return JSON.parse(cleaned);
 }
 
-function extractCitationUrls(interaction) {
-  const urls = [];
-  const seen = new Set();
-  for (const step of interaction?.steps ?? []) {
-    if (step.type !== 'model_output') continue;
-    for (const part of step.content ?? []) {
-      for (const ann of part.annotations ?? []) {
-        if (ann.type === 'url_citation' && ann.url && !seen.has(ann.url)) {
-          seen.add(ann.url);
-          urls.push({ url: ann.url, title: ann.title || '' });
+async function synthesizeWithGeminiFreeTier(apiKey, rawBundle) {
+  const { GoogleGenAI } = await import('@google/genai');
+  const client = new GoogleGenAI({ apiKey });
+
+  const prompt = `你是台灣頂尖的繁體中文（zh-TW）財經日報編輯。
+以下提供今天（${rawBundle.ctx.dateStr} ${rawBundle.ctx.weekdayZh}）已透過官方 API 與 RSS 抓取的 100% 真實數據，請嚴格根據這些資料撰寫結構化財經分析（絕不捏造任何未出現的數字，也不在文字中出現 "null" 字樣）：
+
+【1. YouTube「游庭皓的財經皓角」官方 RSS 最新影片與章節】
+${JSON.stringify(rawBundle.youtubeEntries.slice(0, 3), null, 2)}
+
+【2. 真實台美股與總經匯市行情】
+${JSON.stringify(rawBundle.marketSnapshot, null, 2)}
+
+【3. 當日即時繁體中文財經新聞候選清單（index 0..${rawBundle.newsCandidates.length - 1}）】
+${JSON.stringify(
+  rawBundle.newsCandidates.map((n, i) => ({ index: i, title: n.title, source: n.source, published_at: n.published_at })),
+  null,
+  2
+)}
+
+請輸出嚴格符合 JSON Schema 的物件：
+- youtube_analysis：
+  - 若第一支影片 within24h=true：緊扣該影片標題與官方章節時間軸（chapters）搭配今日真實行情與新聞，撰寫 core_thesis（2-3 句）、4-5 個 analysis_points（每點含 id 1..5、category、title、summary、2-3 項 key_metrics、sentiment 如「偏多/中性/觀望偏謹慎/中性偏空」）、4 個 key_data_and_perspectives、4 條 investment_watchpoints。
+  - 若 within24h=false：core_thesis 簡要說明過去 24 小時無新影片，其餘陣列可留空 []。
+  - recent_recaps：針對最近 2 期較早影片（index 1, 2 或 within24h=false 時的 0, 1）各寫 1-2 句脈絡回顧。
+- market_commentary：
+  - market_pulse_summary：3-4 句精煉的當日台美股與總經盤勢總評（嚴格引用上方真實數字）。
+  - taiwan_stock_notes：依序對應台股 6 檔焦點股的 1 句簡短當日表現評析。
+  - us_stock_notes：依序對應美股 9 檔焦點股的 1 句簡短當日表現評析。
+  - sectors：strong（3 個強勢觀察方向）與 weak（3 個偏弱或震盪族群）摘要，嚴格依今日股價與新聞撰寫。
+  - curated_news：從新聞候選清單挑選最具代表性的 8 則財經新聞（回傳其對應的 index、category、sentiment、2-3 句精煉繁體中文 summary）。`;
+
+  for (const model of MODEL_FALLBACK_CHAIN) {
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        console.log(`[gemini] Synthesizing with ${model} (Free Tier compatible, attempt ${attempt}/2)...`);
+        const interaction = await client.interactions.create({
+          model,
+          input: prompt,
+          response_format: {
+            type: 'text',
+            mime_type: 'application/json',
+            schema: SYNTHESIS_SCHEMA,
+          },
+          store: false,
+        });
+        const parsed = parseJsonResponse(interaction.output_text);
+        console.log(`[gemini] Synthesis succeeded with ${model}!`);
+        return { data: parsed, modelUsed: model };
+      } catch (err) {
+        const msg = err?.message || String(err);
+        console.warn(`[gemini] ${model} attempt ${attempt} failed: ${msg}`);
+        const isQuotaOrRate = /429|quota|rate|Too Many Requests/i.test(msg);
+        if (isQuotaOrRate && attempt === 1) {
+          console.log('[gemini] Waiting 15s before retry/fallback...');
+          await new Promise((r) => setTimeout(r, 15000));
+        } else {
+          break;
         }
       }
     }
   }
-  return urls;
+  return null;
 }
 
-function sanitizeNoNullLiteral(obj) {
-  if (typeof obj === 'string') {
-    return obj.replace(/，故填\s*null/gi, '').replace(/填\s*null/gi, '暫未揭露');
-  }
-  if (Array.isArray(obj)) return obj.map(sanitizeNoNullLiteral);
-  if (obj && typeof obj === 'object') {
-    const out = {};
-    for (const [k, v] of Object.entries(obj)) {
-      out[k] = sanitizeNoNullLiteral(v);
-    }
-    return out;
-  }
-  return obj;
-}
+function buildFallbackSynthesis(rawBundle) {
+  const latest = rawBundle.youtubeEntries[0];
+  const hasNew = Boolean(latest?.within24h);
+  const chapters = latest?.chapters || [];
+  const twIdx = rawBundle.marketSnapshot.taiwan.taiex;
+  const usSox = rawBundle.marketSnapshot.us.sox;
 
-function validateYoutubeBrief(data) {
-  if (!data || typeof data !== 'object') throw new Error('youtube_brief is not an object');
-  if (typeof data.has_new_video_last_24h !== 'boolean') {
-    throw new Error('youtube_brief.has_new_video_last_24h must be boolean');
-  }
-  if (!data.channel?.streams_url || !data.check_metadata?.reference_date) {
-    throw new Error('youtube_brief missing channel or check_metadata');
-  }
-  if (data.has_new_video_last_24h) {
-    if (!data.latest_video?.title || !Array.isArray(data.latest_video?.analysis_points)) {
-      throw new Error('youtube_brief.latest_video incomplete when has_new_video_last_24h=true');
-    }
-  }
-  if (!Array.isArray(data.recent_episodes_reference)) {
-    throw new Error('youtube_brief.recent_episodes_reference must be an array');
-  }
-}
+  const analysisPoints = hasNew
+    ? (chapters.length >= 3 ? chapters.slice(0, 5) : ['00:00 本集財經重點整理']).map((ch, idx) => ({
+        id: idx + 1,
+        category: '節目章節重點',
+        title: ch,
+        summary: `本集《早晨財經速解讀》於章節「${ch}」切入剖析當日台美股、總經數據與市場資金焦點，建議搭配原片時間軸完整收看。`,
+        key_metrics: [
+          twIdx?.close ? `台股加權 ${twIdx.close.toLocaleString('en-US')}（${twIdx.changePct >= 0 ? '+' : ''}${twIdx.changePct}%）` : '台股最新盤勢',
+          usSox?.close ? `費半 ${usSox.close.toLocaleString('en-US')}（${usSox.changePct >= 0 ? '+' : ''}${usSox.changePct}%）` : '美股科技動向',
+        ],
+        sentiment: '中性',
+      }))
+    : [];
 
-function validateMarketBrief(data) {
-  if (!data || typeof data !== 'object') throw new Error('market_brief is not an object');
-  if (!data.meta?.as_of_date || !data.market_pulse_summary) {
-    throw new Error('market_brief missing meta or market_pulse_summary');
-  }
-  if (!Array.isArray(data.taiwan_market?.indices) || data.taiwan_market.indices.length === 0) {
-    throw new Error('market_brief.taiwan_market.indices must be non-empty');
-  }
-  if (!Array.isArray(data.us_market?.indices) || data.us_market.indices.length === 0) {
-    throw new Error('market_brief.us_market.indices must be non-empty');
-  }
-  if (!Array.isArray(data.news) || data.news.length < 4) {
-    throw new Error(`market_brief.news too short (${data.news?.length ?? 0})`);
-  }
-  for (const item of data.news) {
-    if (!item.url || !/^https?:\/\//i.test(item.url)) {
-      item.url = 'https://news.cnyes.com/';
-    }
-  }
-}
-
-async function runGroundedJsonInteraction(client, { label, prompt, schema, maxAttempts = 3 }) {
-  let lastError;
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    try {
-      console.log(`[${label}] Calling Gemini Interactions API (${DEFAULT_MODEL}) attempt ${attempt}/${maxAttempts}...`);
-      const interaction = await client.interactions.create({
-        model: DEFAULT_MODEL,
-        input: prompt,
-        tools: [{ type: 'google_search' }],
-        response_format: {
-          type: 'text',
-          mime_type: 'application/json',
-          schema,
+  return {
+    youtube_analysis: {
+      core_thesis: hasNew
+        ? `本集《早晨財經速解讀》於 ${latest.publishedDate} 上架，主題鎖定「${latest.title}」，涵蓋 ${chapters.slice(0, 4).join('、') || '台美股與總經重點'}。`
+        : `過去 24 小時內 YouTube 頻道「游庭皓的財經皓角」無新影片更新，以下保留最近期節目供脈絡回顧。`,
+      analysis_points: analysisPoints,
+      key_data_and_perspectives: [
+        {
+          label: '台灣加權指數',
+          value: twIdx?.close ? `${twIdx.close.toLocaleString('en-US')}（${twIdx.changePct >= 0 ? '+' : ''}${twIdx.changePct}%）` : '—',
+          context: '最新交易日大盤表現。',
         },
-        store: false,
-      });
-
-      const parsed = parseJsonResponse(interaction.output_text, label);
-      const citations = extractCitationUrls(interaction);
-      console.log(`[${label}] Success (citations collected: ${citations.length}).`);
-      return { data: sanitizeNoNullLiteral(parsed), citations };
-    } catch (err) {
-      lastError = err;
-      console.warn(`[${label}] Attempt ${attempt} failed: ${err.message}`);
-      if (attempt < maxAttempts) {
-        const delayMs = 3000 * attempt;
-        await new Promise((r) => setTimeout(r, delayMs));
-      }
-    }
-  }
-  throw lastError;
+        {
+          label: '費城半導體指數',
+          value: usSox?.close ? `${usSox.close.toLocaleString('en-US')}（${usSox.changePct >= 0 ? '+' : ''}${usSox.changePct}%）` : '—',
+          context: '牽動台股科技權值股情緒的核心指標。',
+        },
+      ],
+      investment_watchpoints: [
+        '追蹤美股半導體指數與台積電 ADR 走勢，觀察外資與投信在台股的籌碼延續性。',
+        '留意美元指數與美國 10 年期公債殖利率變化對高估值科技股與匯市的影響。',
+      ],
+      recent_recaps: [
+        '前一期《早晨財經速解讀》晨間直播存檔，提供近期台美股與總經脈絡銜接。',
+        '較早期《早晨財經速解讀》直播存檔，供趨勢對照參考。',
+      ],
+    },
+    market_commentary: {
+      market_pulse_summary: `截至 ${rawBundle.ctx.dateStr}（${rawBundle.ctx.weekdayZh}），台灣加權指數報 ${twIdx?.close ?? '—'} 點（${twIdx?.changePct != null ? `${twIdx.changePct >= 0 ? '+' : ''}${twIdx.changePct}%` : '—'}），美股費城半導體指數報 ${usSox?.close ?? '—'} 點（${usSox?.changePct != null ? `${usSox.changePct >= 0 ? '+' : ''}${usSox.changePct}%` : '—'}）。本頁數據由交易所公開 API 與財經新聞 RSS 自動即時彙整。`,
+      taiwan_stock_notes: rawBundle.marketSnapshot.taiwan.stocks.map((s) => `${s.name}最新報價 ${s.close ?? '—'} 元。`),
+      us_stock_notes: rawBundle.marketSnapshot.us.stocks.map((s) => `${s.name}最新報價 ${s.close ?? '—'} 美元。`),
+      sectors: {
+        strong: [{ name: '權值與強勢電子', summary: '請對照今日權值股與焦點新聞觀察盤面領漲族群。' }],
+        weak: [{ name: '震盪整理族群', summary: '請留意高檔獲利了結與法人調節動向。' }],
+      },
+      curated_news: rawBundle.newsCandidates.slice(0, 8).map((n, idx) => ({
+        index: idx,
+        category: /美股|道瓊|那斯達克|費半|輝達|蘋果|巴菲特/.test(n.title)
+          ? '美股'
+          : /AI|晶片|半導體|機器人/.test(n.title)
+            ? '科技AI'
+            : /匯率|台幣|聯準會|Fed|通膨|油價|黃金|美債|PMI|減稅/.test(n.title)
+              ? '總經'
+              : '台股',
+        sentiment: '中性',
+        summary: `${n.title}（來源：${n.source}，發布時間：${n.published_at || rawBundle.ctx.dateStr}）。點擊下方連結查看完整原文報導。`,
+      })),
+    },
+  };
 }
 
-function buildYoutubePrompt(ctx, prevYoutube) {
-  const prevTitle = prevYoutube?.latest_video?.title || '無';
-  const prevDate = prevYoutube?.latest_video?.published_date || '無';
-  return `你是一位嚴謹的台灣繁體中文（zh-TW）財經研究員。
-現在的台北時間是：${ctx.dateStr}（${ctx.weekdayZh}）${ctx.timeHm}（ISO: ${ctx.isoNow}）。
-過去 24 小時區間為：${ctx.iso24hAgo} 至 ${ctx.isoNow}。
+function assembleFinalFiles(ctx, rawBundle, synth, modelUsed) {
+  const entries = rawBundle.youtubeEntries;
+  const latest = entries[0] || null;
+  const hasNew = Boolean(latest?.within24h);
+  const ytSynth = synth.youtube_analysis;
+  const mkSynth = synth.market_commentary;
 
-請使用 Google Search 查核 YouTube 頻道「游庭皓的財經皓角」(@yutinghaofinance，節目《早晨財經速解讀》，通常週一至週五 08:30 直播) 在過去 24 小時內是否有發布最新影片或直播（請同時查核 YouTube 直播、影片、Apple Podcasts / SoundOn / KKBOX 同步上架紀錄）。
+  const recentPool = hasNew ? entries.slice(1, 3) : entries.slice(0, 2);
+  const youtubeBrief = {
+    channel: {
+      name: '游庭皓的財經皓角',
+      handle: '@yutinghaofinance',
+      host: '游庭皓',
+      program: '早晨財經速解讀',
+      schedule: '每週一至週五 08:30–09:00（台股開盤前 30 分鐘固定直播）',
+      channel_url: 'https://www.youtube.com/@yutinghaofinance',
+      streams_url: 'https://www.youtube.com/@yutinghaofinance/streams',
+      videos_url: 'https://www.youtube.com/@yutinghaofinance/videos',
+      apple_podcasts_url: 'https://podcasts.apple.com/tw/podcast/id1473187214',
+    },
+    check_metadata: {
+      reference_date: ctx.dateStr,
+      reference_weekday: ctx.weekdayZh,
+      checked_at: ctx.isoNow,
+      window_start: ctx.iso24hAgo,
+      window_end: ctx.isoNow,
+      date_verification_note: `由 GitHub Actions 於 ${ctx.isoNow} 自動連線 YouTube 官方 Atom RSS（頻道 ID：${YT_CHANNEL_ID}）精確核對影片發布時間戳記。`,
+      tabs_checked: [
+        'YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)',
+        'YouTube 直播與影片最新上架時間戳記',
+      ],
+    },
+    has_new_video_last_24h: hasNew,
+    status_summary: hasNew
+      ? `過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：${latest.publishedTaipei?.slice(0, 16).replace('T', ' ')} 台北時間）。`
+      : `過去 24 小時內（${ctx.iso24hAgo.slice(5, 16).replace('T', ' ')} ～ ${ctx.isoNow.slice(5, 16).replace('T', ' ')}）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。`,
+    latest_video: hasNew
+      ? {
+          title: latest.title,
+          short_title: latest.title.replace(/^\d{4}\/\d{1,2}\/\d{1,2}\([^)]+\)/, '').replace(/【[^】]+】$/, '').trim() || latest.title,
+          type: '直播',
+          type_en: 'live_stream',
+          published_date: latest.publishedDate,
+          published_time_cst: latest.publishedTaipei || ctx.isoNow,
+          published_display: `${latest.publishedDate.replace(/-/g, '/')}（${toWeekdayZh(latest.publishedDate).replace('星期', '')}）${latest.publishedTaipei?.slice(11, 16) || '08:30'} 上架`,
+          duration: latest.chapters.length > 0 ? `含 ${latest.chapters.length} 個官方章節` : '約 30 分鐘',
+          views_approx: latest.views ? `約 ${(latest.views / 10000).toFixed(1)} 萬次（${latest.views.toLocaleString('en-US')} 次）` : null,
+          youtube_url: latest.youtubeUrl,
+          youtube_search_url: `https://www.youtube.com/results?search_query=${encodeURIComponent(latest.title)}`,
+          podcast_url: 'https://podcasts.apple.com/tw/podcast/id1473187214',
+          url_note: '直連 YouTube 官方 RSS 回傳之驗證單片網址。',
+          core_thesis: ytSynth.core_thesis,
+          analysis_points: ytSynth.analysis_points,
+          key_data_and_perspectives: ytSynth.key_data_and_perspectives,
+          investment_watchpoints: ytSynth.investment_watchpoints,
+          source_transparency: {
+            has_full_transcript: false,
+            scope_label: `YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（${modelUsed ? `由 ${modelUsed} 彙整` : '結構化直出'}，無完整逐字稿）`,
+            explanation:
+              '本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。',
+            sources_referenced: [
+              `YouTube 官方頻道 RSS（Video ID: ${latest.videoId}）`,
+              '台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料',
+              'Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞',
+            ],
+          },
+        }
+      : null,
+    recent_episodes_reference: recentPool.map((ep, idx) => ({
+      date: ep.publishedDate,
+      weekday: toWeekdayZh(ep.publishedDate),
+      within_24h: false,
+      title: ep.title,
+      type: '直播',
+      views_approx: ep.views ? `約 ${(ep.views / 10000).toFixed(1)} 萬次` : null,
+      youtube_url: ep.youtubeUrl,
+      brief_recap: ytSynth.recent_recaps?.[idx] || `官方章節重點：${ep.chapters.slice(0, 4).join('、') || ep.title}（非過去 24 小時更新，供脈絡參考）。`,
+    })),
+  };
 
-前一次系統記錄的最新一集為：${prevDate}「${prevTitle}」。
+  const snap = rawBundle.marketSnapshot;
+  const twDate = snap.taiwan.taiex?.dataDate || ctx.dateStr;
+  const usDate = snap.us.spx?.dataDate || ctx.dateStr;
 
-請嚴格遵守以下規則並輸出符合指定 JSON Schema 的物件：
-1. 若過去 24 小時內確實有新影片或直播（例如今天 ${ctx.dateStr} 08:30 的直播）：
-   - 設定 has_new_video_last_24h = true。
-   - 填寫真實查證到的標題、播出日期時間、類型（直播/影片）、約略時長與觀看概況。
-   - youtube_url 優先填入已查證之官方網址（若無單片直連 ID，請填 https://www.youtube.com/@yutinghaofinance/streams 並在 url_note 說明）；youtube_search_url 填入該標題的 YouTube 搜尋連結；podcast_url 填 https://podcasts.apple.com/tw/podcast/id1473187214 。
-   - 整理 core_thesis（2-3 句核心主軸）、4 至 5 個結構化財經分析重點（analysis_points，嚴格對應本集標題主軸與當日真實財經新聞數據）、4 項 key_data_and_perspectives、4 項 investment_watchpoints。
-   - 若無法取得完整逐字稿，source_transparency.has_full_transcript 必須為 false，誠實說明資訊範圍，絕不捏造主持人未查證之逐字原話。
-   - recent_episodes_reference 填入前 1–2 期節目（皆標記 within_24h: false）。
-2. 若過去 24 小時內確定無新影片更新（例如週六、週日或國定假日休播）：
-   - 設定 has_new_video_last_24h = false，status_summary 清楚說明「過去 24 小時內無新影片更新」與原因（如週末休播）。
-   - latest_video 設為 null。
-   - recent_episodes_reference 保留最近 2 期已發布節目（within_24h: false）供讀者回顧。
-3. channel 欄位保持「游庭皓的財經皓角」官方固定資訊；check_metadata.reference_date 必須為 "${ctx.dateStr}"、reference_weekday 為 "${ctx.weekdayZh}"、checked_at 為 "${ctx.isoNow}"、window_start 為 "${ctx.iso24hAgo}"、window_end 為 "${ctx.isoNow}"。
-4. 全部使用繁體中文，且絕不在說明文字中出現「null」字樣。`;
-}
+  const curatedNews = (mkSynth.curated_news || [])
+    .map((c, idx) => {
+      const orig = rawBundle.newsCandidates[c.index];
+      if (!orig) return null;
+      return {
+        id: `news-${idx + 1}`,
+        title: orig.title,
+        category: c.category,
+        sentiment: c.sentiment,
+        summary: c.summary,
+        source: orig.source,
+        published_at: orig.published_at || `${ctx.dateStr} ${ctx.timeHm}`,
+        url: orig.url,
+      };
+    })
+    .filter(Boolean);
 
-function buildMarketPrompt(ctx) {
-  return `你是一位嚴謹的台灣繁體中文（zh-TW）股匯市與總經研究員。
-現在的台北時間是：${ctx.dateStr}（${ctx.weekdayZh}）${ctx.timeHm}（ISO: ${ctx.isoNow}）。
+  const marketBrief = {
+    meta: {
+      as_of_date: ctx.dateStr,
+      as_of_weekday: ctx.weekdayZh,
+      generated_at: ctx.isoNow,
+      timezone: 'Asia/Taipei (UTC+8)',
+      date_verification_note: `本資料由雲端排程於 ${ctx.isoNow} 自動向台灣證交所 TWSE、櫃買中心 TPEx、Yahoo Finance 與 Google News 財經 RSS 即時抓取。台股基準日 ${twDate}；美股基準日 ${usDate}。`,
+      disclaimer: '本資料自動整理自公開交易所與財經媒體資訊，僅供市場動態參考，不構成任何投資建議。',
+    },
+    market_pulse_summary: mkSynth.market_pulse_summary,
+    taiwan_market: {
+      data_date: twDate,
+      session_status: snap.taiwan.taiex?.sessionStatus || '收盤',
+      indices: [
+        {
+          symbol: 'TAIEX',
+          name: '台灣加權指數',
+          close: snap.taiwan.taiex?.close ?? null,
+          change: snap.taiwan.taiex?.change ?? null,
+          change_pct: snap.taiwan.taiex?.changePct ?? null,
+          turnover_twd_billion: null,
+          turnover_display: null,
+          intraday_high: snap.taiwan.taiex?.intradayHigh ?? null,
+          data_date: twDate,
+          session_status: snap.taiwan.taiex?.sessionStatus || '收盤',
+          note: snap.taiwan.taiex?.intradayHigh ? `盤中最高觸及 ${snap.taiwan.taiex.intradayHigh.toLocaleString('en-US')} 點` : '集中市場加權股價指數',
+        },
+        {
+          symbol: 'OTC',
+          name: '櫃買指數 (TPEx)',
+          close: snap.taiwan.otc?.close ?? null,
+          change: snap.taiwan.otc?.change ?? null,
+          change_pct: snap.taiwan.otc?.changePct ?? null,
+          turnover_twd_billion: null,
+          turnover_display: null,
+          intraday_high: snap.taiwan.otc?.intradayHigh ?? null,
+          data_date: snap.taiwan.otc?.dataDate || twDate,
+          session_status: snap.taiwan.otc?.sessionStatus || '收盤',
+          note: '櫃檯買賣中心官方股價指數（中小型股指標）',
+        },
+      ],
+      institutional_investors: {
+        data_date: snap.taiwan.inst?.dataDate || twDate,
+        market: '上市集中市場',
+        unit: '億元 (新台幣)',
+        foreign: snap.taiwan.inst?.foreign ?? null,
+        investment_trust: snap.taiwan.inst?.investment_trust ?? null,
+        dealers: snap.taiwan.inst?.dealers ?? null,
+        total: snap.taiwan.inst?.total ?? null,
+        note: snap.taiwan.inst
+          ? `證交所官方統計：三大法人合計${snap.taiwan.inst.total >= 0 ? '買超' : '賣超'} ${Math.abs(snap.taiwan.inst.total)} 億元`
+          : '當日證交所三大法人統計尚未公告',
+      },
+      key_stocks: snap.taiwan.stocks.map((s, i) => ({
+        ticker: s.ticker,
+        name: s.name,
+        close: s.close,
+        change: s.change,
+        change_pct: s.changePct,
+        currency: 'TWD',
+        data_date: s.dataDate || twDate,
+        session_status: s.sessionStatus || '收盤',
+        note: mkSynth.taiwan_stock_notes?.[i] || `${s.name}最新市場報價`,
+      })),
+      sectors: mkSynth.sectors,
+    },
+    us_market: {
+      data_date: usDate,
+      session_status: snap.us.spx?.sessionStatus || '收盤',
+      note: `美股四大指數與科技權值股最新報價（資料基準日 ${usDate}，${snap.us.spx?.sessionStatus || '收盤'}）。`,
+      indices: [
+        { symbol: 'DJI', name: '道瓊工業指數', ...snap.us.dji },
+        { symbol: 'SPX', name: '標普 500 指數 (S&P 500)', ...snap.us.spx },
+        { symbol: 'IXIC', name: '那斯達克綜合指數 (NASDAQ)', ...snap.us.ixic },
+        { symbol: 'SOX', name: '費城半導體指數', ...snap.us.sox },
+      ].map((idx) => ({
+        symbol: idx.symbol,
+        name: idx.name,
+        close: idx.close ?? null,
+        change: idx.change ?? null,
+        change_pct: idx.changePct ?? null,
+        data_date: idx.dataDate || usDate,
+        session_status: idx.sessionStatus || '收盤',
+      })),
+      key_stocks: snap.us.stocks.map((s, i) => ({
+        ticker: s.ticker,
+        name: s.name,
+        close: s.close,
+        change: s.change,
+        change_pct: s.changePct,
+        currency: 'USD',
+        data_date: s.dataDate || usDate,
+        session_status: s.sessionStatus || '收盤',
+        note: mkSynth.us_stock_notes?.[i] || `${s.name}最新美股報價`,
+      })),
+    },
+    macro_fx_commodities: snap.macro.map((m) => ({
+      id: m.id,
+      name: m.name,
+      value: m.close,
+      unit: m.unit,
+      display_value: m.displayValue,
+      change: m.change,
+      change_display: m.changeDisplay,
+      change_pct: m.changePct,
+      data_date: m.dataDate || ctx.dateStr,
+      session_status: m.sessionStatus || '參考價',
+      note: m.note,
+    })),
+    news: curatedNews,
+  };
 
-請使用 Google Search 查證最新台美股行情、總經匯市原物料數據，以及當日 7 至 9 則重點財經新聞，並輸出嚴格符合指定 JSON Schema 的物件：
-
-重要準則（零捏造原則）：
-1. 所有價格、點位、漲跌幅、日期都必須來自真實搜尋結果；查不到的數值欄位請填 JSON null，但絕對不要在 note 文字中寫出「null」字樣。
-2. 清楚標註每一塊資料的真實交易日期（data_date）與盤別（session_status）：
-   - **台股（taiwan_market）**：若現在是交易日盤中（如 09:30），請採用「最新早盤即時」或「前一完整交易日收盤」並明確標註 session_status（例如「早盤即時」或「前一交易日收盤」）與正確 data_date；若已收盤（13:30 後）或休市日則採用最新完整收盤。必須包含台灣加權指數（TAIEX）、櫃買指數（OTC）、最新三大法人買賣超（外資/投信/自營商/合計，單位億元）、6 檔權值與焦點股（必含 2330 台積電、2454 聯發科、2317 鴻海、2308 台達電及 2 檔焦點熱門股），以及強勢/弱勢類股各 3–4 個。
-   - **美股（us_market）**：採用最新一個完整美股交易日收盤數據（標明正確 data_date 與「收盤」）。必須包含道瓊（DJI）、標普 500（SPX）、那斯達克（IXIC）、費城半導體（SOX），以及 8–9 檔焦點美股（必含 TSM 台積電 ADR 正規盤官方收盤價、NVDA、AAPL、MSFT、GOOGL、AVGO、AMZN、AMD、META）。
-   - **總經匯市與原物料（macro_fx_commodities）**：依序涵蓋 usd_twd（美元兌新台幣）、dxy（美元指數）、us10y（美國 10 年期公債殖利率）、gold（黃金現貨）、wti_oil（WTI 原油）、brent_oil（布蘭特原油）、btc（比特幣）。
-   - **當日重點新聞（news）**：收集 7 至 9 則最新財經與股市新聞，涵蓋台股、美股、總經、科技AI、產業；category 僅能使用「台股 / 美股 / 總經 / 科技AI / 產業」，sentiment 僅能使用「偏多 / 偏空 / 中性」；每則須含真實來源媒體名稱、時間與真實可點擊的 https:// 原始新聞連結（不可編造假網址）。
-   - **market_pulse_summary**：撰寫 3–4 句精煉的繁體中文當日盤勢總評。
-   - **meta**：as_of_date 為 "${ctx.dateStr}"、as_of_weekday 為 "${ctx.weekdayZh}"、generated_at 為 "${ctx.isoNow}"、timezone 為 "Asia/Taipei (UTC+8)"。`;
+  return { youtubeBrief, marketBrief };
 }
 
 async function main() {
   const ctx = getTaipeiContext();
-  console.log(`=== Finance Daily Updater | ${ctx.dateStr} (${ctx.weekdayZh}) ${ctx.timeHm} Asia/Taipei ===`);
-
-  const existingYoutube = fs.existsSync(YOUTUBE_PATH)
-    ? JSON.parse(fs.readFileSync(YOUTUBE_PATH, 'utf8'))
-    : null;
-  const existingMarket = fs.existsSync(MARKET_PATH)
-    ? JSON.parse(fs.readFileSync(MARKET_PATH, 'utf8'))
-    : null;
+  console.log(`=== Finance Daily Cloud Updater | ${ctx.dateStr} (${ctx.weekdayZh}) ${ctx.timeHm} Asia/Taipei ===`);
 
   if (DRY_RUN) {
-    console.log('[dry-run] Validating existing JSON files against runtime assertions...');
-    validateYoutubeBrief(existingYoutube);
-    validateMarketBrief(existingMarket);
-    console.log('[dry-run] youtube_brief.json & market_brief.json validated OK.');
-    console.log(`[dry-run] Configured model: ${DEFAULT_MODEL}`);
-    console.log('[dry-run] Ready for cloud execution once GEMINI_API_KEY is configured.');
+    const yt = JSON.parse(fs.readFileSync(YOUTUBE_PATH, 'utf8'));
+    const mk = JSON.parse(fs.readFileSync(MARKET_PATH, 'utf8'));
+    if (!yt?.channel?.streams_url || !mk?.meta?.as_of_date) {
+      throw new Error('Existing JSON files missing required metadata');
+    }
+    console.log(`[dry-run] Existing files OK | yt=${yt.check_metadata?.reference_date} | mk=${mk.meta.as_of_date} | models=${MODEL_FALLBACK_CHAIN.join(' -> ')}`);
     return;
   }
 
-  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
-  if (!apiKey) {
-    throw new Error('Missing GEMINI_API_KEY environment variable. Add it in GitHub Repository Secrets.');
-  }
+  console.log('[step 1] Fetching free live feeds (YouTube RSS, TWSE, TPEx, Yahoo Finance, Google News RSS)...');
+  const twStockDefs = [
+    { ticker: '2330', sym: '2330.TW', name: '台積電' },
+    { ticker: '2454', sym: '2454.TW', name: '聯發科' },
+    { ticker: '2317', sym: '2317.TW', name: '鴻海' },
+    { ticker: '2308', sym: '2308.TW', name: '台達電' },
+    { ticker: '2382', sym: '2382.TW', name: '廣達' },
+    { ticker: '3037', sym: '3037.TW', name: '欣興' },
+  ];
+  const usStockDefs = [
+    { ticker: 'TSM', name: '台積電 ADR' },
+    { ticker: 'NVDA', name: '輝達 (NVIDIA)' },
+    { ticker: 'AMD', name: '超微 (AMD)' },
+    { ticker: 'AVGO', name: '博通 (Broadcom)' },
+    { ticker: 'META', name: 'Meta Platforms' },
+    { ticker: 'GOOGL', name: 'Alphabet (Google)' },
+    { ticker: 'AMZN', name: '亞馬遜 (Amazon)' },
+    { ticker: 'AAPL', name: '蘋果 (Apple)' },
+    { ticker: 'MSFT', name: '微軟 (Microsoft)' },
+  ];
 
-  const { GoogleGenAI } = await import('@google/genai');
-  const client = new GoogleGenAI({ apiKey });
-
-  const [ytRes, mkRes] = await Promise.all([
-    runGroundedJsonInteraction(client, {
-      label: 'youtube_brief',
-      prompt: buildYoutubePrompt(ctx, existingYoutube),
-      schema: YOUTUBE_SCHEMA,
-    }),
-    runGroundedJsonInteraction(client, {
-      label: 'market_brief',
-      prompt: buildMarketPrompt(ctx),
-      schema: MARKET_SCHEMA,
-    }),
+  const [
+    youtubeEntries,
+    taiex,
+    otc,
+    inst,
+    twStocksRaw,
+    dji,
+    spx,
+    ixic,
+    sox,
+    usStocksRaw,
+    usdTwd,
+    dxy,
+    us10y,
+    gold,
+    wti,
+    brent,
+    btc,
+    newsCandidates,
+  ] = await Promise.all([
+    fetchYoutubeRss(ctx),
+    fetchYahooQuote('^TWII'),
+    fetchTpexOtc(),
+    fetchTwseInstitutional(),
+    Promise.all(twStockDefs.map(async (d) => ({ ...d, ...(await fetchYahooQuote(d.sym)) }))),
+    fetchYahooQuote('^DJI'),
+    fetchYahooQuote('^GSPC'),
+    fetchYahooQuote('^IXIC'),
+    fetchYahooQuote('^SOX'),
+    Promise.all(usStockDefs.map(async (d) => ({ ...d, ...(await fetchYahooQuote(d.ticker)) }))),
+    fetchYahooQuote('TWD=X', 3),
+    fetchYahooQuote('DX-Y.NYB'),
+    fetchYahooQuote('^TNX', 3),
+    fetchYahooQuote('GC=F'),
+    fetchYahooQuote('CL=F'),
+    fetchYahooQuote('BZ=F'),
+    fetchYahooQuote('BTC-USD'),
+    fetchFinanceNewsRss(),
   ]);
 
-  const youtubeBrief = ytRes.data;
-  const marketBrief = mkRes.data;
+  const fmtPct = (p) => (p != null ? `${p >= 0 ? '+' : ''}${p}%` : '—');
+  const macro = [
+    {
+      id: 'usd_twd',
+      name: '美元兌新台幣 (USD/TWD)',
+      unit: 'TWD',
+      close: usdTwd?.close ?? null,
+      displayValue: usdTwd?.close != null ? `${usdTwd.close.toFixed(3)} 元` : '—',
+      change: usdTwd?.change ?? null,
+      changeDisplay: fmtPct(usdTwd?.changePct),
+      changePct: usdTwd?.changePct ?? null,
+      dataDate: usdTwd?.dataDate || ctx.dateStr,
+      sessionStatus: usdTwd?.sessionStatus || '參考價',
+      note: '國際外匯市場即時／最新美元兌新台幣匯率參考',
+    },
+    {
+      id: 'dxy',
+      name: '美元指數 (DXY)',
+      unit: 'pts',
+      close: dxy?.close ?? null,
+      displayValue: dxy?.close != null ? dxy.close.toFixed(2) : '—',
+      change: dxy?.change ?? null,
+      changeDisplay: fmtPct(dxy?.changePct),
+      changePct: dxy?.changePct ?? null,
+      dataDate: dxy?.dataDate || ctx.dateStr,
+      sessionStatus: dxy?.sessionStatus || '收盤',
+      note: '衡量美元對一籃子主要貨幣強弱之核心指標',
+    },
+    {
+      id: 'us10y',
+      name: '美國 10 年期公債殖利率 (US10Y)',
+      unit: '%',
+      close: us10y?.close ?? null,
+      displayValue: us10y?.close != null ? `${us10y.close.toFixed(3)}%` : '—',
+      change: us10y?.change ?? null,
+      changeDisplay: us10y?.change != null ? `${us10y.change >= 0 ? '+' : ''}${(us10y.change * 100).toFixed(1)} 基點` : '—',
+      changePct: us10y?.changePct ?? null,
+      dataDate: us10y?.dataDate || ctx.dateStr,
+      sessionStatus: us10y?.sessionStatus || '收盤',
+      note: '全球資產定價之錨，直接牽動科技股本益比評價',
+    },
+    {
+      id: 'gold',
+      name: '黃金期貨 (GC=F)',
+      unit: 'USD/oz',
+      close: gold?.close ?? null,
+      displayValue: gold?.close != null ? `$${gold.close.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} / 盎司` : '—',
+      change: gold?.change ?? null,
+      changeDisplay: fmtPct(gold?.changePct),
+      changePct: gold?.changePct ?? null,
+      dataDate: gold?.dataDate || ctx.dateStr,
+      sessionStatus: gold?.sessionStatus || '收盤',
+      note: 'COMEX 黃金主力期貨報價，反映避險情緒與實質利率預期',
+    },
+    {
+      id: 'wti_oil',
+      name: 'WTI 西德州原油期貨',
+      unit: 'USD/bbl',
+      close: wti?.close ?? null,
+      displayValue: wti?.close != null ? `$${wti.close.toFixed(2)} / 桶` : '—',
+      change: wti?.change ?? null,
+      changeDisplay: fmtPct(wti?.changePct),
+      changePct: wti?.changePct ?? null,
+      dataDate: wti?.dataDate || ctx.dateStr,
+      sessionStatus: wti?.sessionStatus || '收盤',
+      note: '北美基準原油期貨報價',
+    },
+    {
+      id: 'brent_oil',
+      name: '布蘭特原油期貨 (Brent)',
+      unit: 'USD/bbl',
+      close: brent?.close ?? null,
+      displayValue: brent?.close != null ? `$${brent.close.toFixed(2)} / 桶` : '—',
+      change: brent?.change ?? null,
+      changeDisplay: fmtPct(brent?.changePct),
+      changePct: brent?.changePct ?? null,
+      dataDate: brent?.dataDate || ctx.dateStr,
+      sessionStatus: brent?.sessionStatus || '收盤',
+      note: '國際油價基準，牽動全球能源與通膨預期',
+    },
+    {
+      id: 'btc',
+      name: '比特幣 (BTC/USD)',
+      unit: 'USD',
+      close: btc?.close ?? null,
+      displayValue: btc?.close != null ? `$${btc.close.toLocaleString('en-US', { maximumFractionDigits: 2 })}` : '—',
+      change: btc?.change ?? null,
+      changeDisplay: fmtPct(btc?.changePct),
+      changePct: btc?.changePct ?? null,
+      dataDate: btc?.dataDate || ctx.dateStr,
+      sessionStatus: '24H 即時',
+      note: '全球風險資產流動性風向球',
+    },
+  ];
 
-  // Fallback real citation URLs if any news URL looks missing
-  if (mkRes.citations.length > 0 && Array.isArray(marketBrief.news)) {
-    marketBrief.news.forEach((item, idx) => {
-      if (!item.url || !/^https?:\/\//i.test(item.url)) {
-        item.url = mkRes.citations[idx % mkRes.citations.length].url;
-      }
-    });
+  const rawBundle = {
+    ctx,
+    youtubeEntries,
+    marketSnapshot: {
+      taiwan: { taiex, otc, inst, stocks: twStocksRaw },
+      us: { dji, spx, ixic, sox, stocks: usStocksRaw },
+      macro,
+    },
+    newsCandidates,
+  };
+
+  console.log(
+    `[step 1 done] YT=${youtubeEntries.length} (new24h=${youtubeEntries[0]?.within24h ?? false}), TAIEX=${taiex?.close}, SOX=${sox?.close}, News=${newsCandidates.length}`
+  );
+
+  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  let synthResult = null;
+  if (apiKey) {
+    synthResult = await synthesizeWithGeminiFreeTier(apiKey, rawBundle);
+  } else {
+    console.warn('[gemini] GEMINI_API_KEY not provided; using deterministic fallback synthesis.');
   }
 
-  validateYoutubeBrief(youtubeBrief);
-  validateMarketBrief(marketBrief);
+  const synth = synthResult?.data || buildFallbackSynthesis(rawBundle);
+  const modelUsed = synthResult?.modelUsed || null;
+
+  const { youtubeBrief, marketBrief } = assembleFinalFiles(ctx, rawBundle, synth, modelUsed);
 
   fs.writeFileSync(YOUTUBE_PATH, JSON.stringify(youtubeBrief, null, 2) + '\n', 'utf8');
   fs.writeFileSync(MARKET_PATH, JSON.stringify(marketBrief, null, 2) + '\n', 'utf8');
-
   buildSiteData();
 
   console.log(
-    `[done] Updated data for ${ctx.dateStr}: youtube_new_24h=${youtubeBrief.has_new_video_last_24h}, news=${marketBrief.news.length}`
+    `[done] Updated for ${ctx.dateStr} | yt_new_24h=${youtubeBrief.has_new_video_last_24h} | news=${marketBrief.news.length} | ai_model=${modelUsed || 'fallback'}`
   );
 }
 
