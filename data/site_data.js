@@ -1,16 +1,16 @@
 // Auto-generated from data/market_brief.json & data/youtube_brief.json
 window.FINANCE_DAILY_DATA = {
-  "built_at": "2026-12-02T21:33:14+08:00",
+  "built_at": "2026-12-02T22:56:25+08:00",
   "market": {
     "meta": {
       "as_of_date": "2026-12-02",
       "as_of_weekday": "星期三",
-      "generated_at": "2026-12-02T20:38:00+08:00",
+      "generated_at": "2026-12-02T22:55:41+08:00",
       "timezone": "Asia/Taipei (UTC+8)",
-      "date_verification_note": "經即時網路搜尋驗證，今日為 2026 年 12 月 2 日（星期三）。台股與台北外匯新台幣匯率皆為 2026-12-02 正式收盤數據；美股與國際債匯原物料為最新完整交易日 2026-12-01（星期二）收盤數據；比特幣為 2026-12-02 盤中參考價。",
-      "disclaimer": "本資料整理自公開財經媒體與交易所資訊，僅供市場動態參考，不構成任何投資建議。"
+      "date_verification_note": "本資料由雲端排程於 2026-12-02T22:55:41+08:00 自動向台灣證交所 TWSE、櫃買中心 TPEx、Yahoo Finance 與 Google News 財經 RSS 即時抓取。台股基準日 2026-12-02；美股基準日 2026-12-02。",
+      "disclaimer": "本資料自動整理自公開交易所與財經媒體資訊，僅供市場動態參考，不構成任何投資建議。"
     },
-    "market_pulse_summary": "今日（12/2）台股上演劇烈「大怒神」震盪行情，早盤受美股費半狂飆 4.71% 激勵一度大漲逾 1,115 點攻上 42,655.36 點，隨後高檔獲利與解套賣壓全面傾瀉，盤中高低震幅高達 1,771 點，終場收跌 288.03 點（-0.69%）報 41,252.01 點，僅台積電逆勢上漲 1.32% 撐盤，櫃買指數重挫 2.06%、近八成個股收黑。美股前一交易日（12/1）迎來近 30 年最強 12 月晶片股開局，黃仁勳赴眾院閉門聽證初步化解疑慮並攜手 SpaceX 進軍太空 AI，激勵費半暴衝 4.71%、AMD 大漲 8.40%、台積電 ADR 勁揚 3.54%；同時波克夏宣布股神巴菲特於 12/1 辭世（享耆壽 96 歲），象徵價值投資時代落幕。總經面則亮起高利率警訊，美國 11 月 ISM 製造業 PMI 報 55.4% 優於預期，疊加波斯灣油輪遇襲推升油價大漲逾 4%，帶動 10 年期美債殖利率突破 5% 大關收 5.082%、美元指數創 20 個月新高 104.73，台幣收貶 4.8 分至 32.991 元逼近 33 元整數關卡。",
+    "market_pulse_summary": "今日台股加權指數下跌288.03點收在41252.01點，櫃買指數跌2.06%，盤中震盪劇烈；美股四大指數則呈現互見，道瓊指數上漲467.1點或0.92%，標普500微揚，而那斯達克與費半指數小幅收黑。總經方面，美國10年期公債殖利率收在5.076%，黃金期貨勁揚1.49%來到每盎司3681.70美元，反映市場在總經及地緣變數下的謹慎觀望態度。",
     "taiwan_market": {
       "data_date": "2026-12-02",
       "session_status": "收盤",
@@ -21,12 +21,12 @@ window.FINANCE_DAILY_DATA = {
           "close": 41252.01,
           "change": -288.03,
           "change_pct": -0.69,
-          "turnover_twd_billion": 9919.32,
-          "turnover_display": "9,919.32億元",
+          "turnover_twd_billion": null,
+          "turnover_display": null,
           "intraday_high": 42655.36,
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "早盤一度大漲逾 1,115 點至 42,655.36 點，盤中急殺最低見 40,884.15 點，高低震幅達 1,771 點、終結連四紅"
+          "note": "盤中最高觸及 42,655.36 點"
         },
         {
           "symbol": "OTC",
@@ -34,12 +34,12 @@ window.FINANCE_DAILY_DATA = {
           "close": 310.92,
           "change": -6.54,
           "change_pct": -2.06,
-          "turnover_twd_billion": 2205.35,
-          "turnover_display": "2,205.35億元",
-          "intraday_high": null,
+          "turnover_twd_billion": null,
+          "turnover_display": null,
+          "intraday_high": 329.05,
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "中小型股與高價千金股遭遇沉重獲利了結賣壓，跌幅顯著大於集中市場"
+          "note": "櫃檯買賣中心官方股價指數（中小型股指標）"
         }
       ],
       "institutional_investors": {
@@ -47,10 +47,10 @@ window.FINANCE_DAILY_DATA = {
         "market": "上市集中市場",
         "unit": "億元 (新台幣)",
         "foreign": -2.67,
-        "investment_trust": 49.01,
-        "dealers": -56.95,
-        "total": -10.61,
-        "note": "三大法人合計轉為小幅賣超 10.61 億元，投信續挺買超 49.01 億元，自營商調節賣超 56.95 億元、外資微幅賣超 2.67 億元"
+        "investment_trust": 49.14,
+        "dealers": -56.94,
+        "total": -10.47,
+        "note": "證交所官方統計：三大法人合計賣超 10.47 億元"
       },
       "key_stocks": [
         {
@@ -62,7 +62,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "受台積電 ADR 大漲 3.54% 支撐，全場唯一強力撐盤權值王，逆勢上漲 30 元"
+          "note": "台積電（2330）收在2310元，上漲30元，漲幅1.32%，盤中最高達2350元，發揮撐盤作用。"
         },
         {
           "ticker": "2454",
@@ -73,7 +73,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "開高走低重挫逾半根停板，失守 4,000 元整數大關"
+          "note": "聯發科（2454）收在3925元，下跌235元，跌幅5.65%，盤中最高4300元，表現相對弱勢。"
         },
         {
           "ticker": "2317",
@@ -84,7 +84,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "隨大盤開高走低翻黑，短線延續整理格局"
+          "note": "鴻海（2317）收在224元，下跌2.5元，跌幅1.1%，盤中高點為235元。"
         },
         {
           "ticker": "2308",
@@ -95,7 +95,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "高檔 AI 硬體供應鏈遭遇短線獲利調節賣壓，終場收跌 3.43%"
+          "note": "台達電（2308）收在1125元，下跌40元，跌幅3.43%，盤中最高見1225元。"
         },
         {
           "ticker": "2382",
@@ -106,94 +106,90 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "受盤中調節賣壓拖累，終場小跌 1.08%"
+          "note": "廣達（2382）收在273.5元，下跌3元，跌幅1.08%，盤中高點為282.5元。"
         },
         {
-          "ticker": "6443",
-          "name": "元晶",
-          "close": 28.85,
-          "change": null,
-          "change_pct": null,
+          "ticker": "3037",
+          "name": "欣興",
+          "close": 759,
+          "change": -22,
+          "change_pct": -2.82,
           "currency": "TWD",
           "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "輝達攜手 SpaceX 推太空 AI 激勵太空與低軌衛星族群，強鎖亮燈漲停（確切漲跌點數未於公開摘要揭露）"
+          "note": "欣興（3037）收在759元，下跌22元，跌幅2.82%，盤中最高達832元。"
         }
       ],
       "sectors": {
         "strong": [
           {
-            "name": "低軌衛星與太空 AI 概念",
-            "summary": "受輝達攜手 SpaceX 打造太空 AI 運算平台題材激勵，元晶（6443）、燿華（2367）、康舒（6282）亮燈漲停，昇達科、華通抗跌。"
+            "name": "黃金與防禦資產族群",
+            "summary": "受避險情緒推動，COMEX黃金期貨大漲1.49%至3681.70美元/盎司，相關避險及貴金屬概念表現強勢。"
           },
           {
-            "name": "機器人與自動化族群",
-            "summary": "中國宣布管制部分腿式機器人出口引發轉單題材關注，彬台、公準亮燈漲停，大銀微系統、盟立走強。"
+            "name": "權值護盤與特定強勢ETF族群",
+            "summary": "台股在投信買超49.14億元支持下，部分高股息與壓軸除息ETF展現抗跌及穩健配息吸引力。"
           },
           {
-            "name": "貨櫃航運族群",
-            "summary": "受波斯灣油輪襲擊與資金避險輪動支撐，萬海（+3.96%）、陽明、長榮逆勢收紅成為資金避風港。"
-          },
-          {
-            "name": "銅箔基板（CCL）指標股",
-            "summary": "盤面震盪下特定 AI 材料股逆勢突圍，聯茂（6213）大漲 7.72% 表現搶眼。"
+            "name": "美股道瓊權值股",
+            "summary": "道瓊指數終場大漲467.10點（+0.92%），資金流向傳統藍籌與防禦型大型股。"
           }
         ],
         "weak": [
           {
-            "name": "高價千金股與 AI 高價零組件",
-            "summary": "高本益比個股成大盤急殺重災區，川湖（-8.67%）、穎崴（-8.3%）、世芯-KY、大立光、貿聯-KY 重挫逾 7% 至 8%。"
+            "name": "高價IC設計與電子權值股",
+            "summary": "聯發科大跌5.65%，加上費城半導體指數下跌1.18%，拖累整體半導體與高價電子股表現。"
           },
           {
-            "name": "ABF 載板族群",
-            "summary": "昨日強漲後迅速遭獲利調節，南電重挫逾 7% 至 8%，景碩跌近 5%，欣興同步收黑。"
+            "name": "AI概念與高基期晶片股",
+            "summary": "受黃仁勳國會聽證與美國司法部調查晶片走私等消息面干擾，輝達股價收黑3.08%，相關供應鏈震盪加劇。"
           },
           {
-            "name": "金融與傳統傳產",
-            "summary": "外資觀望與台幣貶壓下金融股普遍收黑（上海商銀重挫近 6%），塑膠與油電燃氣族群亦走弱。"
+            "name": "中小型櫃買與PCB飆股族群",
+            "summary": "櫃買指數跌幅達2.06%，部分短期飆漲之PCB股面臨警示與調節賣壓。"
           }
         ]
       }
     },
     "us_market": {
-      "data_date": "2026-12-01",
+      "data_date": "2026-12-02",
       "session_status": "收盤",
-      "note": "美股 12 月首個交易日（12/1）由半導體與 AI 晶片股強勢領漲，費半大漲 4.71% 創近 30 年最強 12 月開局，標普 500 連續三個交易日收高。",
+      "note": "美股四大指數與科技權值股最新報價（資料基準日 2026-12-02，收盤）。",
       "indices": [
         {
-          "symbol": "DJI",
+          "symbol": "^DJI",
           "name": "道瓊工業指數",
-          "close": 50935.33,
-          "change": 111.6,
-          "change_pct": 0.22,
-          "data_date": "2026-12-01",
+          "close": 51402.43,
+          "change": 467.1,
+          "change_pct": 0.92,
+          "data_date": "2026-12-02",
           "session_status": "收盤"
         },
         {
-          "symbol": "SPX",
+          "symbol": "^GSPC",
           "name": "標普 500 指數 (S&P 500)",
-          "close": 7404.2,
-          "change": 59.47,
-          "change_pct": 0.81,
-          "data_date": "2026-12-01",
+          "close": 7422.3,
+          "change": 18.1,
+          "change_pct": 0.24,
+          "data_date": "2026-12-02",
           "session_status": "收盤"
         },
         {
-          "symbol": "IXIC",
+          "symbol": "^IXIC",
           "name": "那斯達克綜合指數 (NASDAQ)",
-          "close": 24800.05,
-          "change": 320.84,
-          "change_pct": 1.31,
-          "data_date": "2026-12-01",
+          "close": 24743.5,
+          "change": -56.55,
+          "change_pct": -0.23,
+          "data_date": "2026-12-02",
           "session_status": "收盤"
         },
         {
-          "symbol": "SOX",
+          "symbol": "^SOX",
           "name": "費城半導體指數",
-          "close": 9883.19,
-          "change": 444.48,
-          "change_pct": 4.71,
-          "data_date": "2026-12-01",
+          "close": 9766.77,
+          "change": -116.42,
+          "change_pct": -1.18,
+          "data_date": "2026-12-02",
           "session_status": "收盤"
         }
       ],
@@ -201,101 +197,101 @@ window.FINANCE_DAILY_DATA = {
         {
           "ticker": "TSM",
           "name": "台積電 ADR",
-          "close": 378.32,
-          "change": null,
-          "change_pct": 3.54,
+          "close": 374.06,
+          "change": -4.26,
+          "change_pct": -1.13,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "隨費半強飆 4.71% 同步大漲 3.54%，帶動 12/2 台股台積電逆勢撐盤"
+          "note": "台積電 ADR（TSM）收在374.06美元，下跌4.26美元，跌幅1.13%。"
         },
         {
           "ticker": "NVDA",
           "name": "輝達 (NVIDIA)",
-          "close": 156.67,
-          "change": null,
-          "change_pct": 2.7,
+          "close": 151.84,
+          "change": -4.83,
+          "change_pct": -3.08,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "黃仁勳赴眾院閉門聽證澄清疑雲獲市場正面解讀，並於 GTC 宣布攜手 SpaceX 推進太空 AI"
+          "note": "輝達（NVDA）收在151.84美元，下跌4.83美元，跌幅3.08%。"
         },
         {
           "ticker": "AMD",
           "name": "超微 (AMD)",
-          "close": 463.7,
-          "change": null,
-          "change_pct": 8.4,
+          "close": 466.97,
+          "change": 3.27,
+          "change_pct": 0.71,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "半導體資金全面回流領頭羊，單日強勢狂飆 8.40%"
+          "note": "超微（AMD）收在466.97美元，上漲3.27美元，漲幅0.71%。"
         },
         {
           "ticker": "AVGO",
           "name": "博通 (Broadcom)",
-          "close": 341.86,
-          "change": null,
-          "change_pct": 5.41,
+          "close": 339.28,
+          "change": -2.58,
+          "change_pct": -0.75,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "客製化 AI 晶片需求動能強勁，勁揚逾 5%"
+          "note": "博通（AVGO）收在339.28美元，下跌2.58美元，跌幅0.75%。"
         },
         {
           "ticker": "META",
           "name": "Meta Platforms",
-          "close": 647.97,
-          "change": null,
-          "change_pct": 2.29,
+          "close": 644.63,
+          "change": -3.34,
+          "change_pct": -0.52,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "科技巨頭反彈氣勢延續，漲逾 2%"
+          "note": "Meta Platforms（META）收在644.63美元，下跌3.34美元，跌幅0.52%。"
         },
         {
           "ticker": "GOOGL",
           "name": "Alphabet (Google)",
-          "close": 299.98,
-          "change": null,
-          "change_pct": 1.63,
+          "close": 295.47,
+          "change": -4.51,
+          "change_pct": -1.5,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "延續前日大漲氣勢，逼近 300 美元整數大關"
+          "note": "Alphabet（GOOGL）收在295.47美元，下跌4.51美元，跌幅1.5%。"
         },
         {
           "ticker": "AMZN",
           "name": "亞馬遜 (Amazon)",
-          "close": 262.48,
-          "change": null,
-          "change_pct": 1.45,
+          "close": 264.37,
+          "change": 1.89,
+          "change_pct": 0.72,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "AWS re:Invent AI 企業新品利多持續發酵"
+          "note": "亞馬遜（AMZN）收在264.37美元，上漲1.89美元，漲幅0.72%。"
         },
         {
           "ticker": "AAPL",
           "name": "蘋果 (Apple)",
-          "close": 351.19,
-          "change": null,
-          "change_pct": -0.79,
+          "close": 351.09,
+          "change": -0.1,
+          "change_pct": -0.03,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "資金集中回流 AI 晶片股，蘋果連續第二個交易日小幅拉回"
+          "note": "蘋果（AAPL）收在351.09美元，下跌0.1美元，跌幅0.03%。"
         },
         {
           "ticker": "MSFT",
           "name": "微軟 (Microsoft)",
-          "close": 475.46,
-          "change": null,
-          "change_pct": -2.41,
+          "close": 473.49,
+          "change": -1.97,
+          "change_pct": -0.41,
           "currency": "USD",
-          "data_date": "2026-12-01",
+          "data_date": "2026-12-02",
           "session_status": "收盤",
-          "note": "在大型科技股中表現偏弱，收跌 2.41%"
+          "note": "微軟（MSFT）收在473.49美元，下跌1.97美元，跌幅0.41%。"
         }
       ]
     },
@@ -303,15 +299,15 @@ window.FINANCE_DAILY_DATA = {
       {
         "id": "usd_twd",
         "name": "美元兌新台幣 (USD/TWD)",
-        "value": 32.991,
+        "value": 32.96,
         "unit": "TWD",
-        "display_value": "32.991 元",
-        "change": 0.048,
-        "change_display": "貶值 4.8 分",
-        "change_pct": 0.15,
+        "display_value": "32.960 元",
+        "change": 0.087,
+        "change_display": "+0.26%",
+        "change_pct": 0.26,
         "data_date": "2026-12-02",
         "session_status": "收盤",
-        "note": "隨強勢美元創高與台股翻黑走貶，終場收 32.991 元逼近 33 元大關，台北外匯成交金額 18.8 億美元"
+        "note": "國際外匯市場即時／最新美元兌新台幣匯率參考"
       },
       {
         "id": "dxy",
@@ -319,169 +315,159 @@ window.FINANCE_DAILY_DATA = {
         "value": 104.73,
         "unit": "pts",
         "display_value": "104.73",
-        "change": null,
-        "change_display": "+0.28%",
-        "change_pct": 0.28,
-        "data_date": "2026-12-01",
+        "change": 0.01,
+        "change_display": "+0.01%",
+        "change_pct": 0.01,
+        "data_date": "2026-12-02",
         "session_status": "收盤",
-        "note": "美國 11 月 ISM 製造業 PMI 優於預期，推升美元指數再創近 20 個月新高"
+        "note": "衡量美元對一籃子主要貨幣強弱之核心指標"
       },
       {
         "id": "us10y",
         "name": "美國 10 年期公債殖利率 (US10Y)",
-        "value": 5.082,
+        "value": 5.076,
         "unit": "%",
-        "display_value": "5.082%",
-        "change": null,
-        "change_display": "大漲逾 12 基點",
-        "change_pct": null,
-        "data_date": "2026-12-01",
+        "display_value": "5.076%",
+        "change": 0.022,
+        "change_display": "+2.2 基點",
+        "change_pct": 0.44,
+        "data_date": "2026-12-02",
         "session_status": "收盤",
-        "note": "一舉突破 5% 心理大關，反映 ISM 數據強勁、油價大漲與聯準會鷹派定價壓力"
+        "note": "全球資產定價之錨，直接牽動科技股本益比評價"
       },
       {
         "id": "gold",
-        "name": "黃金現貨 (XAU/USD)",
-        "value": 3606.62,
+        "name": "黃金期貨 (GC=F)",
+        "value": 3681.7,
         "unit": "USD/oz",
-        "display_value": "$3,606.62 / 盎司",
-        "change": null,
-        "change_display": "-0.56%",
-        "change_pct": -0.56,
-        "data_date": "2026-12-01",
+        "display_value": "$3,681.70 / 盎司",
+        "change": 54,
+        "change_display": "+1.49%",
+        "change_pct": 1.49,
+        "data_date": "2026-12-02",
         "session_status": "收盤",
-        "note": "受強勢美元與美債殖利率飆破 5% 雙重壓抑，衝高回落險守 3,600 美元關口"
+        "note": "COMEX 黃金主力期貨報價，反映避險情緒與實質利率預期"
       },
       {
         "id": "wti_oil",
         "name": "WTI 西德州原油期貨",
-        "value": 86.31,
+        "value": 87.85,
         "unit": "USD/bbl",
-        "display_value": "$86.31 / 桶",
-        "change": null,
-        "change_display": "+4.62%",
-        "change_pct": 4.62,
-        "data_date": "2026-12-01",
+        "display_value": "$87.85 / 桶",
+        "change": 1.44,
+        "change_display": "+1.67%",
+        "change_pct": 1.67,
+        "data_date": "2026-12-02",
         "session_status": "收盤",
-        "note": "波斯灣油輪襲擊事件頻傳引發中東供應中斷擔憂，油價單日強彈逾 4.6%"
+        "note": "北美基準原油期貨報價"
       },
       {
         "id": "brent_oil",
         "name": "布蘭特原油期貨 (Brent)",
-        "value": 94.62,
+        "value": 93.41,
         "unit": "USD/bbl",
-        "display_value": "$94.62 / 桶",
-        "change": null,
-        "change_display": "+4.42%",
-        "change_pct": 4.42,
-        "data_date": "2026-12-01",
+        "display_value": "$93.41 / 桶",
+        "change": -1.38,
+        "change_display": "-1.46%",
+        "change_pct": -1.46,
+        "data_date": "2026-12-02",
         "session_status": "收盤",
-        "note": "中東航運地緣風險急劇升溫，布蘭特原油勁揚 4.42% 逼近 95 美元"
+        "note": "國際油價基準，牽動全球能源與通膨預期"
       },
       {
         "id": "btc",
         "name": "比特幣 (BTC/USD)",
-        "value": 60014,
+        "value": 59711.2,
         "unit": "USD",
-        "display_value": "$60,014",
-        "change": null,
-        "change_display": "-1.60%（盤中區間震盪）",
-        "change_pct": -1.6,
+        "display_value": "$59,711.2",
+        "change": 89.62,
+        "change_display": "+0.15%",
+        "change_pct": 0.15,
         "data_date": "2026-12-02",
-        "session_status": "盤中參考",
-        "note": "受高美債殖利率與現貨 ETF 持續淨流出壓抑，盤中於 59,500–60,300 美元區間震盪，市場緊盯 5.5 萬至 5.8 萬美元支撐"
+        "session_status": "24H 即時",
+        "note": "全球風險資產流動性風向球"
       }
     ],
     "news": [
       {
         "id": "news-1",
-        "title": "股神巴菲特安詳辭世享耆壽 96 歲 波克夏平穩交棒象徵價值投資時代落幕",
-        "category": "美股",
-        "sentiment": "中性",
-        "summary": "波克夏·海瑟威正式宣布傳奇投資大師華倫·巴菲特於美國時間 2026 年 12 月 1 日安詳辭世，享耆壽 96 歲。巴菲特掌舵波克夏長達 60 年、打造逾 1.1 兆美元企業帝國，並早於 2025 年底由 Greg Abel 接任執行長、2026 年 9 月由 Howard Buffett 接任董事長，公司營運交棒平穩，其善良與複利哲學深植全球投資史。",
-        "source": "商業周刊 / 天下雜誌 / 波克夏官網",
-        "published_at": "2026-12-02 07:30",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXv5z6P6Rw9IwJCY5nLkO9zo742YIGgXIOVFS2kCzOeNB5NucptafRTWouClmQU4ZIzS-_gWaMaKdh10vOL-72Wzak9KlloB6EZ4mutvvDZDYEbXN2u7Svfdxuk0yC_K-_AaM3otyuBDqRvaiMROgPfIn70AJQlzat3QVVLjxkRnXPpuvT"
+        "title": "富邦投顧陳奕光看台股年底挑戰「黃仁勳防線」！農曆年前戰5萬點 全年上看5.5萬",
+        "category": "台股",
+        "sentiment": "偏多",
+        "summary": "富邦投顧陳奕光看好台股年底挑戰黃仁勳防線，農曆年前有機會戰5萬點，全年上看5.5萬點。這反映出機構法人對中長線台股基本面與AI供應鏈實力的強烈信心。",
+        "source": "Yahoo股市",
+        "published_at": "2026-12-02 20:36",
+        "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQYjdFT1dDTk5McmtheUk4ZWpjM0M3UmxkTjFYaVlOekZyLU16RWx0Y3RvdVpwTnJuY3lQY3JUQWhVUUJidHQ5WF80X1pzdmswZFEyTHZzNTRyRmJETXJRaUlVdmg4NldBQVZYWGR6WFRWVjIxaEMzZjFtb0V4VUFFb3FIUUcxZS10a0pfX1V6OXFucWlpN1o4dW1LTUllbHp5U0cyNTdFMVJiM3ZRQ0xqQ3p5SmhwRTAzZTZud056ekRuVFdKSFRYNmpCTTRFUldBbGtFbWpfTnlxWVByd1VPOXhSenNMM2FYYnBNN3Bwd1VZRWVsLU9yTXhMZV9va05aWVRCOUpTZV9UYlR1QlI4WDNVb0puTzRENi16T2V3TlcyYTlFRm44ZmVYUUpXWEJtd3htclo0RTFfeloxQ002UWJXN3d3bTRoZDY1Y081WVBFQmhZREY0RnBrUU5PTW1CaVpsVlYtVDlHZjZzOWd2VlR0NWRyckFoUWRjSnhnLTFrTm9YWFc4Z3QxZ0JTNE9vUmlzdEVPZkFqUy1JUWVreTFYV0huNm45OTNRNWZISE0xcG9kdUd0U1RpNFBzNXZlVEt6X0tXc0VNWjZXX3Y3OWRLUy10MWU0?oc=5"
       },
       {
         "id": "news-2",
-        "title": "台股上演大怒神高低震盪 1,771 點！收跌 288 點報 41,252 點、僅台積電獨撐",
+        "title": "台積電漲30元撐不住台股溜滑梯跌288點這檔能源股連收3根漲停板- 證券",
         "category": "台股",
         "sentiment": "偏空",
-        "summary": "12 月 2 日台股受美股費半大漲激勵早盤狂飆逾 1,115 點攻上 42,655.36 點，隨後高檔獲利了結賣壓全面傾瀉，最低急殺至 40,884.15 點，終場收跌 288.03 點（-0.69%）報 41,252.01 點、成交 9,919 億元。台積電逆勢漲 30 元收 2,310 元撐盤，但聯發科重挫 5.65%、櫃買指數跌 2.06%，近八成上市櫃個股收黑。",
-        "source": "聯合新聞網 / 風傳媒",
-        "published_at": "2026-12-02 14:30",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpYb0tcJ0bmuygGplgqDdMtRGy5-7zQG2wajBT48quka-bvlEbenFydgIvRqO8VxMFReSVzZojYfh8j19KkyvYSnHwSPL3hDthe8K9P5hrHPiTp7ds06T5r2aBn8pxk8pqwRE="
+        "summary": "台股今日雖有台積電漲30元撐盤，但指數終場仍大跌288點失守多處高點，櫃買指數更跌逾2%。市場資金在部分能源股強勢連漲之際，整體盤面呈現拉回整理格局。",
+        "source": "工商時報",
+        "published_at": "2026-12-02 13:59",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FdEwwR05aamRnUDZURFV6VHNhREV6cHplUmJwWkZYYzFqWEpYcmpHSGJuYWVmMkk1N3BmblNZcmIySDRZNjNFbnZNdWN0N0JjQjNqdnRHa0VVRjhPQlRB?oc=5"
       },
       {
         "id": "news-3",
-        "title": "費半狂飆 4.71% 創近 30 年最強 12 月開局！全球晶片股市值單日暴增逾 5,000 億美元",
-        "category": "美股",
-        "sentiment": "偏多",
-        "summary": "歷經 11 月深度震盪後，美股半導體板塊在 12 月首日（12/1）強勢大反攻，費城半導體指數飆漲 4.71% 收 9,883.19 點，全球晶片股單日總市值激增逾 5,000 億美元。AMD 暴漲 8.40%、博通勁揚 5.41%、台積電 ADR 上漲 3.54% 收 378.32 美元，帶領標普 500 連三紅。",
-        "source": "鉅亨網 / 聯合新聞網",
-        "published_at": "2026-12-02 06:45",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt0ZgO5qPfKqZW-LiLtVXg7UIA35fXEBAa9kzn5_FamRL-IAFvYkUxYdODvhXAXYEL8PcOw8aYY3MjssEoe3WBuB7oEKDzAFn8frXAsj0dkn9NNTsBxin1SUbv"
+        "title": "若黃仁勳被起訴台股會怎樣？陳嘉偉「今盤中震盪超過1,700點」示警：AI未爆彈未拆",
+        "category": "台股",
+        "sentiment": "偏空",
+        "summary": "分析師陳嘉偉針對黃仁勳相關事件示警，指盤中震盪超過1700點顯示市場潛在AI未爆彈尚未完全拆除。投資人應嚴控持股風險，防範消息面帶來的劇烈波動。",
+        "source": "UDN",
+        "published_at": "2026-12-02 15:26",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBja0pLenYwZG95cWt0aXhWSDFlNkpXTk5haHd0RFhSb0d1QjlvT1AyNEdBbExZY2NrajRqZ2pBRnNwX2JOU3RYQ2FnVWZ6RGprbVHSAVdBVV95cUxNbDlsTXlnSkxPVEtGRmlOMWpHRFZuZktHNUItMnlKRTdNbmFVNXd6ekFfUEJ0S0JveTIxdWFQUGpTd3hFMlg2cURrSWRlTEUydE1LSUFYSm8?oc=5"
       },
       {
         "id": "news-4",
-        "title": "黃仁勳眾院閉門聽證澄清疑雲 輝達 GTC 攜手 SpaceX 進軍太空 AI 算力",
-        "category": "科技AI",
+        "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈",
+        "category": "美股",
         "sentiment": "偏多",
-        "summary": "輝達執行長黃仁勳於美東 12/1 出席美國眾議院閉門質詢，強硬澄清未提供機密資訊且絕非間諜，初步緩解市場擔憂，激勵輝達收漲 2.70% 至 156.67 美元。同時輝達於華府 GTC 重磅宣布攜手 SpaceX，將專為太空環境設計的 AI 運算平台送上火箭進入軌道，點火台股元晶、燿華、康舒等太空概念股強鎖漲停。",
-        "source": "聯合新聞網 / 鉅亨網",
-        "published_at": "2026-12-02 09:15",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEspkPi1SnXfay8F4LgSPd6KH5f5ClYVltEXF4viBrAxu6s-D_p1iF9Cib33hqmp3evPUE83WTZAyS6HKQzuVB_NB1o0TU0MOxCUHS3lkrDkcNQeysUAj2KyK77UE9WLY6a4ms="
+        "summary": "美股盤後表現顯示AI交易熱情再起，標普500與那斯達克指數迎來12月開紅盤。輝達等晶片股在經歷先前修正後展現反彈力道。",
+        "source": "鉅亨網",
+        "published_at": "2026-12-02 05:43",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PcHFYaUdubmFHRWZrd3lkSHNrUDEwa2pSSHFrdmV0MXhqQk5fSnFta21pYTU4UlZIbDlrck14Qnk3cXBXM005XzhZTQ?oc=5"
       },
       {
         "id": "news-5",
-        "title": "美國 11 月 ISM 製造業 PMI 報 55.4% 優於預期 10 年期美債殖利率飆破 5% 大關",
-        "category": "總經",
-        "sentiment": "偏空",
-        "summary": "美國 11 月 ISM 製造業 PMI 錄得 55.4%，優於市場預期的 55.0% 並寫下連續 11 個月擴張，新訂單與就業分項同步增強。強勁經濟數據強化聯準會鷹派定價，推動 10 年期美債殖利率單日大漲逾 12 個基點突破 5% 大關收報 5.082%，美元指數創 20 個月新高 104.73，壓抑金價與高估值資產。",
-        "source": "群益期貨 / PR Newswire",
-        "published_at": "2026-12-02 08:10",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-trvVmIoatLdwmaKgDQtiJTj9CHhznW7N4vb2KB_d2TdLy6qgtConPbXrMA3Ltibq0VV8PAPfA5XzPGjF2Rm3hlNe_KN0ExN_mfNwuOyixAYhq61-QpgecQl77Y6Hg_H0Sf3ZkVx__O0Hqjiz1wD-JNNPzyZ70iGZ3OUm2Fe0TON67TfeR5kbrWkR"
+        "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
+        "category": "產業",
+        "sentiment": "中性",
+        "summary": "鴻海證實遭受網路攻擊，駭客宣稱取得55GB資料。事件後續對公司資安防護與營運的實際影響仍待進一步釐清與評估。",
+        "source": "自由財經",
+        "published_at": "2026-12-02 19:00",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94UEhnMVE0N2w5RFJ5ai1sam1HYUZvWndPMTRJLTVVQW9zT2wzby1CV3RmWXdiSUltU21wN1pyTnBtT0FpV1FYWlJJb0sxa0hmVzZ5N2RNLUUzZWpIUHJJ0gFkQVVfeXFMTi1QU09ZNS1wb05CTzczSmhtdXRnY3BOcEp0UzFSbWtMbEV0Nl92MEdGZU40Q29hWG54UUlUMG9qaWwzTV8yOUtHc0ptUDJ1M2lZZG0wcW5tS2tZNnN3eDZrSkktag?oc=5"
       },
       {
         "id": "news-6",
-        "title": "波斯灣油輪遇襲引發供應憂慮！WTI 原油飆漲 4.62%、布蘭特逼近 95 美元",
+        "title": "美國司法部向輝達發出傳票！傳喚協助調查晶片走私中國",
         "category": "總經",
         "sentiment": "偏空",
-        "summary": "波斯灣海域油輪襲擊事件頻傳，引發市場對中東能源航運與原油供應中斷的擔憂，國際油價單日強勢反彈。WTI 西德州原油大漲 4.62% 收報每桶 86.31 美元，布蘭特原油勁揚 4.42% 至 94.62 美元，不僅推升通膨隱憂，亦帶動台股貨櫃航運三雄逆勢抗跌收紅。",
-        "source": "群益期貨",
-        "published_at": "2026-12-02 08:30",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-trvVmIoatLdwmaKgDQtiJTj9CHhznW7N4vb2KB_d2TdLy6qgtConPbXrMA3Ltibq0VV8PAPfA5XzPGjF2Rm3hlNe_KN0ExN_mfNwuOyixAYhq61-QpgecQl77Y6Hg_H0Sf3ZkVx__O0Hqjiz1wD-JNNPzyZ70iGZ3OUm2Fe0TON67TfeR5kbrWkR"
+        "summary": "美國司法部正式向輝達發出傳票，傳喚其協助調查晶片走私中國事件。此舉加深了市場對美中科技戰與出口管制落實的疑慮。",
+        "source": "鉅亨網",
+        "published_at": "2026-12-02 13:00",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nd2F3UUszZ0ZUUENPVWs5TGdUcXJ0OXdSYUkzSHRBa3pYSi1EQkFTdnVFdkp0WVdVRzJ5V2FhQ05Ea2hoUE9EUmNOOA?oc=5"
       },
       {
         "id": "news-7",
-        "title": "中國無預警管制「腿式機器人」出口 台灣四足機器人供應鏈迎轉單關注",
-        "category": "產業",
-        "sentiment": "偏多",
-        "summary": "中國官方宣布將自 12 月 29 日起對部分腿式機器人相關物項實施出口管制，由於陸企在四足機器人領域市佔極高，此舉震撼全球供應鏈。市場看好「台灣四足機器人國家隊」（英業達、仁寶、東元、所羅門）及相關自動化廠迎來非中供應鏈轉單機會，今日彬台、公準強攻漲停。",
-        "source": "聯合新聞網",
-        "published_at": "2026-12-02 10:15",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEspkPi1SnXfay8F4LgSPd6KH5f5ClYVltEXF4viBrAxu6s-D_p1iF9Cib33hqmp3evPUE83WTZAyS6HKQzuVB_NB1o0TU0MOxCUHS3lkrDkcNQeysUAj2KyK77UE9WLY6a4ms="
+        "title": "這檔PCB股注意！5天飆47.71% 最快12/4要被抓去關了",
+        "category": "台股",
+        "sentiment": "中性",
+        "summary": "部分PCB股在短期內出現超過47%的飆漲後，因漲幅過大面臨主管機關處置與關禁閉風險。短線追價資金需提防籌碼鬆動與波動風險。",
+        "source": "Yahoo新聞",
+        "published_at": "2026-12-02 20:03",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTTItcnFxVXVzbjBSNy1rU0s3QWdNbmV6NmMxQ1FwS2M5Xy10UEJ5SDhFWVo5N0hzdzhiWHN0cUlaSkgzLVJMZlUxMG8zRTNWOHZrUk1yYVpFU25PY291LTQtRFloMXN4WGVPZ1dmUWEzdDJfVFFKSzhMdEZETEk3VVpfWUx1UnpkTF9wOVhlU2hUMW1BQnBuWndNVWdmbEVkeGRmeWhPZmtTV0dqNHdLWnk0RFVabFdfTDQ0cXM3ZkN3S2xZb21CZDlzd3pJRHFvcDU0R2tQUS1IWV9KU3liTTFXZWZ5YUZGVXVXN2kxOGF3WXMwODJaSVJKVF9oWVhaS252TkNLOEhvcHZuSHJscDNoclVNV2xGNE5j?oc=5"
       },
       {
         "id": "news-8",
-        "title": "新台幣收貶 4.8 分報 32.991 元逼近 33 關卡 比特幣震盪失守 6 萬美元防線",
+        "title": "美元太強！日圓貶破160 新台幣先貶後升",
         "category": "總經",
-        "sentiment": "偏空",
-        "summary": "美元指數創 20 個月新高並伴隨台股開高走低，台北外匯新台幣兌美元今日收貶 4.8 分至 32.991 元，成交值 18.8 億美元。另一方面，受美債殖利率突破 5% 與美國現貨 ETF 資金持續淨流出壓抑，比特幣於 6 萬美元整數關卡附近震盪承壓，市場緊盯 5.5 萬至 5.8 萬美元支撐區。",
-        "source": "聯合新聞網 / Investing.com",
-        "published_at": "2026-12-02 16:40",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XqVWw7wrfT2hHVVXSUiEudxf_-frkpOT9AiGhlGpQ5a9ut6QM0LwEQSu-3PKzp6yOUFVOrpBxYiq1rYtX5fHm4YwZhgDbzeYgqriO-NcPMQlU3EWum6CeMzpCdF7OlI-7qM="
-      },
-      {
-        "id": "news-9",
-        "title": "財政部公告 2026 基本生活費調升至 22 萬元 釋出 233 億元減稅紅包惠及 705 萬戶",
-        "category": "總經",
-        "sentiment": "偏多",
-        "summary": "財政部正式公告 2026 年每人基本生活費調高至新台幣 22 萬元，搭配免稅額調整與社會保險費扣除等租稅優惠，預估將有約 705 萬申報戶受惠，總計釋出高達 233 億元減稅紅包，將於明年 5 月綜合所得稅申報時適用，有助支撐內需消費動能。",
-        "source": "聯合新聞網",
-        "published_at": "2026-12-02 11:20",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEspkPi1SnXfay8F4LgSPd6KH5f5ClYVltEXF4viBrAxu6s-D_p1iF9Cib33hqmp3evPUE83WTZAyS6HKQzuVB_NB1o0TU0MOxCUHS3lkrDkcNQeysUAj2KyK77UE9WLY6a4ms="
+        "sentiment": "中性",
+        "summary": "受美元走強影響，日圓貶破160關卡，新台幣匯率則呈現先貶後升的震盪走勢。國際匯市的劇烈波動對亞幣及外資動向產生直接影響。",
+        "source": "Yahoo新聞",
+        "published_at": "2026-12-02 09:58",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcUpidnJQVDhCQm5MMmMyTFFkVW8wQTFlR05ITmdEOHFha25lenBoa2VCRFlubU01WmdWakg4NFRUSUdpMGRwWWd1SlV2SndfRFdoWnRqRXNjZEJESVFvT1llR3FYTUs3WEJUa2RYbElaNWhKZS1iTFRESmI0b2FwQ29GdXFyeVdoTUVCYzRBdEU1ZUkwUFZzOFRnWF9mVjNUTVBDMk5RbGxSM0t3M1VTNGxaUVdIVEo3WG4zV3dUT0tPZlpYSXBTbnR0ZHRyZHg1S083X0t4R1NvLVh2enFtbVI2ZGxQQlBmZVpnLUJPN2thSk9VVTlPYUJWVkt2V3lVSDY4N3Bzek5zNl9IVFE?oc=5"
       }
     ]
   },
@@ -500,133 +486,114 @@ window.FINANCE_DAILY_DATA = {
     "check_metadata": {
       "reference_date": "2026-12-02",
       "reference_weekday": "星期三",
-      "checked_at": "2026-12-02T20:38:00+08:00",
-      "window_start": "2026-12-01T20:38:00+08:00",
-      "window_end": "2026-12-02T20:38:00+08:00",
-      "date_verification_note": "已透過即時網路搜尋比對 YouTube @yutinghaofinance 直播清單、Apple Podcasts／SoundOn／KKBOX 單集上架紀錄，以及 2026/12/1 美股收盤與 2026/12/2 台股收盤報導，確認查詢基準日為 2026-12-02（星期三）。",
+      "checked_at": "2026-12-02T22:55:41+08:00",
+      "window_start": "2026-12-01T22:55:41+08:00",
+      "window_end": "2026-12-02T22:55:41+08:00",
+      "date_verification_note": "由 GitHub Actions 於 2026-12-02T22:55:41+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
       "tabs_checked": [
-        "YouTube 直播分頁 (@yutinghaofinance/streams)",
-        "YouTube 影片分頁 (@yutinghaofinance/videos)",
-        "Apple Podcasts 同步音頻清單 (id1473187214)",
-        "SoundOn / KKBOX 同步上架紀錄"
+        "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
+        "YouTube 直播與影片最新上架時間戳記"
       ]
     },
     "has_new_video_last_24h": true,
-    "status_summary": "過去 24 小時內確認有 1 支最新早晨財經直播更新（2026/12/2 星期三 08:30 開播），並已同步上架至各大 Podcast 平台。",
+    "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-02 09:06 台北時間）。",
     "latest_video": {
-      "title": "2026/12/2(三)巴菲特辭世老黃新起點?股神落幕AI盛世能否延續?【早晨財經速解讀】",
-      "short_title": "巴菲特辭世老黃新起點？股神落幕 AI 盛世能否延續？",
+      "title": "2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】",
+      "short_title": "巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?",
       "type": "直播",
       "type_en": "live_stream",
       "published_date": "2026-12-02",
-      "published_time_cst": "2026-12-02T08:30:00+08:00",
-      "published_display": "2026/12/2（三）08:30 直播",
-      "duration": "約 32 分鐘",
-      "views_approx": "已上線（YouTube 直播存檔與 Podcast 同步上架）",
-      "youtube_url": "https://www.youtube.com/@yutinghaofinance/streams",
-      "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F2%28%E4%B8%89%29%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BE%AD%E4%B8%96%E8%80%81%E9%BB%83%E6%96%B0%E8%B5%B7%E9%BB%9E",
+      "published_time_cst": "2026-12-02T09:06:25+08:00",
+      "published_display": "2026/12/02（三）09:06 上架",
+      "duration": "含 10 個官方章節",
+      "views_approx": "約 23.7 萬次（236,705 次）",
+      "youtube_url": "https://www.youtube.com/watch?v=H41ltS9C5_0",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F2(%E4%B8%89)%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BE%AD%E4%B8%96%20%E8%80%81%E9%BB%83%E6%96%B0%E8%B5%B7%E9%BB%9E%3F%E8%82%A1%E7%A5%9E%E8%90%BD%E5%B9%95%20AI%E7%9B%9B%E4%B8%96%E8%83%BD%E5%90%A6%E5%BB%B6%E7%BA%8C%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
       "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
-      "url_note": "受限於檢索環境回傳之網址跳轉機制，未能直接驗證單片 11 碼 Video ID；主連結導向頻道官方直播頁（該集置頂），另附 YouTube 精準標題搜尋與 Apple Podcasts 官方連結。",
-      "core_thesis": "波克夏宣布「股神」華倫·巴菲特於美國時間 12 月 1 日辭世（享耆壽 96 歲），象徵橫跨一甲子的價值投資時代落幕；同一時間，輝達執行長黃仁勳赴美眾院閉門聽證初步化解恐慌並於 GTC 宣布攜手 SpaceX 進軍太空 AI，帶動費半暴漲 4.71%。本集聚焦兩大世代符號交替下，AI 盛世能否抵禦高利率與高檔震盪而延續。",
+      "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
+      "core_thesis": "今日早晨財經速解讀緊扣「巴菲特辭世」與「黃仁勳國會聽證與AI盛世延續」兩大主軸，探討股神落幕後市場的基期指標、財務槓桿與分散風險哲學。同時面對12月台美股波動與AI晶片出口管制矛盾，市場投資人在震盪中尋找下一個新起點。",
       "analysis_points": [
         {
           "id": 1,
-          "category": "投資典範交替",
-          "title": "股神巴菲特 96 歲辭世，波克夏平穩交棒象徵價值投資時代落幕",
-          "summary": "波克夏·海瑟威正式宣布華倫·巴菲特於美國時間 2026 年 12 月 1 日安詳辭世，享耆壽 96 歲。巴菲特掌舵波克夏長達 60 年、締造逾 1.1 兆美元商業帝國，並早於 2025 年底交棒執行長予 Greg Abel、2026 年 9 月交棒董事長予長子 Howard Buffett，公司治理與營運過渡平穩，同時履行捐出逾 99% 財富予慈善信託的承諾。",
+          "category": "投資哲學",
+          "title": "巴菲特辭世與股神落幕",
+          "summary": "回顧巴菲特一生經典智慧與價值投資的時代意義，探討在股神辭世後，全球資本市場如何看待其一生的資產配置與風險管理哲學。",
           "key_metrics": [
-            "享耆壽 96 歲（掌舵波克夏 60 年）",
-            "波克夏市值逾 1.1 兆美元",
-            "CEO Greg Abel／董事長 Howard Buffett 早已完成交棒"
+            "經典老頑童",
+            "分散風險"
           ],
           "sentiment": "中性"
         },
         {
           "id": 2,
-          "category": "AI 產業焦點",
-          "title": "「老黃新起點」：國會閉門質詢止血，攜手 SpaceX 開拓太空 AI 算力",
-          "summary": "輝達執行長黃仁勳於美東 12/1 出席眾議院閉門聽證會，明確澄清未向中企洩漏機密亦非間諜，市場初步給予正面解讀，激勵輝達（NVDA）上漲 2.70% 收報 156.67 美元。同時輝達在華府 GTC 重磅宣布與 SpaceX 合作，計畫將專為外太空設計的 AI 運算平台送上軌道，為 AI 基礎建設打開全新敘事空間。",
+          "category": "產業動態",
+          "title": "黃仁勳聽證會與AI盛世",
+          "summary": "分析黃仁勳出席國會聽證會的後續效應，以及晶片出口管制與美中科技戰對輝達及整體AI產業鏈帶來的實質衝擊與機遇。",
           "key_metrics": [
-            "NVDA 12/1 收 156.67 美元（+2.70%）",
-            "華府 GTC 宣布攜手 SpaceX 布局太空 AI",
-            "市場持續關注 12/3 參院銀行委員會公開聽證"
-          ],
-          "sentiment": "偏多"
-        },
-        {
-          "id": 3,
-          "category": "美股半導體",
-          "title": "晶片股迎近 30 年最強 12 月開局，費半單日飆漲 4.71%",
-          "summary": "在 11 月深度修正後，資金 12 月初強勢回流半導體板塊。12/1 費城半導體指數大漲 444.48 點（+4.71%）收 9,883.19 點，全球晶片股單日總市值激增逾 5,000 億美元；AMD 狂飆 8.40%、博通（AVGO）勁揚 5.41%、台積電 ADR 大漲 3.54% 收 378.32 美元，帶動標普 500 連三紅、那指站上 24,800 點。",
-          "key_metrics": [
-            "費半單日 +4.71%（9,883.19）",
-            "AMD +8.40%｜AVGO +5.41%｜TSM ADR +3.54%",
-            "全球晶片股單日市值大增逾 5,000 億美元"
-          ],
-          "sentiment": "偏多"
-        },
-        {
-          "id": 4,
-          "category": "台股盤勢對照",
-          "title": "AI 盛世能否延續？12/2 台股震盪 1,771 點印證高檔獲利了結壓力",
-          "summary": "儘管美股晶片股氣勢如虹，12/2 台股早盤一度狂飆逾 1,115 點衝上 42,655.36 點後卻遭遇沉重獲利與解套賣壓，盤中高低震盪高達 1,771 點，終場收跌 288.03 點報 41,252.01 點，形成「台積電一檔撐盤（+1.32%）、中小型與千金股重挫」的劇烈分歧，顯示 AI 盛世雖仍在延續，但高檔籌碼換手波動劇烈。",
-          "key_metrics": [
-            "12/2 加權指數高低震盪 1,771 點",
-            "台積電收 2,310 元（+1.32%）逆勢撐盤",
-            "櫃買指數重挫 2.06%、近 8 成個股收黑"
+            "黃仁勳聽證",
+            "國會後續"
           ],
           "sentiment": "觀望偏謹慎"
         },
         {
-          "id": 5,
-          "category": "總經與債匯風險",
-          "title": "美國 11 月 ISM PMI 優於預期，10 年期美債殖利率突破 5% 關卡",
-          "summary": "美國 12/1 公布 11 月 ISM 製造業 PMI 為 55.4%（高於預期的 55.0%，連 11 個月擴張），搭配波斯灣油輪襲擊事件推升國際油價大漲逾 4%，強化市場對聯準會鷹派定價。10 年期美債殖利率單日大漲逾 12 個基點突破 5% 大關收報 5.082%，美元指數創 20 個月新高 104.73，高利率風險持續牽動科技股評價。",
+          "id": 3,
+          "category": "總體經濟",
+          "title": "12月市場矛盾與基期指標",
+          "summary": "解析12月台美股面臨的季節性矛盾，結合基期指標與財務槓桿的變化，審視恐慌退潮後低點浮現的可能性。",
           "key_metrics": [
-            "美國 11 月 ISM 製造業 PMI 55.4%（連 11 月擴張）",
-            "10 年期美債殖利率突破 5% 報 5.082%",
-            "美元指數創 20 個月新高 104.73｜WTI 原油 +4.62%"
+            "基期指標",
+            "12月矛盾"
           ],
           "sentiment": "中性偏空"
+        },
+        {
+          "id": 4,
+          "category": "風險管理",
+          "title": "財務槓桿與資產配置",
+          "summary": "強調在總經變數紛至沓來之際，透過嚴格的分散風險與財務槓桿控制，才能在時代向前的巨輪中持盈保泰。",
+          "key_metrics": [
+            "分散風險",
+            "財務槓桿"
+          ],
+          "sentiment": "中性"
         }
       ],
       "key_data_and_perspectives": [
         {
-          "label": "股神傳奇落幕",
-          "value": "巴菲特 96 歲辭世｜波克夏 60 年 1.1 兆美元帝國",
-          "context": "波克夏早於 2025–2026 年完成執行長與董事長交棒，市場致敬價值投資與複利哲學。"
+          "label": "台股加權指數",
+          "value": "41252.01點",
+          "context": "台股今日收盤下跌288.03點，跌幅0.69%，盤中最高觸及42655.36點。"
         },
         {
-          "label": "半導體 12 月強勢開局",
-          "value": "費半 +4.71%｜AMD +8.40%｜TSM ADR +3.54%",
-          "context": "黃仁勳眾院閉門作證暫解恐慌並攜手 SpaceX 推太空 AI，全球晶片股單日市值增逾 5,000 億美元。"
+          "label": "美債10年期殖利率",
+          "value": "5.076%",
+          "context": "美國10年期公債殖利率上升2.2個基點，報5.076%，持續牽動科技股本益比評價。"
         },
         {
-          "label": "債息與油價升溫警訊",
-          "value": "US10Y 5.082%｜DXY 104.73｜WTI +4.62%",
-          "context": "ISM 製造業 PMI 55.4% 展現韌性加上地緣衝突推高油價，無風險利率破 5% 考驗股市估值。"
+          "label": "黃金期貨報價",
+          "value": "$3,681.70/盎司",
+          "context": "COMEX黃金期貨大漲1.49%，反映市場避險情緒升溫。"
         },
         {
-          "label": "台股大怒神籌碼換手",
-          "value": "盤中震幅 1,771 點｜台積電 +1.32% vs. 櫃買 -2.06%",
-          "context": "高檔解套與獲利了結賣壓湧現，資金高度集中龍頭權值與低軌衛星／機器人特定題材。"
+          "label": "三大法人動向",
+          "value": "-10.47億元",
+          "context": "台股三大法人合計賣超10.47億元，其中外資賣超2.67億元，投信買超49.14億元，自營商賣超56.94億元。"
         }
       ],
       "investment_watchpoints": [
-        "追蹤美東 12/3（台灣時間 12/3 晚間 23:00）黃仁勳出席美國參議院銀行委員會公開聽證會的實質問答與出口管制風向。",
-        "嚴密盯緊 10 年期美債殖利率站上 5% 後的延續性，以及本週五（12/4）美國 11 月非農就業報告對聯準會 12 月利率決策的最終定錨。",
-        "面對台股高檔單日逾 1,700 點劇烈震盪，避開過度追高高本益比且籌碼鬆動的個股，留意具實質獲利護城河的核心半導體與低基期題材輪動。",
-        "關注波斯灣航運油輪遇襲對國際油價與通膨預期的連鎖效應，以及中國限制腿式機器人出口帶來的供應鏈重組機會。"
+        "留意黃仁勳國會聽證會後續發展與美國司法部調查晶片走私之最新進展。",
+        "關注台股41252點大盤支撐力道與三大法人在期現貨市場的籌碼變化。",
+        "美國10年期公債殖利率高檔震盪對高本益比科技股與AI概念股的評價壓力。",
+        "12月集團及法人年底作帳與 ETF 除息行情的資金輪動表現。"
       ],
       "source_transparency": {
         "has_full_transcript": false,
-        "scope_label": "官方節目中繼資料＋當日對應公開財經報導查證（未取得完整逐字稿）",
-        "explanation": "本摘要已核實 YouTube《游庭皓的財經皓角》(@yutinghaofinance) 與 Apple Podcasts／SoundOn／KKBOX 公開索引之 2026/12/2 單集標題、播出日期時段（08:30）與約 32 分鐘時長。因未取得完整逐字稿，分析內容係緊扣本集標題主軸（巴菲特辭世、黃仁勳國會與太空 AI 新局、AI 盛世能否延續），結合 2026/12/1–12/2 公開財經新聞與收盤數據整理而成，不捏造未經查證的主持人逐字原話。",
+        "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
+        "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
         "sources_referenced": [
-          "YouTube《游庭皓的財經皓角》(@yutinghaofinance) 2026/12/2 直播索引",
-          "Apple Podcasts / SoundOn / KKBOX《游庭皓的財經皓角》2026/12/2 單集資訊",
-          "Berkshire Hathaway、商業周刊、天下雜誌、玉山證券（巴菲特辭世與波克夏接班資訊）",
-          "聯合新聞網、鉅亨網、群益期貨、PR Newswire（12/1 美股收盤、ISM PMI、美債破 5% 與 12/2 台股盤後報導）"
+          "YouTube 官方頻道 RSS（Video ID: H41ltS9C5_0）",
+          "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
+          "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
         ]
       }
     },
@@ -635,21 +602,21 @@ window.FINANCE_DAILY_DATA = {
         "date": "2026-12-01",
         "weekday": "星期二",
         "within_24h": false,
-        "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會AI能翻身?【早晨財經速解讀】",
+        "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
         "type": "直播",
-        "views_approx": "約 6.6 萬次以上",
-        "youtube_url": "https://www.youtube.com/@yutinghaofinance/streams",
-        "brief_recap": "解讀 11/30 美股止跌反彈、12 月歷史上漲機率與年底作帳行情，並前瞻黃仁勳本週赴美國國會聽證對 AI 板塊的影響（前一個交易日更新，超出過去 24 小時區間，供脈絡參考）。"
+        "views_approx": "約 21.7 萬次",
+        "youtube_url": "https://www.youtube.com/watch?v=acf1fFhWSkQ",
+        "brief_recap": "前一日（12/1）節目聚焦美股止跌回穩、老黃闖國會與晶片出口管制對融資循環的考驗。"
       },
       {
         "date": "2026-11-30",
         "weekday": "星期一",
         "within_24h": false,
-        "title": "2026/11/30(一)台韓國家隊大護盤誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
+        "title": "2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
         "type": "直播",
-        "views_approx": "約 26.2 萬次",
-        "youtube_url": "https://www.youtube.com/@yutinghaofinance/streams",
-        "brief_recap": "剖析外資大舉提款亞股之際，台灣與韓國國家隊進場護盤能否抗衡外資賣壓，並檢視市場恐慌情緒退潮與波段低點浮現訊號（非過去 24 小時更新，供前情參考）。"
+        "views_approx": "約 26.8 萬次",
+        "youtube_url": "https://www.youtube.com/watch?v=YykbXSl_7A0",
+        "brief_recap": "先前（11/30）節目探討台韓國家隊大護盤與外資動向，分析恐慌退潮後的低點浮現與財富反身性。"
       }
     ]
   }
