@@ -11,114 +11,118 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-02",
-    "reference_weekday": "星期三",
-    "checked_at": "2026-12-02T22:55:41+08:00",
-    "window_start": "2026-12-01T22:55:41+08:00",
-    "window_end": "2026-12-02T22:55:41+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-02T22:55:41+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-03",
+    "reference_weekday": "星期四",
+    "checked_at": "2026-12-03T09:57:06+08:00",
+    "window_start": "2026-12-02T09:57:06+08:00",
+    "window_end": "2026-12-03T09:57:06+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-03T09:57:06+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
   "has_new_video_last_24h": true,
-  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-02 09:06 台北時間）。",
+  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-03 09:07 台北時間）。",
   "latest_video": {
-    "title": "2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】",
-    "short_title": "巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?",
+    "title": "2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】",
+    "short_title": "AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?",
     "type": "直播",
     "type_en": "live_stream",
-    "published_date": "2026-12-02",
-    "published_time_cst": "2026-12-02T09:06:25+08:00",
-    "published_display": "2026/12/02（三）09:06 上架",
-    "duration": "含 10 個官方章節",
-    "views_approx": "約 23.7 萬次（236,705 次）",
-    "youtube_url": "https://www.youtube.com/watch?v=H41ltS9C5_0",
-    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F2(%E4%B8%89)%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BE%AD%E4%B8%96%20%E8%80%81%E9%BB%83%E6%96%B0%E8%B5%B7%E9%BB%9E%3F%E8%82%A1%E7%A5%9E%E8%90%BD%E5%B9%95%20AI%E7%9B%9B%E4%B8%96%E8%83%BD%E5%90%A6%E5%BB%B6%E7%BA%8C%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
+    "published_date": "2026-12-03",
+    "published_time_cst": "2026-12-03T09:07:33+08:00",
+    "published_display": "2026/12/03（四）09:07 上架",
+    "duration": "含 13 個官方章節",
+    "views_approx": "約 0.7 萬次（7,119 次）",
+    "youtube_url": "https://www.youtube.com/watch?v=OAMCHF-82e8",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F3(%E5%9B%9B)AI%E9%9D%A9%E5%91%BD%E5%9B%9B%E5%B9%B4%20%E8%AA%B0%E8%83%BD%E8%B5%B0%E5%88%B0%E6%9C%80%E5%BE%8C%3F%E6%81%90%E6%85%8C%E9%80%80%E6%BD%AE%20%E5%A4%9A%E9%A0%AD%E5%8F%8D%E6%94%BB!%E9%82%84%E6%98%AF%E9%80%83%E5%91%BD%E6%B3%A2%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
     "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
     "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
-    "core_thesis": "今日早晨財經速解讀緊扣「巴菲特辭世」與「黃仁勳國會聽證與AI盛世延續」兩大主軸，探討股神落幕後市場的基期指標、財務槓桿與分散風險哲學。同時面對12月台美股波動與AI晶片出口管制矛盾，市場投資人在震盪中尋找下一個新起點。",
+    "core_thesis": "今日早晨財經速解讀聚焦AI革命四週年之際的市場矛盾，探討恐慌退潮後的反攻究竟是多頭重啟還是逃命波。節目深入剖析美國與台灣不斷暴增的電力需求，以及AI Agent帶動的新一波應用浪潮。",
     "analysis_points": [
       {
         "id": 1,
-        "category": "投資哲學",
-        "title": "巴菲特辭世與股神落幕",
-        "summary": "回顧巴菲特一生經典智慧與價值投資的時代意義，探討在股神辭世後，全球資本市場如何看待其一生的資產配置與風險管理哲學。",
+        "category": "市場情緒",
+        "title": "恐慌情緒退潮與12月矛盾",
+        "summary": "市場在12月初面臨多空交織的矛盾格局，恐慌情緒雖逐漸退潮，但究竟是多頭正式反攻還是僅為逃命波，端視籌碼沉澱狀況與時間尺度的拿捏。",
         "key_metrics": [
-          "經典老頑童",
-          "分散風險"
-        ],
-        "sentiment": "中性"
-      },
-      {
-        "id": 2,
-        "category": "產業動態",
-        "title": "黃仁勳聽證會與AI盛世",
-        "summary": "分析黃仁勳出席國會聽證會的後續效應，以及晶片出口管制與美中科技戰對輝達及整體AI產業鏈帶來的實質衝擊與機遇。",
-        "key_metrics": [
-          "黃仁勳聽證",
-          "國會後續"
+          "市場情緒情緒回穩",
+          "12月矛盾心理",
+          "多空拉鋸與逃命波疑慮"
         ],
         "sentiment": "觀望偏謹慎"
       },
       {
-        "id": 3,
-        "category": "總體經濟",
-        "title": "12月市場矛盾與基期指標",
-        "summary": "解析12月台美股面臨的季節性矛盾，結合基期指標與財務槓桿的變化，審視恐慌退潮後低點浮現的可能性。",
+        "id": 2,
+        "category": "產業趨勢",
+        "title": "AI革命四週年與Agent需求暴增",
+        "summary": "迎來AI革命四週年，AI應用正從初期建設走向實際落地，特別是AI Agent（智慧代理）的需求出現爆炸性增長，帶動底層基礎設施全面升級。",
         "key_metrics": [
-          "基期指標",
-          "12月矛盾"
+          "AI革命滿四週年",
+          "AI agent需求暴增",
+          "AI應用初期發展階段"
         ],
-        "sentiment": "中性偏空"
+        "sentiment": "偏多"
+      },
+      {
+        "id": 3,
+        "category": "基礎設施",
+        "title": "美台電力需求面臨結構性考驗",
+        "summary": "隨著運算規模擴大，美國與台灣的電力需求同步急遽攀升，能源供應與電網負荷成為制約AI長期發展與資料中心擴建的核心關鍵。",
+        "key_metrics": [
+          "美國電力需求大增",
+          "台灣電力需求吃緊",
+          "基礎設施承載壓力"
+        ],
+        "sentiment": "中性"
       },
       {
         "id": 4,
-        "category": "風險管理",
-        "title": "財務槓桿與資產配置",
-        "summary": "強調在總經變數紛至沓來之際，透過嚴格的分散風險與財務槓桿控制，才能在時代向前的巨輪中持盈保泰。",
+        "category": "籌碼面",
+        "title": "籌碼沉澱與時間尺度配置",
+        "summary": "歷經前期的震盪與籌碼清洗，市場正在進行沉澱。投資人應拉長時間尺度來看待產業成長，而非陷入短期波動的後悔情緒中。",
         "key_metrics": [
-          "分散風險",
-          "財務槓桿"
+          "籌碼沉澱期",
+          "拉長時間尺度",
+          "克服投資心理障礙"
         ],
         "sentiment": "中性"
       }
     ],
     "key_data_and_perspectives": [
       {
-        "label": "台股加權指數",
-        "value": "41252.01點",
-        "context": "台股今日收盤下跌288.03點，跌幅0.69%，盤中最高觸及42655.36點。"
+        "label": "AI革命進程",
+        "value": "四週年",
+        "context": "AI發展已滿四年，正從硬體建置期正式跨入AI Agent與軟體應用的爆發初期。"
       },
       {
-        "label": "美債10年期殖利率",
-        "value": "5.076%",
-        "context": "美國10年期公債殖利率上升2.2個基點，報5.076%，持續牽動科技股本益比評價。"
+        "label": "電力需求",
+        "value": "美台同步暴增",
+        "context": "算力即國力，美國與台灣的電力需求在資料中心建置潮下迎來前所未有的結構性增長。"
       },
       {
-        "label": "黃金期貨報價",
-        "value": "$3,681.70/盎司",
-        "context": "COMEX黃金期貨大漲1.49%，反映市場避險情緒升溫。"
+        "label": "市場心態",
+        "value": "恐慌退潮",
+        "context": "12月初市場恐慌情緒降溫，投資人正密切評估當前反彈究竟是多頭再起還是反彈逃命波。"
       },
       {
-        "label": "三大法人動向",
-        "value": "-10.47億元",
-        "context": "台股三大法人合計賣超10.47億元，其中外資賣超2.67億元，投信買超49.14億元，自營商賣超56.94億元。"
+        "label": "籌碼結構",
+        "value": "沉澱換手",
+        "context": "經過前期波動後，籌碼正在尋求沉澱，考驗投資人的時間尺度與耐心。"
       }
     ],
     "investment_watchpoints": [
-      "留意黃仁勳國會聽證會後續發展與美國司法部調查晶片走私之最新進展。",
-      "關注台股41252點大盤支撐力道與三大法人在期現貨市場的籌碼變化。",
-      "美國10年期公債殖利率高檔震盪對高本益比科技股與AI概念股的評價壓力。",
-      "12月集團及法人年底作帳與 ETF 除息行情的資金輪動表現。"
+      "密切觀察AI Agent實際落地應用與企業軟體變現進度",
+      "追蹤美國與台灣的電力供應吃緊狀況及其對伺服器擴建的影響",
+      "評估台美股市在12月傳統旺季中的籌碼沉澱與量能變化",
+      "留意總體經濟數據與地緣政治對高基期科技股的擾動"
     ],
     "source_transparency": {
       "has_full_transcript": false,
       "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
       "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
       "sources_referenced": [
-        "YouTube 官方頻道 RSS（Video ID: H41ltS9C5_0）",
+        "YouTube 官方頻道 RSS（Video ID: OAMCHF-82e8）",
         "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
         "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
       ]
@@ -126,24 +130,24 @@
   },
   "recent_episodes_reference": [
     {
+      "date": "2026-12-02",
+      "weekday": "星期三",
+      "within_24h": false,
+      "title": "2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】",
+      "type": "直播",
+      "views_approx": "約 25.8 萬次",
+      "youtube_url": "https://www.youtube.com/watch?v=H41ltS9C5_0",
+      "brief_recap": "前日（12/2）節目探討股神巴菲特辭世對價值投資典範的深遠影響，並關注黃仁勳出席國會聽證會與12月市場基期矛盾。"
+    },
+    {
       "date": "2026-12-01",
       "weekday": "星期二",
       "within_24h": false,
       "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 21.7 萬次",
+      "views_approx": "約 21.8 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=acf1fFhWSkQ",
-      "brief_recap": "前一日（12/1）節目聚焦美股止跌回穩、老黃闖國會與晶片出口管制對融資循環的考驗。"
-    },
-    {
-      "date": "2026-11-30",
-      "weekday": "星期一",
-      "within_24h": false,
-      "title": "2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
-      "type": "直播",
-      "views_approx": "約 26.8 萬次",
-      "youtube_url": "https://www.youtube.com/watch?v=YykbXSl_7A0",
-      "brief_recap": "先前（11/30）節目探討台韓國家隊大護盤與外資動向，分析恐慌退潮後的低點浮現與財富反身性。"
+      "brief_recap": "大前日（12/1）節目聚焦美股止跌回穩契機、黃仁勳聽證會面對晶片出口管制的最新挑戰，以及供應鏈的融資循環與現金流壓力。"
     }
   ]
 }
