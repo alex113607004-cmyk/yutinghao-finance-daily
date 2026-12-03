@@ -2,10 +2,10 @@ name: 每日自動更新與部署財經日報
 
 on:
   schedule:
-    # 每日台灣時間 09:30（UTC 01:30）自動更新游庭皓晨報與台美股行情
-    - cron: '30 1 * * *'
-    # 若希望平日盤後 15:30（UTC 07:30）也自動再更新一次，可取消下方註解：
-    # - cron: '30 7 * * 1-5'
+    # 每日台灣時間 09:17（UTC 01:17）：避開 :00/:30 全球排程尖峰佇列延遲，並於游庭皓 08:30–09:00 直播結束後自動更新
+    - cron: '17 1 * * *'
+    # 若希望平日盤後 15:37（UTC 07:37）也自動再更新一次，可取消下方註解：
+    # - cron: '37 7 * * 1-5'
   workflow_dispatch:
     inputs:
       skip_data_update:
@@ -18,15 +18,13 @@ on:
         default: 'gemini-4-hydrogen'
         options:
           - 'gemini-4-hydrogen'
+          - 'gemini-3.5-flash-lite'
           - 'gemini-4-argon'
   push:
     branches:
       - main
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: finance-daily-pages
@@ -35,15 +33,18 @@ concurrency:
 jobs:
   update-data:
     name: 抓取游庭皓最新影片與台美股新聞
+    permissions:
+      contents: write
     if: >-
       github.event_name == 'schedule' ||
       (github.event_name == 'workflow_dispatch' && inputs.skip_data_update != true)
     runs-on: ubuntu-latest
     steps:
-      - name: 檢出程式碼
+      - name: 檢出最新 main 程式碼
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          ref: main
+          fetch-depth: 0
 
       - name: 設定 Node.js 22
         uses: actions/setup-node@v4
@@ -51,7 +52,12 @@ jobs:
           node-version: '22'
 
       - name: 安裝依賴 (@google/genai)
-        run: npm install --no-audit --no-fund
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            npm install --no-audit --no-fund
+          fi
 
       - name: 檢查 GEMINI_API_KEY 是否已設定
         env:
@@ -73,7 +79,7 @@ jobs:
           node --check data/site_data.js
           node scripts/update_daily.mjs --dry-run
 
-      - name: 自動提交並推送最新資料
+      - name: 自動提交並安全推送最新資料
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -83,11 +89,15 @@ jobs:
           else
             TODAY_CST=$(TZ='Asia/Taipei' date '+%Y-%m-%d %H:%M')
             git commit -m "chore(data): daily finance briefing update (${TODAY_CST} CST)"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
 
   deploy-pages:
     name: 部署至 GitHub Pages
+    permissions:
+      pages: write
+      id-token: write
     needs: update-data
     if: >-
       always() &&
