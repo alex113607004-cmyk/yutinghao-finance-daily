@@ -11,118 +11,118 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-03",
-    "reference_weekday": "星期四",
-    "checked_at": "2026-12-03T09:57:06+08:00",
-    "window_start": "2026-12-02T09:57:06+08:00",
-    "window_end": "2026-12-03T09:57:06+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-03T09:57:06+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-04",
+    "reference_weekday": "星期五",
+    "checked_at": "2026-12-04T21:33:56+08:00",
+    "window_start": "2026-12-03T21:33:56+08:00",
+    "window_end": "2026-12-04T21:33:56+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-04T21:33:56+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
   "has_new_video_last_24h": true,
-  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-03 09:07 台北時間）。",
+  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-04 09:11 台北時間）。",
   "latest_video": {
-    "title": "2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】",
-    "short_title": "AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?",
+    "title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
+    "short_title": "老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?",
     "type": "直播",
     "type_en": "live_stream",
-    "published_date": "2026-12-03",
-    "published_time_cst": "2026-12-03T09:07:33+08:00",
-    "published_display": "2026/12/03（四）09:07 上架",
+    "published_date": "2026-12-04",
+    "published_time_cst": "2026-12-04T09:11:55+08:00",
+    "published_display": "2026/12/04（五）09:11 上架",
     "duration": "含 13 個官方章節",
-    "views_approx": "約 0.7 萬次（7,119 次）",
-    "youtube_url": "https://www.youtube.com/watch?v=OAMCHF-82e8",
-    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F3(%E5%9B%9B)AI%E9%9D%A9%E5%91%BD%E5%9B%9B%E5%B9%B4%20%E8%AA%B0%E8%83%BD%E8%B5%B0%E5%88%B0%E6%9C%80%E5%BE%8C%3F%E6%81%90%E6%85%8C%E9%80%80%E6%BD%AE%20%E5%A4%9A%E9%A0%AD%E5%8F%8D%E6%94%BB!%E9%82%84%E6%98%AF%E9%80%83%E5%91%BD%E6%B3%A2%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
+    "views_approx": "約 19.5 萬次（194,761 次）",
+    "youtube_url": "https://www.youtube.com/watch?v=7FXOUkCMzDQ",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F4(%E4%BA%94)%E8%80%81%E9%BB%83%E9%97%96%E9%97%9C%20%E7%BE%8E%E8%82%A1%E8%84%AB%E9%9A%AA%E4%BA%86%3F%E5%B9%A3%E5%9C%88%E9%87%8D%E6%8C%AB%20%E6%B5%81%E5%8B%95%E6%80%A7%E5%91%8A%E6%80%A5%3F%E7%BE%8E%E8%82%A1%E6%BC%B2%E5%8B%A2%E8%83%BD%E6%8C%81%E7%BA%8C%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
     "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
     "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
-    "core_thesis": "今日早晨財經速解讀聚焦AI革命四週年之際的市場矛盾，探討恐慌退潮後的反攻究竟是多頭重啟還是逃命波。節目深入剖析美國與台灣不斷暴增的電力需求，以及AI Agent帶動的新一波應用浪潮。",
+    "core_thesis": "本集聚焦輝達執行長黃仁勳國會聽證會後的政治與監管餘波，探討兩黨圍攻、Megaspeed疑雲與東亞出口管制漏洞對半導體供應鏈的潛在影響。同時剖析全球市場流動性告急、比特幣跌勢與資安風險升溫的連動關係，在名目與體感經濟分歧下，提醒投資人審慎評估美股續航力與AI投資策略。",
     "analysis_points": [
       {
         "id": 1,
-        "category": "市場情緒",
-        "title": "恐慌情緒退潮與12月矛盾",
-        "summary": "市場在12月初面臨多空交織的矛盾格局，恐慌情緒雖逐漸退潮，但究竟是多頭正式反攻還是僅為逃命波，端視籌碼沉澱狀況與時間尺度的拿捏。",
+        "category": "地緣政治與監管",
+        "title": "黃仁勳聽證後續與東亞管制漏洞",
+        "summary": "節目從兩黨圍攻、法務長證詞到Jensen聽證脈絡，解析美國國會對Megaspeed疑雲的追查與東亞晶片流向漏洞的補強動向，搭配今日美參議員華倫揚言移送司法部的新聞，突顯輝達面臨的政治審查壓力未歇。",
         "key_metrics": [
-          "市場情緒情緒回穩",
-          "12月矛盾心理",
-          "多空拉鋸與逃命波疑慮"
+          "NVDA 收 150.57 美元 (-0.76%)",
+          "TSM ADR 收 376.05 美元 (+1.47%)",
+          "台積電收 2,260 元 (-2.38%)"
         ],
         "sentiment": "觀望偏謹慎"
       },
       {
         "id": 2,
-        "category": "產業趨勢",
-        "title": "AI革命四週年與Agent需求暴增",
-        "summary": "迎來AI革命四週年，AI應用正從初期建設走向實際落地，特別是AI Agent（智慧代理）的需求出現爆炸性增長，帶動底層基礎設施全面升級。",
+        "category": "總經與流動性",
+        "title": "流動性告急與名目體感經濟落差",
+        "summary": "章節深入討論市場流動性緊縮訊號與名目數據、體感經濟之間的落差；在美元指數站上105.19與美國10年期公債殖利率維持5.076%高檔下，高估值資產承壓，成為檢驗美股多頭漲勢能否延續的關鍵變數。",
         "key_metrics": [
-          "AI革命滿四週年",
-          "AI agent需求暴增",
-          "AI應用初期發展階段"
+          "美元指數 105.19 (+0.14%)",
+          "美10年債殖利率 5.076%",
+          "美元兌台幣 32.975 元 (+0.04%)"
         ],
-        "sentiment": "偏多"
+        "sentiment": "中性偏空"
       },
       {
         "id": 3,
-        "category": "基礎設施",
-        "title": "美台電力需求面臨結構性考驗",
-        "summary": "隨著運算規模擴大，美國與台灣的電力需求同步急遽攀升，能源供應與電網負荷成為制約AI長期發展與資料中心擴建的核心關鍵。",
+        "category": "加密貨幣與資安",
+        "title": "比特幣風暴與後量子資安風險",
+        "summary": "節目點出比特幣風暴與資安議題的雙重衝擊，呼應今日加密疑慮與後量子密碼安全討論升溫，市場風險偏好降溫連帶牽動幣圈與科技股短線籌碼波動，同時帶出資安類股逆勢受矚目的結構性商機。",
         "key_metrics": [
-          "美國電力需求大增",
-          "台灣電力需求吃緊",
-          "基礎設施承載壓力"
+          "比特幣 52,410.97 美元 (-0.66%)",
+          "那斯達克 24,773.02 點 (+0.34%)",
+          "費半指數 10,002.29 點 (+3.90%)"
         ],
-        "sentiment": "中性"
+        "sentiment": "觀望偏謹慎"
       },
       {
         "id": 4,
-        "category": "籌碼面",
-        "title": "籌碼沉澱與時間尺度配置",
-        "summary": "歷經前期的震盪與籌碼清洗，市場正在進行沉澱。投資人應拉長時間尺度來看待產業成長，而非陷入短期波動的後悔情緒中。",
+        "category": "半導體與投資方法",
+        "title": "台灣半導體地位與AI輔助投資",
+        "summary": "從台灣人半導體競爭力出發，面對半導體族群內部的資金輪動（費半大漲但輝達小跌、超微大漲7.14%），節目末段亦結合新書《讓AI為你投資》，探討投資人如何運用AI工具建立紀律並降低情緒誤判。",
         "key_metrics": [
-          "籌碼沉澱期",
-          "拉長時間尺度",
-          "克服投資心理障礙"
+          "超微 AMD 490.43 美元 (+7.14%)",
+          "博通 AVGO 344.08 美元 (+1.09%)",
+          "台股加權指數 40,963.46 點 (-2.57%)"
         ],
         "sentiment": "中性"
       }
     ],
     "key_data_and_perspectives": [
       {
-        "label": "AI革命進程",
-        "value": "四週年",
-        "context": "AI發展已滿四年，正從硬體建置期正式跨入AI Agent與軟體應用的爆發初期。"
+        "label": "美債殖利率與美元雙高壓頂",
+        "value": "US10Y 5.076% / DXY 105.19",
+        "context": "無風險利率與強勢美元維持高檔，壓抑市場過剩流動性並考驗風險資產估值。"
       },
       {
-        "label": "電力需求",
-        "value": "美台同步暴增",
-        "context": "算力即國力，美國與台灣的電力需求在資料中心建置潮下迎來前所未有的結構性增長。"
+        "label": "費半與個股走勢分歧",
+        "value": "SOX +3.90% / NVDA -0.76%",
+        "context": "美股半導體資金出現由輝達轉向AMD(+7.14%)與博通(+1.09%)等其他晶片股的輪動現象。"
       },
       {
-        "label": "市場心態",
-        "value": "恐慌退潮",
-        "context": "12月初市場恐慌情緒降溫，投資人正密切評估當前反彈究竟是多頭再起還是反彈逃命波。"
+        "label": "比特幣波動反映流動性",
+        "value": "BTC $52,410.97 (-0.66%)",
+        "context": "加密疑慮與資安風險干擾風險偏好，成為觀察全球流動性是否告急的指標之一。"
       },
       {
-        "label": "籌碼結構",
-        "value": "沉澱換手",
-        "context": "經過前期波動後，籌碼正在尋求沉澱，考驗投資人的時間尺度與耐心。"
+        "label": "台股失守四萬二大關",
+        "value": "40,963.46 點 (-1,079.63 點 / -2.57%)",
+        "context": "受OpenAI營收傳聞與外資賣超412.18億元影響，台股開高走低出現顯著獲利了結賣壓。"
       }
     ],
     "investment_watchpoints": [
-      "密切觀察AI Agent實際落地應用與企業軟體變現進度",
-      "追蹤美國與台灣的電力供應吃緊狀況及其對伺服器擴建的影響",
-      "評估台美股市在12月傳統旺季中的籌碼沉澱與量能變化",
-      "留意總體經濟數據與地緣政治對高基期科技股的擾動"
+      "追蹤美國國會針對黃仁勳聽證證詞及東亞出口管制漏洞的後續司法與行政動作。",
+      "留意美國11月非農就業數據對10年期美債殖利率(5.076%)與美元指數(105.19)的影響。",
+      "觀察比特幣($52,410.97)能否止穩，作為判斷風險資產流動性是否進一步收緊的風向球。",
+      "關注費半資金輪動是否延續，以及台股在三大法人賣超387.34億元後的籌碼沉澱狀況。"
     ],
     "source_transparency": {
       "has_full_transcript": false,
-      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
+      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-4-hydrogen 彙整，無完整逐字稿）",
       "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
       "sources_referenced": [
-        "YouTube 官方頻道 RSS（Video ID: OAMCHF-82e8）",
+        "YouTube 官方頻道 RSS（Video ID: 7FXOUkCMzDQ）",
         "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
         "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
       ]
@@ -130,24 +130,24 @@
   },
   "recent_episodes_reference": [
     {
+      "date": "2026-12-03",
+      "weekday": "星期四",
+      "within_24h": false,
+      "title": "2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】",
+      "type": "直播",
+      "views_approx": "約 23.4 萬次",
+      "youtube_url": "https://www.youtube.com/watch?v=OAMCHF-82e8",
+      "brief_recap": "2026/12/03《AI革命四年 誰能走到最後?》回顧AI發展四週年與12月季節性矛盾，聚焦籌碼沉澱、AI Agent需求暴增以及美台兩地電力基礎設施瓶頸對產業長線的影響。"
+    },
+    {
       "date": "2026-12-02",
       "weekday": "星期三",
       "within_24h": false,
       "title": "2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 25.8 萬次",
+      "views_approx": "約 26.7 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=H41ltS9C5_0",
-      "brief_recap": "前日（12/2）節目探討股神巴菲特辭世對價值投資典範的深遠影響，並關注黃仁勳出席國會聽證會與12月市場基期矛盾。"
-    },
-    {
-      "date": "2026-12-01",
-      "weekday": "星期二",
-      "within_24h": false,
-      "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
-      "type": "直播",
-      "views_approx": "約 21.8 萬次",
-      "youtube_url": "https://www.youtube.com/watch?v=acf1fFhWSkQ",
-      "brief_recap": "大前日（12/1）節目聚焦美股止跌回穩契機、黃仁勳聽證會面對晶片出口管制的最新挑戰，以及供應鏈的融資循環與現金流壓力。"
+      "brief_recap": "2026/12/02《巴菲特辭世 老黃新起點?》悼念股神巴菲特辭世並解析基期指標、分散風險與財務槓桿的投資紀律，同時前瞻黃仁勳國會聽證與AI盛世接棒下的時代轉折。"
     }
   ]
 }
