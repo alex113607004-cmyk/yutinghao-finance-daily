@@ -11,19 +11,19 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-05",
-    "reference_weekday": "星期六",
-    "checked_at": "2026-12-05T17:09:29+08:00",
-    "window_start": "2026-12-04T17:09:29+08:00",
-    "window_end": "2026-12-05T17:09:29+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-05T17:09:29+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-06",
+    "reference_weekday": "星期日",
+    "checked_at": "2026-12-06T16:55:53+08:00",
+    "window_start": "2026-12-05T16:55:53+08:00",
+    "window_end": "2026-12-06T16:55:53+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-06T16:55:53+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
   "has_new_video_last_24h": false,
-  "status_summary": "過去 24 小時內（12-04 17:09 ～ 12-05 17:09）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
+  "status_summary": "過去 24 小時內（12-05 16:55 ～ 12-06 16:55）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
   "latest_video": null,
   "recent_episodes_reference": [
     {
@@ -32,9 +32,9 @@
       "within_24h": false,
       "title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 23.9 萬次",
+      "views_approx": "約 25.0 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=7FXOUkCMzDQ",
-      "brief_recap": "回顧12/4(五)節目《2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?》，探討黃仁勳國會聽證與東亞晶片漏洞補足，同時點出幣圈面臨流動性告急及資安風暴。"
+      "brief_recap": "12月4日節目聚焦老黃闖關與美股脫險疑雲，並探討比特幣風暴及流動性告急對風險資產帶來的衝擊。"
     },
     {
       "date": "2026-12-03",
@@ -44,7 +44,7 @@
       "type": "直播",
       "views_approx": "約 23.6 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=OAMCHF-82e8",
-      "brief_recap": "回顧12/3(四)節目《2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?》，聚焦AI發展四週年的籌碼沉澱，以及美國與台灣日益暴增的電力與AI Agent需求。"
+      "brief_recap": "12月3日節目討論AI革命四週年之際的市場情緒轉折，並延伸分析美國與台灣急速攀升的電力需求。"
     }
   ]
 }
