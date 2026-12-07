@@ -11,20 +11,120 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-06",
-    "reference_weekday": "星期日",
-    "checked_at": "2026-12-06T16:55:53+08:00",
-    "window_start": "2026-12-05T16:55:53+08:00",
-    "window_end": "2026-12-06T16:55:53+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-06T16:55:53+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-07",
+    "reference_weekday": "星期一",
+    "checked_at": "2026-12-07T17:53:08+08:00",
+    "window_start": "2026-12-06T17:53:08+08:00",
+    "window_end": "2026-12-07T17:53:08+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-07T17:53:08+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
-  "has_new_video_last_24h": false,
-  "status_summary": "過去 24 小時內（12-05 16:55 ～ 12-06 16:55）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
-  "latest_video": null,
+  "has_new_video_last_24h": true,
+  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-07 09:06 台北時間）。",
+  "latest_video": {
+    "title": "2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】",
+    "short_title": "輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?",
+    "type": "直播",
+    "type_en": "live_stream",
+    "published_date": "2026-12-07",
+    "published_time_cst": "2026-12-07T09:06:59+08:00",
+    "published_display": "2026/12/07（一）09:06 上架",
+    "duration": "含 10 個官方章節",
+    "views_approx": "約 18.4 萬次（183,908 次）",
+    "youtube_url": "https://www.youtube.com/watch?v=QKbaAihYQMQ",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F7(%E4%B8%80)%E8%BC%9D%E9%81%94%E8%B7%8C%E5%87%BA%E5%83%B9%E5%80%BC%20%E9%82%84%E6%98%AF%E8%B7%8C%E5%87%BA%E5%8D%B1%E6%A9%9F%3F%E5%8F%8D%E5%BD%88%E9%81%87%E9%98%BB%20%E5%B9%B4%E5%BA%95%E8%A1%8C%E6%83%85%E9%82%84%E6%9C%89%E6%88%B2%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
+    "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
+    "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
+    "core_thesis": "今日早晨財經速解讀聚焦輝達跌出價值與否及潛在危機，並探討美股反彈遇阻與年底行情的走向。隨著市場情緒放大及比特幣等風險資產的衝擊，投資人需密切留意高檔震盪與流動性變化。",
+    "analysis_points": [
+      {
+        "id": 1,
+        "category": "市場總覽",
+        "title": "市場情緒與位階解析",
+        "summary": "節目開場針對市場總覽與情緒放大進行剖析，探討美股在高檔位階下的超額流動性變化及追蹤美台股市動向。",
+        "key_metrics": [
+          "市場情緒放大",
+          "美股位階",
+          "超額流動性"
+        ],
+        "sentiment": "觀望偏謹慎"
+      },
+      {
+        "id": 2,
+        "category": "加密貨幣",
+        "title": "比特幣衝擊與流動性",
+        "summary": "探討比特幣近期重挫對整體市場流動性帶來的衝擊，以及風險資產連動的資金壓力。",
+        "key_metrics": [
+          "比特幣衝擊",
+          "流動性考驗"
+        ],
+        "sentiment": "中性偏空"
+      },
+      {
+        "id": 3,
+        "category": "半導體",
+        "title": "輝達風暴與多重博弈",
+        "summary": "深入解讀輝達面臨的出口、內控與法律風暴，評估其股價修正究竟是跌出價值還是危機的擴大。",
+        "key_metrics": [
+          "輝達風暴",
+          "多重博弈"
+        ],
+        "sentiment": "觀望偏謹慎"
+      },
+      {
+        "id": 4,
+        "category": "總體經濟",
+        "title": "年底行情與總結展望",
+        "summary": "綜合評估反彈遇阻後的年底行情走向，並透過青樓韻語等單元帶領投資人清理投資誤區。",
+        "key_metrics": [
+          "反彈遇阻",
+          "年底行情"
+        ],
+        "sentiment": "中性"
+      }
+    ],
+    "key_data_and_perspectives": [
+      {
+        "label": "台股加權指數收盤",
+        "value": "38886.28點",
+        "context": "今日台股大跌2077.18點，跌幅5.07%，反映強烈的市場修正壓力。"
+      },
+      {
+        "label": "台積電收盤價",
+        "value": "2140元",
+        "context": "權王台積電今日下跌120元，跌幅5.31%，對大盤指數造成重大拖累。"
+      },
+      {
+        "label": "美元兌新台幣",
+        "value": "32.952元",
+        "context": "匯市維持高檔震盪格局，反映外資動向與國際美元指數104.74的表現。"
+      },
+      {
+        "label": "比特幣即時價位",
+        "value": "$48,145.42",
+        "context": "24小時即時報價上漲3.74%，顯示加密貨幣市場在經歷風暴後試圖尋求支撐。"
+      }
+    ],
+    "investment_watchpoints": [
+      "密切追蹤輝達後續調查與出口禁令對台灣AI供應鏈帶來的隱形成本與骨牌效應。",
+      "留意台股在跌破重要關卡後的三大法人動向與籌碼沉澱狀況。",
+      "觀察美股反彈力道及美國10年期公債殖利率5.022%對科技股本益比的壓抑作用。",
+      "關注全球加密貨幣與風險資產流動性的最新變化，防範資金縮水風險。"
+    ],
+    "source_transparency": {
+      "has_full_transcript": false,
+      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
+      "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
+      "sources_referenced": [
+        "YouTube 官方頻道 RSS（Video ID: QKbaAihYQMQ）",
+        "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
+        "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
+      ]
+    }
+  },
   "recent_episodes_reference": [
     {
       "date": "2026-12-04",
@@ -32,9 +132,9 @@
       "within_24h": false,
       "title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 25.0 萬次",
+      "views_approx": "約 25.8 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=7FXOUkCMzDQ",
-      "brief_recap": "12月4日節目聚焦老黃闖關與美股脫險疑雲，並探討比特幣風暴及流動性告急對風險資產帶來的衝擊。"
+      "brief_recap": "在12月4日的節目中探討了老黃闖關與美股脫險的可能性，並分析幣圈重挫與流動性告急的現象。"
     },
     {
       "date": "2026-12-03",
@@ -42,9 +142,9 @@
       "within_24h": false,
       "title": "2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 23.6 萬次",
+      "views_approx": "約 23.8 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=OAMCHF-82e8",
-      "brief_recap": "12月3日節目討論AI革命四週年之際的市場情緒轉折，並延伸分析美國與台灣急速攀升的電力需求。"
+      "brief_recap": "在12月3日的節目中回顧了AI革命四週年的發展，探討恐慌退潮後的籌碼沉澱及美台電力需求的暴增趨勢。"
     }
   ]
 }
