@@ -11,117 +11,118 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-10",
-    "reference_weekday": "星期四",
-    "checked_at": "2026-12-10T23:26:17+08:00",
-    "window_start": "2026-12-09T23:26:17+08:00",
-    "window_end": "2026-12-10T23:26:17+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-10T23:26:17+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-12",
+    "reference_weekday": "星期六",
+    "checked_at": "2026-12-12T00:28:21+08:00",
+    "window_start": "2026-12-11T00:28:21+08:00",
+    "window_end": "2026-12-12T00:28:21+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-12T00:28:21+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
   "has_new_video_last_24h": true,
-  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-10 09:07 台北時間）。",
+  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-11 09:14 台北時間）。",
   "latest_video": {
-    "title": "2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】",
-    "short_title": "華許鷹派升息!美股跌不完?最後一次升息有多遠？",
+    "title": "2026/12/11(五)輝達跌回原形 老黃救不了股價?AI殺估值 下一步殺獲利?【早晨財經速解讀】",
+    "short_title": "輝達跌回原形 老黃救不了股價?AI殺估值 下一步殺獲利?",
     "type": "直播",
     "type_en": "live_stream",
-    "published_date": "2026-12-10",
-    "published_time_cst": "2026-12-10T09:07:11+08:00",
-    "published_display": "2026/12/10（四）09:07 上架",
+    "published_date": "2026-12-11",
+    "published_time_cst": "2026-12-11T09:14:02+08:00",
+    "published_display": "2026/12/11（五）09:14 上架",
     "duration": "含 11 個官方章節",
-    "views_approx": "約 20.3 萬次（203,458 次）",
-    "youtube_url": "https://www.youtube.com/watch?v=5dzsqSb3o1M",
-    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F10(%E5%9B%9B)%E8%8F%AF%E8%A8%B1%E9%B7%B9%E6%B4%BE%E5%8D%87%E6%81%AF!%E7%BE%8E%E8%82%A1%E8%B7%8C%E4%B8%8D%E5%AE%8C%3F%E6%9C%80%E5%BE%8C%E4%B8%80%E6%AC%A1%E5%8D%87%E6%81%AF%E6%9C%89%E5%A4%9A%E9%81%A0%EF%BC%9F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
+    "views_approx": "約 21.5 萬次（215,331 次）",
+    "youtube_url": "https://www.youtube.com/watch?v=XAWo65j5tYk",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F11(%E4%BA%94)%E8%BC%9D%E9%81%94%E8%B7%8C%E5%9B%9E%E5%8E%9F%E5%BD%A2%20%E8%80%81%E9%BB%83%E6%95%91%E4%B8%8D%E4%BA%86%E8%82%A1%E5%83%B9%3FAI%E6%AE%BA%E4%BC%B0%E5%80%BC%20%E4%B8%8B%E4%B8%80%E6%AD%A5%E6%AE%BA%E7%8D%B2%E5%88%A9%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
     "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
     "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
-    "core_thesis": "游庭皓在2026年12月10日的《早晨財經速解讀》中指出，隨著華許鷹派升息預期發酵、點陣圖轉趨保守及經濟歧見浮現，美股面臨修正壓力，台股與科技巨頭亦受到輝達晶片風波與通膨數據交織影響。聯準會後續的升息路徑與就業、消費收縮狀況將是牽動全球風險資產的核心關鍵。",
+    "core_thesis": "輝達股價修正與AI產業估值壓力顯現，市場面臨管制風暴與電力瓶頸的雙重夾擊，導致台股與國際市場資金出現結構性撤離。當前投資人需密切留意資本支出趨勢與利率環境變化對AI獲利能力的長期影響。",
     "analysis_points": [
       {
         "id": 1,
-        "category": "總體經濟",
-        "title": "華許鷹派升息與點陣圖解讀",
-        "summary": "聯準會面對通膨與就業數據展現鷹派姿態，點陣圖顯示未來升息路徑可能超乎預期，市場對最後一次升息的時點產生分歧，壓抑美股多頭表現。",
-        "key_metrics": [
-          "美國10年期公債殖利率 4.951%",
-          "美元指數 105.37",
-          "道瓊指數跌幅 1.89%"
-        ],
-        "sentiment": "偏空"
-      },
-      {
-        "id": 2,
-        "category": "總經與就業",
-        "title": "就業市場與消費收縮隱憂",
-        "summary": "美國就業數據與終端消費動能出現收縮跡象，顯示高利率環境對實體經濟的滯後效應逐漸顯現，投資人需密切留意週期對照與歷史經驗。",
-        "key_metrics": [
-          "S&P 500跌幅 1.37%",
-          "那斯達克跌幅 1.16%"
-        ],
-        "sentiment": "觀望偏謹慎"
-      },
-      {
-        "id": 3,
         "category": "產業動態",
-        "title": "輝達風暴外溢與半導體供應鏈",
-        "summary": "輝達晶片出口管制與走私案風波延續，加上相關AI供應鏈面臨成本壓力與地緣政治審查，導致台股與美股半導體族群波動加劇。",
+        "title": "輝達領跌與估值修正",
+        "summary": "輝達領軍AI股回調，市場質疑AI獲利前景能否支撐高估值，技術性賣壓湧現。",
         "key_metrics": [
-          "台積電收盤 2110元",
-          "輝達跌幅 3.49%",
-          "費城半導體跌幅 2.28%"
+          "NVDA股價變動",
+          "台積電跌幅5.19%",
+          "AI概念股波動率"
         ],
         "sentiment": "中性偏空"
       },
       {
-        "id": 4,
-        "category": "台灣總經",
-        "title": "台灣央行動向與零售衝擊",
-        "summary": "在國際升息循環與匯率波動下，台灣央行的貨幣政策面臨挑戰，同時國內零售與內需市場也受到高通膨及成本轉嫁的衝擊。",
+        "id": 2,
+        "category": "總體經濟",
+        "title": "融資壓力與市場訊號",
+        "summary": "台股面臨嚴峻融資壓力，三大法人同步賣超，市場資金流動性顯現警訊。",
         "key_metrics": [
-          "美元兌新台幣 33.046",
-          "加權指數漲幅 0.64%",
-          "櫃買指數漲幅 2.69%"
+          "法人賣超707.54億",
+          "台股跌幅4.71%",
+          "融資餘額警示"
         ],
-        "sentiment": "中性"
+        "sentiment": "偏空"
+      },
+      {
+        "id": 3,
+        "category": "政策與地緣",
+        "title": "管制風暴與貿易限制",
+        "summary": "針對AI科技與晶片的管制趨嚴，導致跨國供應鏈成本上升與市場不確定性增加。",
+        "key_metrics": [
+          "半導體出口數據",
+          "管制衝擊指數",
+          "供應鏈成本壓力"
+        ],
+        "sentiment": "觀望偏謹慎"
+      },
+      {
+        "id": 4,
+        "category": "基礎設施",
+        "title": "電力瓶頸限制AI發展",
+        "summary": "AI算力中心建設受限於能源供應，台灣電力議題成為制約科技產業成長的關鍵瓶頸。",
+        "key_metrics": [
+          "台達電跌幅8.17%",
+          "電力需求增長率",
+          "AI基礎設施資本支出"
+        ],
+        "sentiment": "中性偏空"
       }
     ],
     "key_data_and_perspectives": [
       {
-        "label": "影片觀看次數",
-        "value": "203,458次",
-        "context": "2026/12/10(四)發布之最新早晨財經速解讀觀看熱度"
+        "label": "台股表現",
+        "value": "36814.39點",
+        "context": "加權指數單日大跌1818.9點，跌幅達4.71%反映市場恐慌。"
       },
       {
-        "label": "美股四大指數表現",
-        "value": "-1.16% 至 -2.28%",
-        "context": "受華許鷹派升息與點陣圖轉鷹影響，美股四大指數全面收黑"
+        "label": "法人動向",
+        "value": "-707.54 億元",
+        "context": "外資、投信與自營商同步大賣，顯示大型機構法人對後市看法轉保守。"
       },
       {
-        "label": "台灣加權指數",
-        "value": "38,880.12點",
-        "context": "台股在震盪中反彈246.83點，漲幅0.64%"
+        "label": "美債殖利率",
+        "value": "4.863%",
+        "context": "儘管單日下跌，但高利率環境仍對科技股的本益比估值構成沈重壓力。"
       },
       {
-        "label": "美國10年期公債殖利率",
-        "value": "4.951%",
-        "context": "全球資產定價之錨維持高檔，牽動科技股本益比評價"
+        "label": "匯率影響",
+        "value": "33.047 元",
+        "context": "美元兌新台幣走升，反映外資持續匯出資金，加劇台股賣壓。"
       }
     ],
     "investment_watchpoints": [
-      "密切追蹤聯準會官員談話與後續點陣圖對升息路徑的指引",
-      "留意輝達出口管制案後續對台灣AI供應鏈及晶圓代工產能的實質影響",
-      "觀察美國10年期公債殖利率與美元指數對外資資金匯出入之動向",
-      "關注台股三大法人動向及散戶籌碼清洗後的支撐力道"
+      "AI供應鏈資本支出是否出現放緩訊號",
+      "美國聯準會利率政策對高科技股資金池影響",
+      "台灣電力供應對半導體先進製程之限制",
+      "台股法人賣超力道是否減緩與融資斷頭風險"
     ],
     "source_transparency": {
       "has_full_transcript": false,
-      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
+      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.1-flash-lite 彙整，無完整逐字稿）",
       "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
       "sources_referenced": [
-        "YouTube 官方頻道 RSS（Video ID: 5dzsqSb3o1M）",
+        "YouTube 官方頻道 RSS（Video ID: XAWo65j5tYk）",
         "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
         "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
       ]
@@ -129,24 +130,24 @@
   },
   "recent_episodes_reference": [
     {
+      "date": "2026-12-10",
+      "weekday": "星期四",
+      "within_24h": false,
+      "title": "2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】",
+      "type": "直播",
+      "views_approx": "約 22.4 萬次",
+      "youtube_url": "https://www.youtube.com/watch?v=5dzsqSb3o1M",
+      "brief_recap": "2026/12/10影片強調聯準會鷹派升息預期，導致市場重新評估消費收縮風險。"
+    },
+    {
       "date": "2026-12-09",
       "weekday": "星期三",
       "within_24h": false,
       "title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 21.9 萬次",
+      "views_approx": "約 22.1 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=d6vS6KW4sWc",
-      "brief_recap": "2026/12/9節目探討輝達連五跌對台股之外溢效應、走私案與晶片管制趨嚴帶來的成本壓力及推論邏輯線。"
-    },
-    {
-      "date": "2026-12-08",
-      "weekday": "星期二",
-      "within_24h": false,
-      "title": "2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】",
-      "type": "直播",
-      "views_approx": "約 24.5 萬次",
-      "youtube_url": "https://www.youtube.com/watch?v=DQK3vMy1OMo",
-      "brief_recap": "2026/12/8節目聚焦12月行情、台股籌碼清洗與散戶倒貨壓力，以及晶圓產能緊繃與AI資本支出的最新變化。"
+      "brief_recap": "2026/12/9影片聚焦輝達跌勢溢出效應，預警AI國產化與管制趨嚴帶來的利率衝擊。"
     }
   ]
 }
