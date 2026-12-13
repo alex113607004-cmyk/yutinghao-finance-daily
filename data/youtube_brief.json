@@ -11,19 +11,19 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-12",
-    "reference_weekday": "星期六",
-    "checked_at": "2026-12-12T23:38:47+08:00",
-    "window_start": "2026-12-11T23:38:47+08:00",
-    "window_end": "2026-12-12T23:38:47+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-12T23:38:47+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-13",
+    "reference_weekday": "星期日",
+    "checked_at": "2026-12-13T22:30:12+08:00",
+    "window_start": "2026-12-12T22:30:12+08:00",
+    "window_end": "2026-12-13T22:30:12+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-13T22:30:12+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
   "has_new_video_last_24h": false,
-  "status_summary": "過去 24 小時內（12-11 23:38 ～ 12-12 23:38）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
+  "status_summary": "過去 24 小時內（12-12 22:30 ～ 12-13 22:30）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
   "latest_video": null,
   "recent_episodes_reference": [
     {
@@ -32,9 +32,9 @@
       "within_24h": false,
       "title": "2026/12/11(五)輝達跌回原形 老黃救不了股價?AI殺估值 下一步殺獲利?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 23.7 萬次",
+      "views_approx": "約 24.4 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=XAWo65j5tYk",
-      "brief_recap": "2026/12/11（五）節目〈輝達跌回原形 老黃救不了股價?AI殺估值 下一步殺獲利?〉（觀看次數 237,453）：聚焦輝達領跌引發的市場震盪、美方管制風暴、融資壓力與資本支出檢視，並延伸探討台韓出口動能及美台電力供應議題。"
+      "brief_recap": "2026/12/11節目探討輝達領跌與AI殺估值壓力，並延伸至台韓出口及美台電力基礎設施挑戰。"
     },
     {
       "date": "2026-12-10",
@@ -42,9 +42,9 @@
       "within_24h": false,
       "title": "2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 22.6 萬次",
+      "views_approx": "約 22.7 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=5dzsqSb3o1M",
-      "brief_recap": "2026/12/10（四）節目〈華許鷹派升息!美股跌不完?最後一次升息有多遠？〉（觀看次數 225,893）：深入解析聯準會升息與點陣圖訊號，檢視就業市場與消費收縮對零售業的衝擊，同時對照歷史週期並評估台灣央行後續政策動向。"
+      "brief_recap": "2026/12/10節目聚焦華許鷹派升息與點陣圖爭議，深入剖析經濟歧見、就業市場與消費收縮對零售的衝擊。"
     }
   ]
 }
