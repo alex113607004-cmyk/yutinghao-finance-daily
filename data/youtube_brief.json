@@ -11,20 +11,119 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-13",
-    "reference_weekday": "星期日",
-    "checked_at": "2026-12-13T22:30:12+08:00",
-    "window_start": "2026-12-12T22:30:12+08:00",
-    "window_end": "2026-12-13T22:30:12+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-13T22:30:12+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-14",
+    "reference_weekday": "星期一",
+    "checked_at": "2026-12-14T23:44:45+08:00",
+    "window_start": "2026-12-13T23:44:45+08:00",
+    "window_end": "2026-12-14T23:44:45+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-14T23:44:45+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
-  "has_new_video_last_24h": false,
-  "status_summary": "過去 24 小時內（12-12 22:30 ～ 12-13 22:30）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
-  "latest_video": null,
+  "has_new_video_last_24h": true,
+  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-14 09:06 台北時間）。",
+  "latest_video": {
+    "title": "2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】",
+    "short_title": "華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?",
+    "type": "直播",
+    "type_en": "live_stream",
+    "published_date": "2026-12-14",
+    "published_time_cst": "2026-12-14T09:06:44+08:00",
+    "published_display": "2026/12/14（一）09:06 上架",
+    "duration": "含 9 個官方章節",
+    "views_approx": "約 21.9 萬次（219,099 次）",
+    "youtube_url": "https://www.youtube.com/watch?v=V1OowMl34Yg",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F14(%E4%B8%80)%E8%8F%AF%E8%A8%B1%E5%8D%87%E6%81%AF%E5%8F%88%E6%94%BE%E6%B0%B4%20%E8%81%AF%E6%BA%96%E6%9C%83%E9%87%8D%E5%95%9F%E8%B3%BC%E5%82%B5%20%E7%BE%8E%E8%82%A1%E8%BF%8E%E8%BD%89%E6%A9%9F%3FAI%E4%B8%8D%E7%BC%BA%E9%9C%80%E6%B1%82%20%E5%8F%AA%E7%BC%BA%E6%95%91%E5%91%BD%E9%8C%A2%3F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
+    "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
+    "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
+    "core_thesis": "在2026年12月14日的《早晨財經速解讀》節目中，主持人游庭皓深入探討了華許升息與放水、聯準會重啟購債對美股帶來的轉機，並分析AI產業面臨「不缺需求、只缺救命錢」的流動性挑戰。搭配當日台股加權指數收在37028.17點、上漲213.78點的盤勢，投資人應密切關注總體流動性變化與資產反身性波動。",
+    "analysis_points": [
+      {
+        "id": 1,
+        "category": "總體經濟",
+        "title": "流動性改善與聯準會購債",
+        "summary": "節目探討華許升息後的放水動作，以及聯準會重啟購債對市場流動性的實質助益，有助於舒緩先前緊縮帶來的資金壓力。",
+        "key_metrics": [
+          "美元指數 105.86",
+          "美國 10 年期公債殖利率 4.895%"
+        ],
+        "sentiment": "偏多"
+      },
+      {
+        "id": 2,
+        "category": "產業動態",
+        "title": "AI不缺需求，只缺救命錢",
+        "summary": "剖析目前AI人工智慧產業雖然市場需求暢旺，但資本支出與融資壓力導致企業面臨資金鏈考驗，商業模式轉變更帶來折舊爭議。",
+        "key_metrics": [
+          "輝達股價 128.09 美元",
+          "台積電股價 2050 元"
+        ],
+        "sentiment": "觀望偏謹慎"
+      },
+      {
+        "id": 3,
+        "category": "投資哲學",
+        "title": "美銀保守觀點與反身性波動",
+        "summary": "借鏡美銀的保守市場觀點，提醒投資人面對市場反身性效應與高檔波動時，必須強化安全意識，清理投資誤區。",
+        "key_metrics": [
+          "S&P 500 7105.48點",
+          "VIX相關波動風險"
+        ],
+        "sentiment": "中性偏空"
+      },
+      {
+        "id": 4,
+        "category": "區域市場",
+        "title": "亞洲市場與台股表現聯動",
+        "summary": "探討亞洲各國市場在總經變局中的表現，呼應當日台股加權指數在台積電領軍下收高，三大法人合計買超229.78億元。",
+        "key_metrics": [
+          "台股加權指數 37028.17點",
+          "三大法人買超 229.78億元"
+        ],
+        "sentiment": "偏多"
+      }
+    ],
+    "key_data_and_perspectives": [
+      {
+        "label": "台股加權指數表現",
+        "value": "37028.17 點",
+        "context": "今日台股終場大漲 213.78 點，漲幅 0.58%，盤中最高觸及 37811.58 點。"
+      },
+      {
+        "label": "美國 10 年期公債殖利率",
+        "value": "4.895 %",
+        "context": "全球資產定價之錨微幅上升 1.2 基點，牽動科技股本益比與評價模型。"
+      },
+      {
+        "label": "美元兌新台幣匯率",
+        "value": "33.033 元",
+        "context": "匯市維持高檔震盪，外資戰術性撤離使新台幣匯率在 33 元附近盤整。"
+      },
+      {
+        "label": "三大法人動向",
+        "value": "229.78 億元",
+        "context": "其中外資買超 249.07 億元，投信賣超 20.83 億元，自營商買超 1.54 億元。"
+      }
+    ],
+    "investment_watchpoints": [
+      "聯準會後續購債規模與貨幣政策基調變化",
+      "AI概念股資本支出與企業現金流緊縮風險",
+      "美債殖利率波動對高本益比科技股的評價衝擊",
+      "外資動向與新台幣匯率在 33 元關卡的防守力道"
+    ],
+    "source_transparency": {
+      "has_full_transcript": false,
+      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
+      "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
+      "sources_referenced": [
+        "YouTube 官方頻道 RSS（Video ID: V1OowMl34Yg）",
+        "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
+        "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
+      ]
+    }
+  },
   "recent_episodes_reference": [
     {
       "date": "2026-12-11",
@@ -32,9 +131,9 @@
       "within_24h": false,
       "title": "2026/12/11(五)輝達跌回原形 老黃救不了股價?AI殺估值 下一步殺獲利?【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 24.4 萬次",
+      "views_approx": "約 25.0 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=XAWo65j5tYk",
-      "brief_recap": "2026/12/11節目探討輝達領跌與AI殺估值壓力，並延伸至台韓出口及美台電力基礎設施挑戰。"
+      "brief_recap": "2026/12/11節目探討輝達領跌、晶片管制風暴與美台電力供應議題，點出AI股殺估值後的獲利考驗。"
     },
     {
       "date": "2026-12-10",
@@ -42,9 +141,9 @@
       "within_24h": false,
       "title": "2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】",
       "type": "直播",
-      "views_approx": "約 22.7 萬次",
+      "views_approx": "約 22.8 萬次",
       "youtube_url": "https://www.youtube.com/watch?v=5dzsqSb3o1M",
-      "brief_recap": "2026/12/10節目聚焦華許鷹派升息與點陣圖爭議，深入剖析經濟歧見、就業市場與消費收縮對零售的衝擊。"
+      "brief_recap": "2026/12/10節目聚焦華許鷹派升息與點陣圖歧見，深入解析就業市場與消費收縮對總體經濟的深遠影響。"
     }
   ]
 }
