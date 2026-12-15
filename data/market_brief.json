@@ -1,192 +1,192 @@
 {
   "meta": {
-    "as_of_date": "2026-12-14",
-    "as_of_weekday": "星期一",
-    "generated_at": "2026-12-14T23:44:45+08:00",
+    "as_of_date": "2026-12-16",
+    "as_of_weekday": "星期三",
+    "generated_at": "2026-12-16T04:23:08+08:00",
     "timezone": "Asia/Taipei (UTC+8)",
-    "date_verification_note": "本資料由雲端排程於 2026-12-14T23:44:45+08:00 自動向台灣證交所 TWSE、櫃買中心 TPEx、Yahoo Finance 與 Google News 財經 RSS 即時抓取。台股基準日 2026-12-14；美股基準日 2026-12-14。",
+    "date_verification_note": "本資料由雲端排程於 2026-12-16T04:23:08+08:00 自動向台灣證交所 TWSE、櫃買中心 TPEx、Yahoo Finance 與 Google News 財經 RSS 即時抓取。台股基準日 2026-12-15；美股基準日 2026-12-15。",
     "disclaimer": "本資料自動整理自公開交易所與財經媒體資訊，僅供市場動態參考，不構成任何投資建議。"
   },
-  "market_pulse_summary": "今日台股加權指數在權值王台積電強勢帶動下，終場收在 37028.17 點，大漲 213.78 點，三大法人合計買超 229.78 億元；美股方面，三大指數與費城半導體全面走揚，科技巨頭多數反彈，市場持續在聯準會流動性政策與AI產業基本面之間尋求平衡點。",
+  "market_pulse_summary": "台股受法人賣壓影響重挫712點，失守短線多頭陣地，台積電守穩2000元關卡；美股方面，甲骨文激勵科技股反彈，但受困於Fed政策不確定性與高利率環境，三大指數走勢分歧。市場持續關注AI需求與資金緊縮賽局，整體避險意識隨黃金期貨攀升至3737.8美元而顯著提高。",
   "taiwan_market": {
-    "data_date": "2026-12-14",
+    "data_date": "2026-12-15",
     "session_status": "收盤",
     "indices": [
       {
         "symbol": "TAIEX",
         "name": "台灣加權指數",
-        "close": 37028.17,
-        "change": 213.78,
-        "change_pct": 0.58,
+        "close": 36102.06,
+        "change": -712.33,
+        "change_pct": -1.93,
         "turnover_twd_billion": null,
         "turnover_display": null,
-        "intraday_high": 37811.58,
-        "data_date": "2026-12-14",
+        "intraday_high": 36694.53,
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "盤中最高觸及 37,811.58 點"
+        "note": "盤中最高觸及 36,694.53 點"
       },
       {
         "symbol": "OTC",
         "name": "櫃買指數 (TPEx)",
-        "close": 286.98,
-        "change": -3.72,
-        "change_pct": -1.28,
+        "close": 280.77,
+        "change": -6.21,
+        "change_pct": -2.16,
         "turnover_twd_billion": null,
         "turnover_display": null,
-        "intraday_high": 294.94,
-        "data_date": "2026-12-14",
+        "intraday_high": 289.05,
+        "data_date": "2026-12-15",
         "session_status": "收盤",
         "note": "櫃檯買賣中心官方股價指數（中小型股指標）"
       }
     ],
     "institutional_investors": {
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-15",
       "market": "上市集中市場",
       "unit": "億元 (新台幣)",
-      "foreign": 249.07,
-      "investment_trust": -20.83,
-      "dealers": 1.54,
-      "total": 229.78,
-      "note": "證交所官方統計：三大法人合計買超 229.78 億元"
+      "foreign": -89.77,
+      "investment_trust": -198.7,
+      "dealers": 5.33,
+      "total": -283.14,
+      "note": "證交所官方統計：三大法人合計賣超 283.14 億元"
     },
     "key_stocks": [
       {
         "ticker": "2330",
         "name": "台積電",
-        "close": 2050,
-        "change": 40,
-        "change_pct": 1.99,
+        "close": 2000,
+        "change": -10,
+        "change_pct": -0.5,
         "currency": "TWD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "台積電 (2330.TW) 收盤大漲 1.99% 至 2050 元，盤中高點達 2080 元，展現強勁護國神山氣勢。"
+        "note": "台積電震盪整理，收盤守住2000元重要心理價位。"
       },
       {
         "ticker": "2454",
         "name": "聯發科",
-        "close": 3450,
-        "change": -35,
-        "change_pct": -1,
+        "close": 3355,
+        "change": -130,
+        "change_pct": -3.73,
         "currency": "TWD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "聯發科 (2454.TW) 收盤下跌 1.00% 至 3450 元，盤中高點為 3635 元。"
+        "note": "聯發科受半導體供應鏈擔憂影響，股價下挫3.73%。"
       },
       {
         "ticker": "2317",
         "name": "鴻海",
-        "close": 209,
-        "change": 3,
-        "change_pct": 1.46,
+        "close": 206,
+        "change": 0,
+        "change_pct": 0,
         "currency": "TWD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "鴻海 (2317.TW) 收盤上漲 1.46% 至 209 元，盤中最高來到 211 元。"
+        "note": "鴻海表現相對抗跌，收平盤維持整理姿態。"
       },
       {
         "ticker": "2308",
         "name": "台達電",
-        "close": 940,
-        "change": -15,
-        "change_pct": -1.57,
+        "close": 919,
+        "change": -36,
+        "change_pct": -3.77,
         "currency": "TWD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "台達電 (2308.TW) 收盤下跌 1.57% 至 940 元，盤中高點達 999 元。"
+        "note": "台達電面臨調節賣壓，收盤下跌3.77%。"
       },
       {
         "ticker": "2382",
         "name": "廣達",
-        "close": 265,
-        "change": 3.5,
-        "change_pct": 1.34,
+        "close": 258.5,
+        "change": -3,
+        "change_pct": -1.15,
         "currency": "TWD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "廣達 (2382.TW) 收盤上漲 1.34% 至 265 元，盤中最高觸及 268 元。"
+        "note": "廣達股價隨電子股波動，小跌1.15%。"
       },
       {
         "ticker": "3037",
         "name": "欣興",
-        "close": 605,
-        "change": 1,
-        "change_pct": 0.17,
+        "close": 564,
+        "change": -40,
+        "change_pct": -6.62,
         "currency": "TWD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "欣興 (3037.TW) 收盤微幅上漲 0.17% 至 605 元，盤中高點為 633 元。"
+        "note": "欣興因盤整修正壓力，單日大跌6.62%。"
       }
     ],
     "sectors": {
       "strong": [
         {
-          "name": "半導體及先進製程",
-          "summary": "受惠於台積電與晶片大廠買盤回溫，費城半導體指數強勢大漲 1.46%，帶動整體半導體供應鏈反彈。"
+          "name": "雲端資料中心",
+          "summary": "得益於甲骨文財報表現，市場對雲端運算需求持續信心回溫。"
         },
         {
-          "name": "AI硬體與伺服器族群",
-          "summary": "超微與博通等大廠股價表現強勁，顯示市場資金仍持續青睞具備實際營收支撐的AI基礎建設供應商。"
+          "name": "半導體IC設計",
+          "summary": "特定龍頭大廠因結構性需求支撐，股價表現呈現強勢回補。"
         },
         {
-          "name": "權值電子股",
-          "summary": "台股在台積電與鴻海等重量級權值股買盤點火下，推升加權指數穩守 37000 點大關。"
+          "name": "避險資產",
+          "summary": "黃金與抗通膨資產隨市場避險情緒增強，資金持續流入。"
         }
       ],
       "weak": [
         {
-          "name": "部分高價載板與電子零組件",
-          "summary": "部分個股面臨短線籌碼凌亂與處置疑慮，OTC櫃買指數收跌 1.28%，表現相對大盤疲弱。"
+          "name": "PCB印刷電路板",
+          "summary": "累積跌幅過大且遭處置股票影響，板塊領跌效應明顯。"
         },
         {
-          "name": "大型社群與軟體平台",
-          "summary": "Meta等部分大型科技軟體股面臨調節賣壓，股價呈現逆勢回檔整理。"
+          "name": "AI應用供應鏈",
+          "summary": "市場對資本支出轉獲利的疑慮加深，整體供應鏈震盪幅度加大。"
         },
         {
-          "name": "金融與傳產部分個股",
-          "summary": "受到法人短線資金調節影響，部分傳產與金融類股漲跌互見，動能略顯不足。"
+          "name": "傳統電子代工",
+          "summary": "受法人調節資金提款影響，電子權值股整體呈現量縮整理。"
         }
       ]
     }
   },
   "us_market": {
-    "data_date": "2026-12-14",
+    "data_date": "2026-12-15",
     "session_status": "收盤",
-    "note": "美股四大指數與科技權值股最新報價（資料基準日 2026-12-14，收盤）。",
+    "note": "美股四大指數與科技權值股最新報價（資料基準日 2026-12-15，收盤）。",
     "indices": [
       {
         "symbol": "^DJI",
         "name": "道瓊工業指數",
-        "close": 49063.88,
-        "change": 70,
-        "change_pct": 0.14,
-        "data_date": "2026-12-14",
+        "close": 47937,
+        "change": -562.55,
+        "change_pct": -1.16,
+        "data_date": "2026-12-15",
         "session_status": "收盤"
       },
       {
         "symbol": "^GSPC",
         "name": "標普 500 指數 (S&P 500)",
-        "close": 7105.48,
-        "change": 39.31,
-        "change_pct": 0.56,
-        "data_date": "2026-12-14",
+        "close": 6936.07,
+        "change": -48.51,
+        "change_pct": -0.69,
+        "data_date": "2026-12-15",
         "session_status": "收盤"
       },
       {
         "symbol": "^IXIC",
         "name": "那斯達克綜合指數 (NASDAQ)",
-        "close": 23806.79,
-        "change": 218.83,
-        "change_pct": 0.93,
-        "data_date": "2026-12-14",
+        "close": 23272.4,
+        "change": -36.35,
+        "change_pct": -0.16,
+        "data_date": "2026-12-15",
         "session_status": "收盤"
       },
       {
         "symbol": "^SOX",
         "name": "費城半導體指數",
-        "close": 9301.35,
-        "change": 133.51,
-        "change_pct": 1.46,
-        "data_date": "2026-12-14",
+        "close": 8959.65,
+        "change": 73.57,
+        "change_pct": 0.83,
+        "data_date": "2026-12-15",
         "session_status": "收盤"
       }
     ],
@@ -194,101 +194,101 @@
       {
         "ticker": "TSM",
         "name": "台積電 ADR",
-        "close": 332.51,
-        "change": 1.54,
-        "change_pct": 0.47,
+        "close": 319.71,
+        "change": -3.49,
+        "change_pct": -1.08,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "台積電 ADR (TSM) 收盤上漲 0.47% 至 332.51 美元，盤中高點達 335.46 美元。"
+        "note": "台積電ADR受大盤氛圍影響，小幅修正1.08%。"
       },
       {
         "ticker": "NVDA",
         "name": "輝達 (NVIDIA)",
-        "close": 128.09,
-        "change": 0.56,
-        "change_pct": 0.44,
+        "close": 120.53,
+        "change": -3.09,
+        "change_pct": -2.5,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "輝達 (NVDA) 收盤上漲 0.44% 至 128.09 美元，盤中高點達 129.67 美元。"
+        "note": "輝達受市場AI獲利檢視影響，收跌2.5%。"
       },
       {
         "ticker": "AMD",
         "name": "超微 (AMD)",
-        "close": 435.15,
-        "change": 14.87,
-        "change_pct": 3.54,
+        "close": 421.99,
+        "change": 13.49,
+        "change_pct": 3.3,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "超微 (AMD) 收盤大漲 3.54% 至 435.15 美元，表現居科技股前列。"
+        "note": "超微強勢表現，逆勢收漲3.3%。"
       },
       {
         "ticker": "AVGO",
         "name": "博通 (Broadcom)",
-        "close": 362.23,
-        "change": 11.43,
-        "change_pct": 3.26,
+        "close": 356.4,
+        "change": 8.28,
+        "change_pct": 2.38,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "博通 (AVGO) 收盤勁揚 3.26% 至 362.23 美元，買盤動能強勁。"
+        "note": "博通受晶片需求展望激勵，收漲2.38%。"
       },
       {
         "ticker": "META",
         "name": "Meta Platforms",
-        "close": 679.3,
-        "change": -8.04,
-        "change_pct": -1.17,
+        "close": 663.89,
+        "change": 4.75,
+        "change_pct": 0.72,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "Meta Platforms (META) 收盤下跌 1.17% 至 679.30 美元。"
+        "note": "Meta平台表現穩健，微幅上漲0.72%。"
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet (Google)",
-        "close": 272.32,
-        "change": 3.47,
-        "change_pct": 1.29,
+        "close": 263.96,
+        "change": -2.63,
+        "change_pct": -0.99,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "Alphabet (GOOGL) 收盤上漲 1.29% 至 272.32 美元。"
+        "note": "Google因避險賣壓，股價下跌0.99%。"
       },
       {
         "ticker": "AMZN",
         "name": "亞馬遜 (Amazon)",
-        "close": 255.07,
-        "change": 2.68,
-        "change_pct": 1.06,
+        "close": 253.24,
+        "change": -0.04,
+        "change_pct": -0.02,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "亞馬遜 (AMZN) 收盤上漲 1.06% 至 255.07 美元。"
+        "note": "亞馬遜股價幾乎收平，市場處於觀望。"
       },
       {
         "ticker": "AAPL",
         "name": "蘋果 (Apple)",
-        "close": 338.27,
-        "change": -0.38,
-        "change_pct": -0.11,
+        "close": 329.82,
+        "change": -2.85,
+        "change_pct": -0.86,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "蘋果 (AAPL) 收盤微跌 0.11% 至 338.27 美元。"
+        "note": "蘋果隨科技股震盪，小幅走低0.86%。"
       },
       {
         "ticker": "MSFT",
         "name": "微軟 (Microsoft)",
-        "close": 437.79,
-        "change": -2.13,
-        "change_pct": -0.48,
+        "close": 424.95,
+        "change": -3.25,
+        "change_pct": -0.76,
         "currency": "USD",
-        "data_date": "2026-12-14",
+        "data_date": "2026-12-15",
         "session_status": "收盤",
-        "note": "微軟 (MSFT) 收盤下跌 0.48% 至 437.79 美元。"
+        "note": "微軟面臨技術性調整，收跌0.76%。"
       }
     ]
   },
@@ -296,91 +296,91 @@
     {
       "id": "usd_twd",
       "name": "美元兌新台幣 (USD/TWD)",
-      "value": 33.033,
+      "value": 33.085,
       "unit": "TWD",
-      "display_value": "33.033 元",
-      "change": -0.004,
-      "change_display": "-0.01%",
-      "change_pct": -0.01,
-      "data_date": "2026-12-14",
+      "display_value": "33.085 元",
+      "change": 0.041,
+      "change_display": "+0.12%",
+      "change_pct": 0.12,
+      "data_date": "2026-12-16",
       "session_status": "收盤",
       "note": "國際外匯市場即時／最新美元兌新台幣匯率參考"
     },
     {
       "id": "dxy",
       "name": "美元指數 (DXY)",
-      "value": 105.86,
+      "value": 105.75,
       "unit": "pts",
-      "display_value": "105.86",
-      "change": 0.35,
-      "change_display": "+0.33%",
-      "change_pct": 0.33,
-      "data_date": "2026-12-14",
+      "display_value": "105.75",
+      "change": -0.17,
+      "change_display": "-0.16%",
+      "change_pct": -0.16,
+      "data_date": "2026-12-15",
       "session_status": "收盤",
       "note": "衡量美元對一籃子主要貨幣強弱之核心指標"
     },
     {
       "id": "us10y",
       "name": "美國 10 年期公債殖利率 (US10Y)",
-      "value": 4.895,
+      "value": 4.839,
       "unit": "%",
-      "display_value": "4.895%",
-      "change": 0.012,
-      "change_display": "+1.2 基點",
-      "change_pct": 0.25,
-      "data_date": "2026-12-14",
+      "display_value": "4.839%",
+      "change": -0.02,
+      "change_display": "-2.0 基點",
+      "change_pct": -0.41,
+      "data_date": "2026-12-15",
       "session_status": "收盤",
       "note": "全球資產定價之錨，直接牽動科技股本益比評價"
     },
     {
       "id": "gold",
       "name": "黃金期貨 (GC=F)",
-      "value": 3701.2,
+      "value": 3737.8,
       "unit": "USD/oz",
-      "display_value": "$3,701.20 / 盎司",
-      "change": -42.5,
-      "change_display": "-1.14%",
-      "change_pct": -1.14,
-      "data_date": "2026-12-14",
+      "display_value": "$3,737.80 / 盎司",
+      "change": 48.2,
+      "change_display": "+1.31%",
+      "change_pct": 1.31,
+      "data_date": "2026-12-15",
       "session_status": "收盤",
       "note": "COMEX 黃金主力期貨報價，反映避險情緒與實質利率預期"
     },
     {
       "id": "wti_oil",
       "name": "WTI 西德州原油期貨",
-      "value": 78.15,
+      "value": 76.15,
       "unit": "USD/bbl",
-      "display_value": "$78.15 / 桶",
-      "change": 0.95,
-      "change_display": "+1.23%",
-      "change_pct": 1.23,
-      "data_date": "2026-12-14",
+      "display_value": "$76.15 / 桶",
+      "change": -1.37,
+      "change_display": "-1.77%",
+      "change_pct": -1.77,
+      "data_date": "2026-12-15",
       "session_status": "收盤",
       "note": "北美基準原油期貨報價"
     },
     {
       "id": "brent_oil",
       "name": "布蘭特原油期貨 (Brent)",
-      "value": 85.56,
+      "value": 81.85,
       "unit": "USD/bbl",
-      "display_value": "$85.56 / 桶",
-      "change": 0.79,
-      "change_display": "+0.93%",
-      "change_pct": 0.93,
-      "data_date": "2026-12-14",
+      "display_value": "$81.85 / 桶",
+      "change": -2.93,
+      "change_display": "-3.46%",
+      "change_pct": -3.46,
+      "data_date": "2026-12-15",
       "session_status": "收盤",
       "note": "國際油價基準，牽動全球能源與通膨預期"
     },
     {
       "id": "btc",
       "name": "比特幣 (BTC/USD)",
-      "value": 47136.77,
+      "value": 45355.64,
       "unit": "USD",
-      "display_value": "$47,136.77",
-      "change": -449,
-      "change_display": "-0.94%",
-      "change_pct": -0.94,
-      "data_date": "2026-12-14",
+      "display_value": "$45,355.64",
+      "change": -341,
+      "change_display": "-0.75%",
+      "change_pct": -0.75,
+      "data_date": "2026-12-15",
       "session_status": "24H 即時",
       "note": "全球風險資產流動性風向球"
     }
@@ -388,83 +388,83 @@
   "news": [
     {
       "id": "news-1",
-      "title": "投信買超不再是票房保證！百億操盤手揭主動式ETF隱憂 點名南亞、金像電、欣興",
-      "category": "產業",
-      "sentiment": "偏空",
-      "summary": "主動式ETF熱潮下，百億操盤手揭露其隱憂並點名相關個股。市場開始關注投信買超不再是絕對的票房保證，投資人需防範籌碼鬆動風險。",
+      "title": "快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關",
+      "category": "美股",
+      "sentiment": "偏多",
+      "summary": "甲骨文財報樂觀激勵市場，帶動費半指數強漲2%，且台積電ADR在夜盤翻紅，顯示科技股短線技術性回彈。",
       "source": "Yahoo股市",
-      "published_at": "2026-12-14 19:10",
-      "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPVXU2TmFicXVIb2hYVV9tTVNXWVJFZ01zVW8xekJVWFpoNE1wQ2o3aTFlZzFKbjI5ZjViVFBNRzJVVk16N3NsYUJSLS15Z1NNZUZ3UGtENDNtaDREcXFGckdjdTNpTU5TZHl2SDM3S01laEFzU2xPMW1ydTJ4M1Z6YzFwSVloMl9Kc2xZYVZHS1hfcFpzanoteUZEQnhNV3Zxel9GbkFnOXJmTmlxRHBxMUNoYzdmRDFzMDdBcWd3SEpIRlRkTllPSUpjSV8zcVFPMmFkc1QzQV8zWmFrOHpvNTMwSzJjX0lsQmpmUzhlN0E4ams2b20yaDBYOWhHdTJyMGswM0RIeVptRzdMajlxc25kMUE2VUlsUGlLRzFYOV9ZOE4yYmtOUlNXdWFEUjJnSmdyWl9SblRSel9ybk55ZHVUeHQ4dG9aRDJUT1pxTG43LUF6bHBUZjlFU2UxYjF4aktQZzFIMTFWdXpHUHljQk8xVVc1M3B3Vmh0ZXdzdmRxVThCZExKTXN4aHZGU0p4cUUyR3NpUTc0MGhkMFRwSXdTQ2FfR2dfS043aTNSNDRIbVhnRHpRVEV5eERnaXRZU25WekZrZ3dDMEZnNWpNQkVxaGlONGlv?oc=5"
+      "published_at": "2026-12-15 22:58",
+      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOaEJORUE0azlPNDNFX1luODg1Tk1JMXZ0N1E1LTNQQUNNTHZKOU9pb1FlR2ZNOGhSYnJTLUNROS1YbHpOUmZ2MmxWYmpPWFMwbUdTTGw2Z1gzS1d1cURDS3V2T2pwOFNVQmZsWkFvcDk4ZnA2emVXMlhhNFVrQmpWSVR6N2NYWW9kSlpBQjdsbXd2bW94VWRZTnFXZm5FNms3UjFyVGF0S3lsTkZsLWUzaVVCMFI0b1R5cXhFbzZSSG9BN2h4SXBFaFZ4djBqMHVvSXpBZ3pmSnJtVk91VW5sWU9IVUNRcXR6clA2X1hyLUxsUnRVVWJ6bVF0R2hVMkdSYkEtVlNSazRJNWxSZ2JvMnllai05QU1Edll1Vl9UM0tWd0VCeDhEQV9SaEdlUXNWMHhuNTZjRVJDT2FrYW43MkQybWZzWEo4YUNXQ2RNajNYTXRLNElsa1N1c3pxUmlpWkdpTl8zWm45dEdQZTF2NUUxWVYybWd5OWc2UC1KT2lSZ3o1S21BdG9UWjI3Nm1tOGJzM0loSXNuelVBVUJpaU5nVVhkWHBJQ24tUFFGYjl0RWRfTXNTUW9RZE9pdHFrM3pqc0Rhcm4wamRhcWJsM3VyRG0?oc=5"
     },
     {
       "id": "news-2",
-      "title": "快訊／美股三大指數齊揚！輝達、台積電ADR聯手反攻 市場緊盯甲骨文財報",
-      "category": "美股",
-      "sentiment": "偏多",
-      "summary": "美股三大指數齊揚，輝達與台積電ADR聯手展開反攻。市場投資人目光開始轉向即將公布的甲骨文財報，尋找科技股後市動能。",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-14 22:48",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOOV9GRF9RWFZwTGlfTDRtVmhmNFBiTjhncDFxd1NnXy1ETnM2T0VyM013YWs5UlQ0TjQ5b3U4akgySG15U1B5X3RWNW5aVy1qdGVsa0EwZU0xX29OWU0zbVM0WnJLd2U5VG9VWFY3NFU1R1otLVJYb1FNWk1fRTVMbkx1TlRCMjBBa1pGY0dvb0p2cnZwdGFncng1NmxvUDlMVVB2ejhqQUU5X3BlWE16UXNKXzdSX2FidDFNbHE0M3VEUWltaXAxUzRQdktxc0VnTkRNRVNIYmUzb21DTy1ZN3U5RzZ1SHJXbHEtMW5LOWkyM3dqOVJGM0hOQVJkMVZXdll2UkgyUnJ1SXhPM25GVThyMlAwaGxza3oxV3RxNnV6NE5WM1djX0FYS2EyWUFuRGdoS0pTd1J1SldkTlhqTVpTVUJfbmJnNU5rRVNua21OVVdKaVhzaTdXLTl4NDM1QjN0Y3ppcmxXM0xRcDVFS25YWWRFcm80eldENnZoTjFRN0VQWkl2azFMeE9PU3J6aGFlR1pXNHpfVUlxOV9NbVRxUEpwV3lZbS03WC1Kd09CVGpa?oc=5"
+      "title": "輝達對中晶片出貨急踩煞車！傳4款AI晶片喊停中國AI算力鏈拉警報- 國際",
+      "category": "科技AI",
+      "sentiment": "偏空",
+      "summary": "市場傳出輝達4款AI晶片對中國出貨遭喊停，供應鏈恐面臨地緣政治風險與庫存調整挑戰。",
+      "source": "工商時報",
+      "published_at": "2026-12-15 14:45",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMOE9wMkF1bGVpc1JiWVlWN0RkalY1ekJhWVRBSnpVRk90QWQ0Z0wxX3VnejRDZEVuOERTVDRGb0xqU2NJeXR4Wk8teXFDa3RSWkhybnZxUkcyMTlLQ2hB?oc=5"
     },
     {
       "id": "news-3",
-      "title": "輝達商業模式重大轉變！黃仁勳宣布海外區域雲端只租不賣 股民憂折舊全算NV頭上",
-      "category": "科技AI",
-      "sentiment": "中性",
-      "summary": "輝達商業模式出現重大轉變，宣布海外區域雲端採取只租不賣策略。此舉引發股民對於龐大折舊費用全數集中在輝達頭上的擔憂與討論。",
-      "source": "UDN",
-      "published_at": "2026-12-13 23:04",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wUW54Vk83Mi1acjBUT0FjTGgzQVJTLXZBaEwtSk5mZWZyMHpjRjNHaXRlMEZiWldhNkVxWlFXaXdrLUhjelJXNllrZFdSc0dKNHc?oc=5"
+      "title": "台股收跌926點 台積電收2000元",
+      "category": "台股",
+      "sentiment": "偏空",
+      "summary": "台股單日重挫926點，外資與投信呈現連日調節，台積電終場守住2000元整數大關。",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-15 13:48",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONFpsTWdlbVlMbG85N2NUcnlIcm5JT1NJcmh2VnVLTGlkcG05T0lBWHhON1lhVW1WemNQU3RFNVkyLTJ1OU1ZMVFWOWZpWXJBMkdNX055YVRaQmE1UGxJenRFdzcwUzZGWEFlTks0LURFd3ZmaFpkZ2JKbVI4eFZobnUwYzhUTnNnTEhoUzVfaGZTSlFxVGtCZm5vbG5mSXhnWUJJanZTdWM0ODA3OGRXS09zaGlRRjQyWjk3cC1Fckw5LWlfd21EWG9Qa0FWRXpxM1Y4U25n?oc=5"
     },
     {
       "id": "news-4",
-      "title": "Fed不會對美股「視而不見」？Citadel：明年3月後停止升息",
+      "title": "股匯雙殺！台幣重貶1.24角、暫收33.164元 專家曝大逃殺3主因",
       "category": "總經",
-      "sentiment": "偏多",
-      "summary": "Citadel指出聯準會不會對美股視而不見，預期最快在明年3月後將停止升息。這為資本市場注入一劑強心針，緩解貨幣緊縮的擔憂。",
-      "source": "鉅亨網",
-      "published_at": "2026-12-14 16:40",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96ZmFTdkltbXpjejNhZlM4LWRxaGtsampFbThVVTJzSzVCdGhwR0ZrUDlIWkNZdmlFWVVyMGxkSW5GREVqWjFWcDYzaTUzYjQ?oc=5"
+      "sentiment": "偏空",
+      "summary": "台幣匯率重貶，反映亞幣走弱與資金外流壓力，專家指出升息與流動性緊縮為關鍵因素。",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-15 17:36",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdXBuV0c4YWUzWDVZSld6Z3BVMTZBQ1pkNk45anZaZkhQQ0dTZWs0aDhXS1l5clRwQkQ0dFFta1lYQi1CZl90bXN4bjloeHFhUG1VM18tRlBObkFUY0dtUGxhVHpNdl9PeGVySVZLSDZyZmk0d20wSXktT3NCbmxLMnV0ZWxUZ25fMXIyYnJmUHUwR0JQcmw5X2c5WEMxVERaNVBKS2x3MFF6ZHB6akExeUdxTDBPOEZkTnlPaFJ3cTFCcEY5Q1JFVHhaWlNKZUU5d2VtcnlIQy01TWk5aEZDREtuZjlBLWpUTEVCalVtanJTNzQ?oc=5"
     },
     {
       "id": "news-5",
-      "title": "新台幣貶到33元別怕？滙豐揭元兇「外資戰術性撤離」",
+      "title": "央行周四恐升息半碼！國泰金示警：AI降溫恐拖累GDP少0.8%",
       "category": "總經",
-      "sentiment": "中性",
-      "summary": "針對新台幣貶至33元關卡，滙豐銀行分析主要元兇為外資採取戰術性撤離。專家認為暫時不必過度恐慌，應關注後續外資回流時點。",
+      "sentiment": "偏空",
+      "summary": "央行預期在周四升息，國泰金示警AI熱潮降溫可能對GDP成長造成約0.8%的拖累。",
       "source": "Yahoo股市",
-      "published_at": "2026-12-14 12:25",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOMmFxdU1DeGYxSXZxQ09kZ0lCRktXa0ZsdmpONVd1NUFIQ09Hb3cwNTJuT2pvWl9UbmJwWmIzajZrUVUydDdGYnVmODR4LUVnRTZvWklOVFlKb1hvX0FoYndRTWNIdjB1Tm9YQWs3TzQ0aVh6aFBaRjlSdFdYeF9fdW9QdzFKZGxCelVqSEtHTENfS3lMMlpaQ2prbHJpRHpIU01Bb2tYY1JKZkxYQ3ZBZHBORVpOeFVHM2kyM05lMEFXTEVDbzNQdHRycHdaU25USHNNRER0V0hyVy1LNGFJcDV6SkxZbUVibVNNbXJmUEt0czQ3OXBGNEFCZUxFTHhiNV9ZQ2lFVjF4bkt2SUdrNWFoZVhLWHJicy1wMXZfSDNGZ3hZbjhUYTJtM2N4WTNwM0lYY3B1djNoMDhsUmZoeDRoNXowa3gzSXdiSkYwb0hsY2VBU1lCWEdONjFMZWZSVTRHSEIySGVKVm5TQXA2RmpB?oc=5"
+      "published_at": "2026-12-15 15:11",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMlRvQlJGRGMzbW00VTVtQWtrUlZZYS1mZi1sRTJ5b19PR0hZcnljU1ZTR2FDaFhVZUFiYUVPbWZ1NEZZdjZRZmtDOFYwck1Kb0g1RWN3VEY3UlFvU3RWbExHXzN1REFsejQ1SW5sTkxLaTR0LWZDSlFJYS1jemphd0xadWRoWGtCaFR0VjRoaUxvenRQLUM3XzRWVmhTdlhfNjV2bENES3JvNzJjZjVnMFAzZ293ajZVVUcwVUtmUFdsNE9qZ0xPcWtRM2Vyd1pFVXduaXdSek9NS0ZSSy1ud3FUM2xlY292dlB3aVlzdGFESndwMlJMN2F4S0lSWFRlRVRFYXRSYzhaTUJmelIxQjA1VGQxdzVhU3k1UWJFM2pvRms5Rmp2U0pUcnZfeWNUSHcwUjUyWk85alpucWtJbVJ3UFVlajNqV2FxdGxHcFhVd1YxZTNjZGlHT3BUekJTQk1PTlJzcE1hS2d2?oc=5"
     },
     {
       "id": "news-6",
-      "title": "龍科三期拚2028年底取得用地 吳誠文：供電無虞、估年產值5500億元",
-      "category": "產業",
+      "title": "美光「三大利多」助攻股價！財報本周登場、華爾街目標價喊到1900美元",
+      "category": "科技AI",
       "sentiment": "偏多",
-      "summary": "龍科三期計畫力拚2028年底取得用地，官方保證供電無虞並預估年產值可達5500億元。這將持續鞏固台灣在全球半導體產業的關鍵地位。",
-      "source": "udn",
-      "published_at": "2026-12-14 10:10",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13eDd2U0VGYUU2MHFVWHo0eEd3UlZuaXVDYnBQaTltTGVNM0NIMkV4ellIT0RDOUVaQnpzTHVfN1RPRmw2cGhoaFRvRmZJS0R20gFWQVVfeXFMTlFaWmJTMVF2VVpBOWViS1pZcGo5ZDJmV2cwLXpnUWtKOEROWXJEQlJoMzVRMHFmWlI1eTN2bWs5QjZFekU3OXkwUFFPMlUtdTFNQm5GNEE?oc=5"
+      "summary": "美光財報本周即將揭曉，華爾街分析師給予樂觀目標價至1900美元，看好記憶體市場需求。",
+      "source": "鉅亨網",
+      "published_at": "2026-12-15 23:10",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51YzV3Zkoybnc4THl1TklnZ0xLRmNlZk1SSGVpbzV5aG5tTzlvYUtBQ01iZGJnY0l3Z3V1cjU1NDlIUzUxU2lHb0ZBOVJ1dVk?oc=5"
     },
     {
       "id": "news-7",
-      "title": "【Follow法人】外資終止台積電連7賣！回頭買超逾2000張反手卻賣超台玻2萬張、華通也遭提款萬張",
-      "category": "台股",
-      "sentiment": "偏多",
-      "summary": "外資終止對台積電的連續7日賣超，回頭買超逾2000張。此舉激勵台積電今日股價表現強勁，帶動大盤指數收高。",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-14 16:24",
-      "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPWUtzUk1TRG9HRWU1WlEtOWxXZnpUb1B4TGdYNEdVTzk1TTZfTklFS3BOYWFqRjJiU1AtRWxSdXBLb1BwU25oZFltSFJ3eW54Z0F3U0xzbnNUbmdxSndBRFFiV21FN1B5RmRBb05ENFVQYWt0YWdFVVc3TjN2czhiMF9Pd2ZnQ0czSjgzMXFQZjAwNWJGWGtWQm1LYk1oLU9mUWsza3JEOW4xLXg1cjhWcERtRDBTZmdzYVRrLXVfaHhJb0MwRTJ0YVFtenViajhqN1hpSl9XS3ppcEw0VzA3eW91U3RBTXJtN2FTSVhmRWViS0YyLXFaWXdLZVVoRTkyLVJXVjhQcUFWT1ZuOHRCOEJhLXMwOTNSRkhYVkNKSTJXSGROVE9jUTIwdGZYd0M2bnZoRlpIRmdwN2JuTklSWmpJQjJQZnZSbTNyWmdwZHp1clk4U1lFSXBvTUd0dnhjcnBtWXl4V0p3SlVJeThPMnJvV2p2SUxZdXVpRlpHWVYxbHljUGQ5Ukp4d0tGZGpHVXpXT3d4c3JSaEgxU1oxeWdFNzZxOEVjZXV1ZEJoeTRvNVZ4MEdnZDdzbVB1TTBjcVJxR0g5N1VHS2dGcUlwa3c1QzR4SEVyS21HWHJEalBLRkROS1dnWWZsR3JRQTJUcXQtSjF0ZFBOVHI5eTRvczJ4ejgzb1JuMTNFN29fTjh0dm44azV1enJiTmRJLUhzbnhrUGtFbmhhUTZVY09mQnJLRHc?oc=5"
+      "title": "2027年缺爆但瞬間豬羊變色Omdia：記憶體晶片價格2028年將下跌| 全球財經| 全球",
+      "category": "產業",
+      "sentiment": "偏空",
+      "summary": "Omdia最新報告指出記憶體價格至2028年恐面臨下跌風險，產業進入循環週期的調整預期。",
+      "source": "UDN",
+      "published_at": "2026-12-15 17:55",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NOTcxXzdIWUR2X0I3ZWFVVWFmYzNRWGhXakM2ODA4R1dPR055anRBbENqWDVUQXdoalBrOUpmTHpocWxzbXVWZEFWN3JoWEg4?oc=5"
     },
     {
       "id": "news-8",
-      "title": "亞股反彈！韓股一度漲逾2.5％ 日經收漲1118點",
-      "category": "台股",
+      "title": "甲骨文營收預測樂觀緩解投資人疑慮 美股三大指數開盤走高",
+      "category": "美股",
       "sentiment": "偏多",
-      "summary": "亞股全面反彈，南韓股市一度漲逾2.5%，日經指數也大漲收高。區域市場的強勢表現連帶提振了台股的多頭信心與資金氛圍。",
-      "source": "自由財經",
-      "published_at": "2026-12-14 14:45",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sbm9jcGktZnduR0VqdnFsY01DUjNoNGZxdnlRVnhESmJZd05HTDRsLTJzOXE2ZkRLX3Y5T3p2ejNyWklaUjAwMEhaWVQzQWFqSTlUcTRvU1ZoN1J1LWlv0gFkQVVfeXFMTlE1QVBtckFxa1VXVWt0TjJpcEdfR1hieW43MXR6X09KRkR0eDBEMnRXQjd3a0FFOHE1NHZfbjdsYUVseTBJQWNHOHdRYldlVF9sWFhzc2hnbDNmVTYxamFHT2dJQg?oc=5"
+      "summary": "甲骨文的亮眼財報預測有效緩解投資人對於AI需求枯竭的疑慮，提振市場對於後續科技財報的信心。",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-15 22:48",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOUzZyZHg4NVd2ZEFqRlEwLXBmeDBRYTRwa0tZd2k5Q2ZrZ2k2dnpsLVRtdXdUU0pFclFlTVVJY3k1T2VsVUI3VzNoNGJfYXh6M1psWmFOR01MSFVDNk9ha1lJYUttazdsR1kwUnc4dkdkWjRNNnJTc2hxMWFzSG12S1lRd1NIQ2V2dkkydFVBSzduREtqdERveUFBMm5INHBnQlhfQWJ1dnBJWU1tLWJqMmF5ZlJiWHl5N3IwVEUwMkRDQS1CTDZQQWRDVUl1eVkwZnd3dXRmOVVIMVlfZ1pCZXZNcG5acEZaUVhvcjR2d0ZlMWVyNWNvTldMMVFSZlVqRnpGbW1WZk1Ga2lWN21CWUFGamFWTVBjTDV1NVdubUJFcWpHNlVpU2lSM1E1MENNdmVONWxCRjdKOTdhT1dhdGFzUU9UaXJpMnpNNXdnbndvekg5N3VuRE1QR2wtQ1I3Z2FXYU4yNFNBd09MbU1ySl91b2ZVeWR1SmI4SHFJWkJsbkcwZGJYVjhaWkUtc3FocG5pSw?oc=5"
     }
   ]
 }
