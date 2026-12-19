@@ -11,151 +11,19 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-18",
-    "reference_weekday": "星期五",
-    "checked_at": "2026-12-18T14:40:45+08:00",
-    "window_start": "2026-12-17T14:40:45+08:00",
-    "window_end": "2026-12-18T14:40:45+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-18T14:40:45+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-19",
+    "reference_weekday": "星期六",
+    "checked_at": "2026-12-19T14:19:43+08:00",
+    "window_start": "2026-12-18T14:19:43+08:00",
+    "window_end": "2026-12-19T14:19:43+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-19T14:19:43+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
-  "has_new_video_last_24h": true,
-  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-18 09:09 台北時間）。",
-  "latest_video": {
-    "title": "2026/12/18(五)輝達狂飆12% 年底還有戲?央行全面鬆綁!房市能起死回生？【早晨財經速解讀】",
-    "short_title": "輝達狂飆12% 年底還有戲?央行全面鬆綁!房市能起死回生？",
-    "type": "直播",
-    "type_en": "live_stream",
-    "published_date": "2026-12-18",
-    "published_time_cst": "2026-12-18T09:09:56+08:00",
-    "published_display": "2026/12/18（五）09:09 上架",
-    "duration": "含 12 個官方章節",
-    "views_approx": "約 14.2 萬次（141,929 次）",
-    "youtube_url": "https://www.youtube.com/watch?v=xtm25IvPd9E",
-    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F18(%E4%BA%94)%E8%BC%9D%E9%81%94%E7%8B%82%E9%A3%8612%25%20%E5%B9%B4%E5%BA%95%E9%82%84%E6%9C%89%E6%88%B2%3F%E5%A4%AE%E8%A1%8C%E5%85%A8%E9%9D%A2%E9%AC%86%E7%B6%81!%E6%88%BF%E5%B8%82%E8%83%BD%E8%B5%B7%E6%AD%BB%E5%9B%9E%E7%94%9F%EF%BC%9F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
-    "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
-    "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
-    "core_thesis": "2026年12月18日早晨財經速解讀聚焦輝達狂飆近12%引領美股反彈，並深入探討台灣央行全面升息半碼與房市信用管制四大鬆綁措施。整體市場在流動性警報解除、老盧聽證與國安基金護盤規模檢討下，迎來年底做帳與結構性回穩的關鍵轉折。",
-    "analysis_points": [
-      {
-        "id": 1,
-        "category": "美股與AI半導體",
-        "title": "輝達狂飆近12%與美股強勢反彈",
-        "summary": "受惠於市場對AI產業链信心回溫以及老盧聽證會後管制趨嚴疑慮的緩解，美股迎來強勁反彈，半導體指數飆漲逾8.6%，輝達單日大漲11.75%，帶動科技股全面走高。",
-        "key_metrics": [
-          "輝達漲幅 11.75%",
-          "費半指數漲幅 8.65%",
-          "那斯達克漲幅 4.14%"
-        ],
-        "sentiment": "偏多"
-      },
-      {
-        "id": 2,
-        "category": "台灣房市與央行政策",
-        "title": "央行升息半碼與房市管制四大鬆綁",
-        "summary": "台灣央行於12月決議全面升息半碼，並同步祭出房市信用管制的四大鬆綁措施，旨在平衡通膨預期與房市流動性，使房市在過度收縮後得以起死回生、尋求軟著陸。",
-        "key_metrics": [
-          "央行升息半碼",
-          "房市信用管制四大鬆綁"
-        ],
-        "sentiment": "中性"
-      },
-      {
-        "id": 3,
-        "category": "總體經濟與監管風向",
-        "title": "聽證會風暴與電力資安監管",
-        "summary": "節目探討了美國商務部相關聽證會風暴、美中晶片戰後續，以及針對資料中心與AI供應鏈的電力與資安監管趨勢，提醒投資人留意合規風險與地緣政治變數。",
-        "key_metrics": [
-          "老盧聽證會重點",
-          "電力監管與資安規範"
-        ],
-        "sentiment": "觀望偏謹慎"
-      },
-      {
-        "id": 4,
-        "category": "台股大盤與政策護盤",
-        "title": "台股創高回調與國安基金動向",
-        "summary": "台股近期一度衝破3萬9千點大關卻面臨高檔震盪與流動性收縮考驗，外資法人動向分歧，市場同時關注國安基金規模檢討與護盤銀彈加碼的最新風向。",
-        "key_metrics": [
-          "加權指數收盤 38437.38點",
-          "國安基金護盤規模討論"
-        ],
-        "sentiment": "中性"
-      },
-      {
-        "id": 5,
-        "category": "投資哲學與配置",
-        "title": "你的完美投資組合實戰心法",
-        "summary": "結合庫倫‧羅奇著作《你的完美投資組合》，節目提醒投資人在面對市場劇烈波動時，應透過資產配置清理投資誤區，持盈保泰並避免盲目追高殺低。",
-        "key_metrics": [
-          "書名: 你的完美投資組合",
-          "投資心法與風控"
-        ],
-        "sentiment": "偏多"
-      }
-    ],
-    "key_data_and_perspectives": [
-      {
-        "label": "輝達單日漲幅",
-        "value": "11.75%",
-        "context": "輝達股價強彈至137.77美元，帶動費城半導體指數大漲8.65%，緩解市場對AI泡沫破裂的擔憂。"
-      },
-      {
-        "label": "台灣加權指數",
-        "value": "38437.38點",
-        "context": "台股早盤高見39409.04點後遇壓收斂，終場收漲170.15點，漲幅0.44%，交投熱絡但高檔震盪。"
-      },
-      {
-        "label": "央行貨幣政策",
-        "value": "升息半碼",
-        "context": "央行閃電升息半碼並搭配房市信用管制四大鬆綁，企圖化解房市流動性急凍並調控通膨壓力。"
-      },
-      {
-        "label": "美國10年期公債殖利率",
-        "value": "4.971%",
-        "context": "殖利率維持在相對高檔，單日上揚7.6個基點，持續牽動全球風險資產的評價本益比。"
-      }
-    ],
-    "investment_watchpoints": [
-      "留意美國AI晶片出口管制、商務部聽證會後續及相關合規風險對供應鏈的實質影響。",
-      "觀察台灣央行升息與房市鬆綁政策落地後，預售屋與房市成交量的實際回溫狀況。",
-      "追蹤外資在台股期現貨的動向與三大法人買賣超金額，評估年底作帳行情的延續性。",
-      "關注美國總經數據（如PPI、通膨預期）與聯準會後續貨幣政策基調對科技股評價的牽引。"
-    ],
-    "source_transparency": {
-      "has_full_transcript": false,
-      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
-      "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
-      "sources_referenced": [
-        "YouTube 官方頻道 RSS（Video ID: xtm25IvPd9E）",
-        "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
-        "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
-      ]
-    }
-  },
-  "recent_episodes_reference": [
-    {
-      "date": "2026-12-17",
-      "weekday": "星期四",
-      "within_24h": false,
-      "title": "2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】",
-      "type": "直播",
-      "views_approx": "約 20.1 萬次",
-      "youtube_url": "https://www.youtube.com/watch?v=j4sU9ruzsSY",
-      "brief_recap": "2026/12/17(四)節目探討反彈來襲與大空頭貝瑞翻多議題，分析美股轉折、輝達市況與美中晶片戰聽證會風暴。"
-    },
-    {
-      "date": "2026-12-16",
-      "weekday": "星期三",
-      "within_24h": false,
-      "title": "2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】",
-      "type": "直播",
-      "views_approx": "約 21.7 萬次",
-      "youtube_url": "https://www.youtube.com/watch?v=5buf2yZ8TKM",
-      "brief_recap": "2026/12/16(三)節目聚焦輝達破底危機與緩跌行情，深入解析權值股分歧、流動性收縮、11月PPI數據及台灣央行應對策略。"
-    }
-  ]
+  "has_new_video_last_24h": false,
+  "status_summary": "過去 24 小時內（12-18 14:19 ～ 12-19 14:19）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
+  "latest_video": null,
+  "recent_episodes_reference": []
 }
