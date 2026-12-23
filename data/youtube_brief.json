@@ -11,139 +11,19 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-22",
-    "reference_weekday": "星期二",
-    "checked_at": "2026-12-22T15:36:03+08:00",
-    "window_start": "2026-12-21T15:36:03+08:00",
-    "window_end": "2026-12-22T15:36:03+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-22T15:36:03+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-23",
+    "reference_weekday": "星期三",
+    "checked_at": "2026-12-23T15:18:30+08:00",
+    "window_start": "2026-12-22T15:18:30+08:00",
+    "window_end": "2026-12-23T15:18:30+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-23T15:18:30+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
-  "has_new_video_last_24h": true,
-  "status_summary": "過去 24 小時內確認有 1 支最新影片／直播更新（發布時間：2026-12-22 09:06 台北時間）。",
-  "latest_video": {
-    "title": "2026/12/22(二)2027大矛盾 AI需求無限 資金卻有限?全球資安告急 AI紅利剩多少？【早晨財經速解讀】",
-    "short_title": "2027大矛盾 AI需求無限 資金卻有限?全球資安告急 AI紅利剩多少？",
-    "type": "直播",
-    "type_en": "live_stream",
-    "published_date": "2026-12-22",
-    "published_time_cst": "2026-12-22T09:06:00+08:00",
-    "published_display": "2026/12/22（二）09:06 上架",
-    "duration": "含 10 個官方章節",
-    "views_approx": "約 12.4 萬次（124,071 次）",
-    "youtube_url": "https://www.youtube.com/watch?v=zU3G5qpZE2k",
-    "youtube_search_url": "https://www.youtube.com/results?search_query=2026%2F12%2F22(%E4%BA%8C)2027%E5%A4%A7%E7%9F%9B%E7%9B%BE%20AI%E9%9C%80%E6%B1%82%E7%84%A1%E9%99%90%20%E8%B3%87%E9%87%91%E5%8D%BB%E6%9C%89%E9%99%90%3F%E5%85%A8%E7%90%83%E8%B3%87%E5%AE%89%E5%91%8A%E6%80%A5%20AI%E7%B4%85%E5%88%A9%E5%89%A9%E5%A4%9A%E5%B0%91%EF%BC%9F%E3%80%90%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80%E3%80%91",
-    "podcast_url": "https://podcasts.apple.com/tw/podcast/id1473187214",
-    "url_note": "直連 YouTube 官方 RSS 回傳之驗證單片網址。",
-    "core_thesis": "今日游庭皓早晨財經速解讀深入探討2027年大矛盾，指出AI算力與Agent AI需求持續無限擴張，但市場面臨資金有限與槓桿洗盤的拉鋸。搭配台股加權指數今日大跌853.2點(-2.16%)收在38667.49點，顯示高檔震盪與晶片管制升級下的市場情緒轉變。",
-    "analysis_points": [
-      {
-        "id": 1,
-        "category": "市場總覽",
-        "title": "市場情緒轉變與槓桿洗盤",
-        "summary": "節目點出高檔震盪下的情緒轉變與槓桿洗盤現象，呼應今日台股大盤翻黑急跌近千點、三大法人合計賣超191.27億元的劇烈波動。",
-        "key_metrics": [
-          "台股加權指數跌幅 2.16%",
-          "三大法人合計賣超 191.27 億元"
-        ],
-        "sentiment": "觀望偏謹慎"
-      },
-      {
-        "id": 2,
-        "category": "產業動態",
-        "title": "AI需求無限與算力瓶頸",
-        "summary": "探討2027年算力需求與Agent AI發展的結構性矛盾，在資金有限的情況下，晶片出口管制再升級進一步牽動半導體供應鏈神經。",
-        "key_metrics": [
-          "台積電收盤 2145 元",
-          "費半指數下跌 0.67%"
-        ],
-        "sentiment": "中性"
-      },
-      {
-        "id": 3,
-        "category": "總體經濟",
-        "title": "衰退預期與全球資安告急",
-        "summary": "分析全球總經衰退預期與資安議題的連動，面對高利率與地緣政治干擾，風險資產面臨重新定價的壓力。",
-        "key_metrics": [
-          "美國10年期公債殖利率 5.01%",
-          "美元指數 106.28"
-        ],
-        "sentiment": "中性偏空"
-      },
-      {
-        "id": 4,
-        "category": "前瞻趨勢",
-        "title": "AI奇異點與倫理考驗",
-        "summary": "探討未來AI奇異點來臨前的技術與倫理挑戰，長期軟硬體結合仍是主軸，但短期市場需消化政策與資金面雜音。",
-        "key_metrics": [
-          "美股那斯達克上漲 0.52%",
-          "標普500指數上漲 0.66%"
-        ],
-        "sentiment": "偏多"
-      }
-    ],
-    "key_data_and_perspectives": [
-      {
-        "label": "台股加權指數表現",
-        "value": "38,667.49 點",
-        "context": "今日大跌 853.2 點，跌幅 2.16%，盤中高點為 39,538.62 點。"
-      },
-      {
-        "label": "三大法人動向",
-        "value": "-191.27 億元",
-        "context": "外資賣超 158.11 億元，投信賣超 33.28 億元，自營商買超 0.12 億元。"
-      },
-      {
-        "label": "美國10年期公債殖利率",
-        "value": "5.01%",
-        "context": "維持高檔水準，持續牽動全球股市本益比與資金流向。"
-      },
-      {
-        "label": "YouTube影片觀看熱度",
-        "value": "124,071 次觀看",
-        "context": "2026/12/22 最新一集上線後獲得高度關注與市場討論。"
-      }
-    ],
-    "investment_watchpoints": [
-      "台股能否迅速守穩重要均線與萬點整數關卡防線",
-      "外資放假前後的法人動向與期現貨結算變化",
-      "美國晶片出口管制法案後續對半導體權值股的實際衝擊",
-      "高檔融資餘額與槓桿洗盤後的籌碼沉澱狀況"
-    ],
-    "source_transparency": {
-      "has_full_transcript": false,
-      "scope_label": "YouTube 官方 RSS 標題與章節時間軸＋當日即時市場數據（由 gemini-3.5-flash-lite 彙整，無完整逐字稿）",
-      "explanation": "本摘要係直接抓取 YouTube 官方頻道 RSS 回傳之單片標題、發布時間戳記與主持人設定之官方章節時間軸，結合當日交易所行情與財經新聞整理而成，未取得完整逐字稿，絕不捏造主持人未查證之逐字原話。",
-      "sources_referenced": [
-        "YouTube 官方頻道 RSS（Video ID: zU3G5qpZE2k）",
-        "台灣證券交易所 TWSE / 櫃買中心 TPEx 公開資料",
-        "Yahoo Finance 國際指數與個股報價、Google News 繁體中文財經新聞"
-      ]
-    }
-  },
-  "recent_episodes_reference": [
-    {
-      "date": "2026-12-21",
-      "weekday": "星期一",
-      "within_24h": false,
-      "title": "2026/12/21(一)晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?【早晨財經速解讀】",
-      "type": "直播",
-      "views_approx": "約 20.9 萬次",
-      "youtube_url": "https://www.youtube.com/watch?v=WckxJjzKXDI",
-      "brief_recap": "12/21 專集聚焦晶片禁令再升級與外資放假前的台股集氣效應，探討台股挑戰四萬點的潛在賣壓與投行看法。"
-    },
-    {
-      "date": "2026-12-18",
-      "weekday": "星期五",
-      "within_24h": false,
-      "title": "2026/12/18(五)輝達狂飆12% 年底還有戲?央行全面鬆綁!房市能起死回生？【早晨財經速解讀】",
-      "type": "直播",
-      "views_approx": "約 23.4 萬次",
-      "youtube_url": "https://www.youtube.com/watch?v=xtm25IvPd9E",
-      "brief_recap": "12/18 專集探討輝達狂飆12%及央行全面鬆綁房市的後續效應，並回顧本輪回調與國安基金護盤機制。"
-    }
-  ]
+  "has_new_video_last_24h": false,
+  "status_summary": "過去 24 小時內（12-22 15:18 ～ 12-23 15:18）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
+  "latest_video": null,
+  "recent_episodes_reference": []
 }
