@@ -1,16 +1,16 @@
 // Auto-generated from data/market_brief.json & data/youtube_brief.json
 window.FINANCE_DAILY_DATA = {
-  "built_at": "2026-12-25T15:45:27+08:00",
+  "built_at": "2026-12-26T15:26:07+08:00",
   "market": {
     "meta": {
-      "as_of_date": "2026-12-25",
-      "as_of_weekday": "星期五",
-      "generated_at": "2026-12-25T15:42:24+08:00",
+      "as_of_date": "2026-12-26",
+      "as_of_weekday": "星期六",
+      "generated_at": "2026-12-26T15:19:51+08:00",
       "timezone": "Asia/Taipei (UTC+8)",
-      "date_verification_note": "本資料由雲端排程於 2026-12-25T15:42:24+08:00 自動向台灣證交所 TWSE、櫃買中心 TPEx、Yahoo Finance 與 Google News 財經 RSS 即時抓取。台股基準日 2026-12-24；美股基準日 2026-12-24。",
+      "date_verification_note": "本資料由雲端排程於 2026-12-26T15:19:51+08:00 自動向台灣證交所 TWSE、櫃買中心 TPEx、Yahoo Finance 與 Google News 財經 RSS 即時抓取。台股基準日 2026-12-24；美股基準日 2026-12-24。",
       "disclaimer": "本資料自動整理自公開交易所與財經媒體資訊，僅供市場動態參考，不構成任何投資建議。"
     },
-    "market_pulse_summary": "台股加權指數2026年12月24日大漲768.89點（+2.06%）收在38040.02點，櫃買指數小漲0.29點收290.22點，三大法人合計買超223.79億元；美股耶誕行情期間三大指數齊揚，道瓊工業指數大漲432.69點（+0.86%）收50539.15點，標普500收7430.93點，那斯達克收25187.15點，唯費城半導體指數逆勢下跌88.02點（-0.9%）收9743.25點。",
+    "market_pulse_summary": "台股最近一個交易日（2026-12-24）表現強勁，加權指數大漲 768.89 點（+2.06%）收在 38,040.02 點，三大法人合計買超 223.79 億元，其中外資大買 253 億元為主要推手。美股同日道瓊、標普 500 與那斯達克指數分別收漲 0.86%、0.71% 與 0.63%，惟受川普將簽署晶片管制法案消息影響，費城半導體指數逆勢收跌 0.90% 至 9,743.25 點。總經與大宗商品方面，美國 10 年期公債殖利率維持 5.028% 高檔，美元指數回落至 106.06，新台幣匯率報 32.983 元；黃金期貨上漲 0.78% 至每盎司 3,646.70 美元，布蘭特原油則下跌 2.68% 收 88.22 美元，比特幣同步回測至 48,979.82 美元。",
     "taiwan_market": {
       "data_date": "2026-12-24",
       "session_status": "收盤",
@@ -62,7 +62,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "台積電（2330）收在2120元，大漲55元（+2.66%），強勢帶動大盤向上攻堅。"
+          "note": "台積電（2330）收盤勁揚 55 元（+2.66%）至 2,120 元，盤中最高觸及 2,140 元，強力領漲大盤。"
         },
         {
           "ticker": "2454",
@@ -73,7 +73,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "聯發科（2330為誤植，依代號2454）收在3515元，小漲5元（+0.14%），高檔震盪整理。"
+          "note": "聯發科（2454）盤中衝高至 3,645 元後漲幅收斂，終場小漲 5 元（+0.14%）收在 3,515 元。"
         },
         {
           "ticker": "2317",
@@ -84,7 +84,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "鴻海（2317）收在225元，上漲5.5元（+2.51%），成交動能維持熱絡。"
+          "note": "鴻海（2317）收漲 5.5 元（+2.51%）報 225 元，以當日最高價作收，買盤承接力道穩健。"
         },
         {
           "ticker": "2308",
@@ -95,7 +95,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "台達電（2308）收在1035元，大漲45元（+4.55%），表現相對強勢。"
+          "note": "台達電（2308）大漲 45 元（+4.55%）收在 1,035 元，盤中一度攻抵 1,070 元，展現強勢電源與 AI 題材動能。"
         },
         {
           "ticker": "2382",
@@ -106,7 +106,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "廣達（2382）收在296元，上漲6.5元（+2.25%），AI伺服器代工買氣續航。"
+          "note": "廣達（2382）收高 6.5 元（+2.25%）至 296 元且收在當日最高點，伺服器族群走勢整齊。"
         },
         {
           "ticker": "3037",
@@ -117,36 +117,36 @@ window.FINANCE_DAILY_DATA = {
           "currency": "TWD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "欣興（3037）收在561元，大漲29元（+5.45%），載板族群買盤點火。"
+          "note": "欣興（3037）表現最為亮眼，終場大漲 29 元（+5.45%）收在 561 元，盤中最高來到 571 元。"
         }
       ],
       "sectors": {
         "strong": [
           {
-            "name": "半導體權值與封測供應鏈",
-            "summary": "受惠台積電與大型權值股強勢表態，帶動加權指數大漲逾760點，外資單周持續加碼相關績優股。"
+            "name": "AI 電源與 IC 載板供應鏈",
+            "summary": "台達電大漲 4.55%、欣興勁揚 5.45%，搭配鴻海與廣達同步收漲逾 2%，顯示台股 AI 硬體與高階載板資金動能強勁。"
           },
           {
-            "name": "AI概念與高價電子股",
-            "summary": "微軟、Google等美股科技巨頭走揚，連帶激勵台達電、欣興等供應鏈展現強勁漲勢。"
+            "name": "美國大型軟體與雲端巨頭",
+            "summary": "在費半回檔之際，微軟上漲 1.40%、Alphabet 上漲 1.21%，蘋果與 Meta 亦接近上漲 1%，成為撐起標普與那指的主力。"
           },
           {
-            "name": "大型科技權值股",
-            "summary": "美股耶誕行情帶動道瓊與那斯達克指數走高，微軟、蘋果等龍頭股表現相對穩健。"
+            "name": "貴金屬避險資產",
+            "summary": "受美元指數回落 0.29% 與政策不確定性支撐，COMEX 黃金期貨收漲 0.78% 至每盎司 3,646.70 美元。"
           }
         ],
         "weak": [
           {
-            "name": "半導體設備與美國掛牌ADR",
-            "summary": "費半指數逆勢收黑，台積電ADR與超微（AMD）股價走跌，反映川普晶片禁令對半導體的潛在壓抑。"
+            "name": "美股半導體晶片股",
+            "summary": "因川普表態將簽署晶片管制法案，費城半導體指數逆勢下跌 0.90%，超微下跌 1.34%、台積電 ADR 下跌 0.50%、博通收跌 0.32%。"
           },
           {
-            "name": "網通與特定傳產個股",
-            "summary": "部分網通個股如兆赫重摔6.71%，顯示族群內部走勢分化，投資人追高意願保守。"
+            "name": "國際原油期貨",
+            "summary": "能源板塊表現疲弱，布蘭特原油下跌 2.68% 至 88.22 美元，WTI 西德州原油同步回落 0.44% 收 80.93 美元。"
           },
           {
-            "name": "房地產相關產業",
-            "summary": "受央行鬆綁房市政策效果待觀察影響，機構預期房市難以出現V型反轉，相關產業偏向觀望。"
+            "name": "加密貨幣市場",
+            "summary": "高風險流動性指標轉弱，比特幣單日下跌 876.31 美元（-1.76%），價格回落至 48,979.82 美元。"
           }
         ]
       }
@@ -203,7 +203,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "台積電 ADR（TSM）收在348.11美元，下跌1.74美元（-0.5%），受晶片禁令傳聞影響走低。"
+          "note": "台積電 ADR（TSM）受晶片管制政策消息干擾，收跌 1.74 美元（-0.50%）報 348.11 美元。"
         },
         {
           "ticker": "NVDA",
@@ -214,7 +214,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "輝達（NVDA）收在141.83美元，上漲1.02美元（+0.72%），維持穩健盤堅態勢。"
+          "note": "輝達（NVDA）表現相對抗跌，終場上漲 1.02 美元（+0.72%）收在 141.83 美元。"
         },
         {
           "ticker": "AMD",
@@ -225,7 +225,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "超微（AMD）收在481.10美元，下跌6.52美元（-1.34%），受到半導體類股拉回拖累。"
+          "note": "超微（AMD）賣壓較重，下跌 6.52 美元（-1.34%）收報 481.10 美元，拖累費半走勢。"
         },
         {
           "ticker": "AVGO",
@@ -236,7 +236,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "博通（AVGO）收在398.38美元，小跌1.27美元（-0.32%），在平盤附近狹幅震盪。"
+          "note": "博通（AVGO）微幅拉回 1.27 美元（-0.32%），終場收在 398.38 美元。"
         },
         {
           "ticker": "META",
@@ -247,7 +247,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "Meta Platforms收在736.89美元，上漲6.67美元（+0.91%），大型科技股表現抗跌。"
+          "note": "Meta Platforms（META）上漲 6.67 美元（+0.91%）收 736.89 美元，未受荷蘭禁售智慧眼鏡新聞明顯衝擊。"
         },
         {
           "ticker": "GOOGL",
@@ -258,7 +258,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "Alphabet（GOOGL）收在292.91美元，上漲3.49美元（+1.21%），買盤青睞大型權值股。"
+          "note": "Alphabet（GOOGL）收漲 3.49 美元（+1.21%）至 292.91 美元，維持穩健多頭步調。"
         },
         {
           "ticker": "AMZN",
@@ -269,7 +269,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "亞馬遜（AMZN）收在274.21美元，上漲0.97美元（+0.35%），迎來耶誕假期前夕溫和反彈。"
+          "note": "亞馬遜（AMZN）小漲 0.97 美元（+0.35%）收 274.21 美元，走勢溫和偏多。"
         },
         {
           "ticker": "AAPL",
@@ -280,7 +280,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "蘋果（AAPL）收在345.67美元，上漲3.24美元（+0.95%），股價穩步走揚。"
+          "note": "蘋果（AAPL）上漲 3.24 美元（+0.95%）報 345.67 美元，逼近當日高點 345.83 美元。"
         },
         {
           "ticker": "MSFT",
@@ -291,7 +291,7 @@ window.FINANCE_DAILY_DATA = {
           "currency": "USD",
           "data_date": "2026-12-24",
           "session_status": "收盤",
-          "note": "微軟（MSFT）收在466.63美元，上漲6.42美元（+1.4%），領漲大型科技股族群。"
+          "note": "微軟（MSFT）在大型科技股中漲幅居前，收漲 6.42 美元（+1.40%）至 466.63 美元。"
         }
       ]
     },
@@ -305,7 +305,7 @@ window.FINANCE_DAILY_DATA = {
         "change": -0.071,
         "change_display": "-0.21%",
         "change_pct": -0.21,
-        "data_date": "2026-12-25",
+        "data_date": "2026-12-26",
         "session_status": "收盤",
         "note": "國際外匯市場即時／最新美元兌新台幣匯率參考"
       },
@@ -377,13 +377,13 @@ window.FINANCE_DAILY_DATA = {
       {
         "id": "btc",
         "name": "比特幣 (BTC/USD)",
-        "value": 49501.47,
+        "value": 48979.82,
         "unit": "USD",
-        "display_value": "$49,501.47",
-        "change": 313.97,
-        "change_display": "+0.64%",
-        "change_pct": 0.64,
-        "data_date": "2026-12-25",
+        "display_value": "$48,979.82",
+        "change": -876.31,
+        "change_display": "-1.76%",
+        "change_pct": -1.76,
+        "data_date": "2026-12-26",
         "session_status": "24H 即時",
         "note": "全球風險資產流動性風向球"
       }
@@ -391,83 +391,83 @@ window.FINANCE_DAILY_DATA = {
     "news": [
       {
         "id": "news-1",
-        "title": "台股下周不妙！川普要簽晶片禁令 台指期夜盤翻車、台積電ADR走低",
+        "title": "下周台股挫咧等？川普點頭簽晶片管制法夜盤急殺 分析師喊V轉上看42000點",
         "category": "台股",
         "sentiment": "偏空",
-        "summary": "川普即將簽署晶片禁令引發市場擔憂，導致台指期夜盤翻車且台積電ADR走低，為下週台股增添變數。",
+        "summary": "市場關注川普點頭簽署晶片管制法案對台股下周開盤的潛在衝擊，引發期貨夜盤急殺。儘管短線面臨政策面雜音，部分市場分析師仍對後續指數挑戰高點維持偏多期待。",
         "source": "Yahoo股市",
-        "published_at": "2026-12-25 10:31",
-        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQOFE1UWtUT0JyanJMaVBsaVJuTndiZmFBM3RUMlc2UVBPNHRmX29GX3NsVEgyeFBUWm9IQTNiUU80Um5iYlFhZGxJWm5MNEhFWUQya01tcXJpaUxKT2IxNGE5NXJ0bC1qWEl6ZFVjQVpkWXQwbzRpM09WODhTSEhsczNab21LTGowa1lfNi1RT3Z1MUlqRVBxR3V5Q1RqSXF0YVN0WDZ3QjNwYVRGMzEwV2JvZENKUUxEQWluZUtBVnhscm5kSEh4ajVjbWlfcDlQVUgxdmFMYlZSRHA1Mm1WQlFqUnFYOGd4SXhsMVJROGM3QURJZnJ5XzhFd08wV0FSR0ZySEhNcTVLUl9aVnV5ZGdpXzZTVE51OVdYbHZRb1FCcGluOGVmTFdjS0JhdnZldnpNRHB1ZVZuM0dJMXF3amlSY1hoQzBMRVN2YVJGM2MyUTBqNWx0a082NjRPZ0JwR2xCR1NUc2wyZ1NrcDN3dmQ0X213a0ROdHNGZ3NMbDdlNnNMdHlUMFAwQ0tqa2Y0bURwZVlHc21xdDg?oc=5"
+        "published_at": "2026-12-26 13:00",
+        "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNQ3ZxRjQ4dlYzUXFMdVZkbUt6dUEzMHMyX0YxZUN4SWZjWnFmSXE5RXR1WVl4RXhnbW5PZkJBdUVVX0lTZ1V2RkExS0k0UkEyYW1PdjBHeUpLRHpaVjNNVzlRSDBwWXFUVzZ4dkxIY0doblBBR2p5YUFzSUVwRDVIWlFSbDNDVXZfQTNFVGR3MFhTQTFwOTZfSDFyWTQ0UFZhQXBfcmI2TU5xYXIyVGFvV045U01QMlVnYWZ4bVZvb2tVbC1DNVF1dGJyd0VpVmljMi1qcnpJYUN4bFh1aVdCVDFGeDNWWmRlREY5aDlWV2hwSndoM2dyV1paRjZYa29nTTdDSXN0OGNwT3dHOXEtSFRuc1ItVzZoUGdiVnk3c0Q2TmVVWklIUklOTm9leWhSNFN6aUpIOGxfZlJ3cGd3M2hUZjJ1UW9RanN6RlJqaWlZUjNwMHgwVWgyOTFGaWpWX3I4aGhFQXhWRmFJY2t4WTVDM3dUb0lFdTBZemxLcXRnOHA3SHdiZndjSmVoUFpBS01JbjZrbE1oS0liRXc4QUJ1ZDdTaW9CbVg2Sm5RdGxtTnM4YWtUUVJGbkN3UmdOM3c?oc=5"
       },
       {
         "id": "news-2",
-        "title": "川普打破沉默！表態將簽AI晶片出口管制法案 坦言恐引發貿易戰",
-        "category": "美股",
-        "sentiment": "偏空",
-        "summary": "川普打破沉默表態將簽署AI晶片出口管制法案，並坦言此舉恐引發貿易戰，牽動全球科技股神經。",
-        "source": "鉅亨網",
-        "published_at": "2026-12-25 04:01",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fd2hQellzUDVBTmpnQUIwNlZyenRJbTZBem02bDBwYTlTZ0RRSFhHbmJ0NnBUYWRHLU9YODZpdVd4eHpXSHZ3a2dxV2pMUFU?oc=5"
-      },
-      {
-        "id": "news-3",
-        "title": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電",
-        "category": "台股",
-        "sentiment": "中性",
-        "summary": "專家分析指出台股反彈768點後尚未完全脫離險境，止跌訊號不能只單靠台積電撐盤，需觀察整體量能與結構。",
-        "source": "Yahoo股市",
-        "published_at": "2026-12-25 09:42",
-        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNDNCaGM0R0dRZmhmTWVRNnBfVjdUSTdxdUgxSjM4cVJ6TTRGaDFwTk5pd01paWlKUXB2djBvODFneTl3eWc4NGpTSlEwRlc1S1lYRno5N3h5YWd6Ym5MRVNUbzB3a3c0cDNWQUFjd1gydUJyajhYSjNjWFBEUjlTUTJuTkgzRGF4c0J6UUNISUVfWU5EZml4bkZOQ284TktnSnVTWTFja09lTHVSVHRMNVl6VmlHMXdwQ3Z0akFpS0pNZFQyOFNnUElEUElKdG9KUUhCNGQ0ODR1ZEZ6aWU3bmhqTFVGeTd4OWlzOE10dTRFM2VNa2VQU3BiMmlNejFmSkU0aDk0U2drak42a2Z4eUlfenhGa282eDYwUGlCQkVNc2FaaGIzZzlZS0hraFZpRnN0bmJyWmtDOHItcVhVelBZUnpGX3RZTDh5UUZLSDZaZExDTkJQM0E1U2xCUFo1eGtBTi14dGNPOENyMVc0WkNsZHBMSzhMNTg4LWFzWUxnVENm?oc=5"
-      },
-      {
-        "id": "news-4",
-        "title": "美股｜三大指數齊紅迎耶誕行情 為何費半翻黑沒跟到？",
-        "category": "美股",
-        "sentiment": "偏多",
-        "summary": "美股三大指數迎來耶誕行情收紅，但費城半導體指數逆勢翻黑，顯示半導體族群面臨政策面與評價面的壓力。",
-        "source": "工商時報",
-        "published_at": "2026-12-25 08:53",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rVl9vSHhoTmh1SkZfbnFBTGhWWkgxZEJIX1pEX1VGWkVaUVNYcW9WVTNTV2R1c3h2NmpFSHdQTE16a2U3VFFNSG00U3h1LUd4bkJpMk8tbHhuZEtTMFFz?oc=5"
-      },
-      {
-        "id": "news-5",
-        "title": "央行鬆綁房市也沒用？台經院劉佩真：2027房價難V轉",
-        "category": "總經",
-        "sentiment": "偏空",
-        "summary": "台經院學者劉佩真指出，即便央行先前鬆綁房市，在整體大環境與資金調節下，2027年房價恐難以出現V型反轉。",
-        "source": "Yahoo股市",
-        "published_at": "2026-12-24 12:25",
-        "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTnVoZm1ySmc3SElHWXNnZWhCMmRPMkRVbzFRLTFIZzZtQWZEVzB2azE5ZDRwUU5YVHM1bXFiNk9YaEJZTWRjWHkxNDFTaXpjNE55aC00ZE9tMXdpUmMtVEdYMU5sVjdXSWtPaXdIYnF6NEVuYkJ2OGRHY3ZPT2ZVTnRMc21HSDc4c2VObkVGQk80b1ZmUFRfdG9GUWFrdXNEeXdwRFVwRDhXUVE5NDRmcHBSa2NpTHNjdjRmT2tYMU5HOE5jLUpMNW80YzZMNUNhczhuYW9ZdHA5YkU5a1RoVnJnQmY5UFR4MkpmSHNPcTQzaGpBN2ZTcFhzMGFPSW9KN0JIdGRYUU1LWWk1UDU1ZFlEUllEU2g5QmxUWkNGUDlFRXU0TGo1NTEyaUVVdktpQzdjMTlkZHVPY0thb2ZGdVJsWFNaYTJSRHZJY1dVY1dYUV9ReXctYjlWWkxtUQ?oc=5"
-      },
-      {
-        "id": "news-6",
-        "title": "女股神二度加碼台積電！方舟投資再砸近3億買2.5萬股 本月累計投入逾6億",
-        "category": "美股",
-        "sentiment": "偏多",
-        "summary": "方舟投資（ARK）女股神二度加碼台積電，本月累計投入金額已逾6億元，顯示國際資金仍看好其長線長期價值。",
-        "source": "Yahoo股市",
-        "published_at": "2026-12-25 13:22",
-        "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQWFhDR2tGRTBWZU1wRDZuS2d4R2Fsb3hYQTVfc2FEOHpWUmxMTTRmTzFud2JfcEZGY01XUHBxdGJISUFid0VCSTB1b3ZfdVpfOGJBaHNkTHR0dVRKUVlnOGtRQlAyNEYtNG82cEpjRHVEUWZ2WWJobEU2OWRhZThZelVzSVROS0VNbHVDbTVtZTE5dXc3UGJBbmREVF9PNTFrZkhVTmhrS0V0VmQ3QWNzVU9Ha2ZrNlk4NkUzYUdJZFZ4UmdkTE9WaFZXVl9LMlFuemMtSDZtTnJERXctcTZBSjI3WVphM3hvaldIaW9SUUNLa2REejlwaDZndS1pa1ViazZDUGxYYVcyLVA2ekVwTlhwbWdmNnJuLTc1akJWV2txWXdTNm81QkdMWjI2ZEZwYVNPbVk5cndqcUctTVB4VjlsTnJzNW56YWlRRkVEQkg3SnJmRHQ5SENTXzhqT2QzYTFyc2licUFDc1ZWQk9JQ2xLS2hKME9oQVRpR2I5SWRsNFBvOXA4RXFwNDhLYU9ZcDZVZVp2emJXYUp6RFVaTjdKWUtDTWQzVUFsYnJjaUdpRzItdVR6VGxjRjRSQTR2?oc=5"
-      },
-      {
-        "id": "news-7",
         "title": "外資單周狂買台股逾700億 15檔績優股名單曝光台光電、奇鋐入列- 日報",
-        "category": "產業",
+        "category": "台股",
         "sentiment": "偏多",
-        "summary": "外資單周瘋狂買超台股逾700億元，台光電、奇鋐等績優AI供應鏈大廠名列其中，成為法人資金點火焦點。",
+        "summary": "外資近一週大舉回補台股逾 700 億元，光 12 月 24 日單日買超即達 253 億元。資金明顯鎖定具基本面支撐與 AI 散熱、銅箔基板等績優族群，台光電與奇鋐等標的備受法人關注。",
         "source": "工商時報",
         "published_at": "2026-12-25 03:00",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xN2h1Snc5T1FTUlM5dFM5b1Y0bm5wSjktZEtKMkczd0ZwVUtqT1dhdGg3Q1pRX0UyRHpobWNuX3F2NW9oRmdDWnA1VlljOUNPNHpKMEJtY3lCTkx5bVhV?oc=5"
       },
       {
-        "id": "news-8",
-        "title": "阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩",
-        "category": "科技AI",
+        "id": "news-3",
+        "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低",
+        "category": "美股",
+        "sentiment": "偏空",
+        "summary": "美股最近一個交易日呈現科技大型股撐盤、半導體轉弱格局，主要因川普宣布將簽署晶片管制法案。該消息導致費城半導體指數翻黑收跌 0.90%，台積電 ADR 亦小幅收低 0.50%。",
+        "source": "自由財經",
+        "published_at": "2026-12-25 06:01",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5"
+      },
+      {
+        "id": "news-4",
+        "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
+        "category": "美股",
         "sentiment": "中性",
-        "summary": "阮慕驊點出AI最大隱憂，雖然台積電訂單滿到2027年，但仍須留意未來供應鏈從缺貨走向過剩的風險。",
-        "source": "Yahoo股市",
-        "published_at": "2026-12-25 07:45",
-        "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQd2JIaF9WdGhfYWhQZjI3UnBHSE8zT2dOMUlEU1JsLWllOVJBTi00TG9tdEtITW5HUl9yMDB0RG1FQnpmSFFMdVFJRk1YMHNGWF9GT1pHc3BRTk5oRkNZZ0lGWVV5dTdvWE01emNIdG14Vnd1ZTFkc0hjblZYTWQtQUdXZ3V0X3N4dENsZEtTVExZOGVzbFhFbHl6TGNweEJnYi1KVFJ0ZmYtVU54aERtel9WeF93ZFg4YVdBNFZNY2RZbGExVWNSbTJjY0lWaHprUU14ZGd6ejYtbGk3Qjh1WEljbVdmVTJyWjVSUzNtY1EwZzVndm9BaXlYdG9QbXVPQnRLc1B4N1Vod1ZIYlpKTW9YWERpX1l2c2RrTzJxWElmXzJyRTA2NFhSbTlBbEJ6WU1QSnRJb2FqREFlTWc3ZVdQYjJCWlVQOEF4Z3h5dExVTTVwYlQ2NEJoMVpQRGd4aGdJNEt1dnJwU1VHQWxWTkVnQ3RZU2s4d2JMR180NEdQU0trX045WVktYnJyTHBoWE9QdVhVTlhRalgtQzBTV0diODV2V3VXYmgwSmdBX1l5c1lkZHJjaVV3eUdQWHYyWVE?oc=5"
+        "summary": "華爾街機構對 2027 年美股走勢看法呈現明顯分歧，樂觀派將標普 500 指數目標價最高上看 9,000 點。然而市場仍高度警惕 AI 投資泡沫疑慮，以及在美債殖利率高掛 5% 環境下的聯準會利率路徑。",
+        "source": "鉅亨網",
+        "published_at": "2026-12-25 13:10",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16bFNrZVhpREM4MHFMMXpNbUhGeWlBLXRRdEhSMVF0cEVuUllmZXY4cXhvcVVZeWJDektBcG1IU1RGeFJtV091bzlEMVAwVVE?oc=5"
+      },
+      {
+        "id": "news-5",
+        "title": "2027年台股最高上看5.5萬點！4大投顧看好「這時」見高點曝明年布局攻略- 證券",
+        "category": "台股",
+        "sentiment": "偏多",
+        "summary": "四大投顧發布 2027 年台股展望報告，在企業獲利成長與 AI 產業趨勢延續下，市場對中長線指數區間抱持樂觀預期，並點出明年高點落點與核心配置方向供投資人參考。",
+        "source": "工商時報",
+        "published_at": "2026-12-26 11:36",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Fem5NUW9OTkNFQk9BOXBLN0ZxNm1tamVaRjNod0dZbVpCbERjM1R2ZXprUkxKWC1qemVrcE9acWE4Z0hMNWp4SndvMVlDRUM0VmtCX3p0NWxoTUpqcEpz?oc=5"
+      },
+      {
+        "id": "news-6",
+        "title": "紐時揭中國獵取晶片3手法 台灣出口管制得跟上美國腳步？",
+        "category": "產業",
+        "sentiment": "偏空",
+        "summary": "外媒報導揭露中國透過多種途徑繞道取得高階晶片，引發美方與供應鏈高度警戒。隨著美國晶片出口管制持續收緊，台灣半導體產業鏈在出口合規與政策配合上也面臨更多檢視。",
+        "source": "UDN",
+        "published_at": "2026-12-26 09:30",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOZlpyNkMteWhVcWs2MGM4ZVBlTmFmZ2JwR2g3QVctcTJ5amtiY0VHWTVUZ0ZEZGoyMTdjV25PR2dySmhaMXVXNGE2eWVHR0p60gFWQVVfeXFMT1R2VW4tcDctWVAtMWI4TGRPdklCd3ZIYnRLVUhZb0o2QmYtQXVvZm0taFh6SmlEUElHWVplbHN6Q0NGbkgxUXkxeGd6WVIxUl9NOThFM1E?oc=5"
+      },
+      {
+        "id": "news-7",
+        "title": "Anthropic證明更強模型也能更省錢？新模型Opus 5.6單項任務成本大降88%",
+        "category": "科技AI",
+        "sentiment": "偏多",
+        "summary": "AI 模型競爭進入效率與成本優化新階段，Anthropic 推出新模型 Opus 5.6，顯示單項任務運算成本大幅降低 88%。模型推理成本的顯著下降，有助於加速企業端 AI 應用普及與商業化落地。",
+        "source": "鉅亨網",
+        "published_at": "2026-12-26 07:11",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GX3ZlckpBUjhxYThWOHVYaUZ0aUhXQ0ZESzRNSkR0TVUtcEpzNF9Ga3JCX1hOSVFLb1VyUUhKbzJjLThhelY0MEdmSWluRzQ?oc=5"
+      },
+      {
+        "id": "news-8",
+        "title": "台積電法說會1／14登場！Q4 EPS估衝30元 3大焦點一次看- 日報",
+        "category": "台股",
+        "sentiment": "偏多",
+        "summary": "市場焦點轉向即將在 1 月 14 日登場的台積電法說會，法人預估其第四季每股盈餘有望挑戰 30 元水準。會中關於先進製程產能擴張、資本支出規劃及出口管制影響將成為牽動台股年初走勢的關鍵。",
+        "source": "工商時報",
+        "published_at": "2026-12-25 03:00",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05Mkt6YjFXSHVkblc3Z0NYekF5ZHhVLS1ENTg3XzI1MjNnZndYU1VaeE5VRGZxUzVTMWpibTRUNzVLWUo0OTNYTFZOOU9vb2JRM3BQTG1aRDk4LTJSVXhN?oc=5"
       }
     ]
   },
@@ -484,19 +484,19 @@ window.FINANCE_DAILY_DATA = {
       "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
     },
     "check_metadata": {
-      "reference_date": "2026-12-25",
-      "reference_weekday": "星期五",
-      "checked_at": "2026-12-25T15:42:24+08:00",
-      "window_start": "2026-12-24T15:42:24+08:00",
-      "window_end": "2026-12-25T15:42:24+08:00",
-      "date_verification_note": "由 GitHub Actions 於 2026-12-25T15:42:24+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+      "reference_date": "2026-12-26",
+      "reference_weekday": "星期六",
+      "checked_at": "2026-12-26T15:19:51+08:00",
+      "window_start": "2026-12-25T15:19:51+08:00",
+      "window_end": "2026-12-26T15:19:51+08:00",
+      "date_verification_note": "由 GitHub Actions 於 2026-12-26T15:19:51+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
       "tabs_checked": [
         "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
         "YouTube 直播與影片最新上架時間戳記"
       ]
     },
     "has_new_video_last_24h": false,
-    "status_summary": "過去 24 小時內（12-24 15:42 ～ 12-25 15:42）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
+    "status_summary": "過去 24 小時內（12-25 15:19 ～ 12-26 15:19）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
     "latest_video": null,
     "recent_episodes_reference": []
   }
