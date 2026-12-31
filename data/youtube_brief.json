@@ -11,19 +11,19 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-30",
-    "reference_weekday": "星期三",
-    "checked_at": "2026-12-30T15:58:10+08:00",
-    "window_start": "2026-12-29T15:58:10+08:00",
-    "window_end": "2026-12-30T15:58:10+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-30T15:58:10+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2026-12-31",
+    "reference_weekday": "星期四",
+    "checked_at": "2026-12-31T15:58:55+08:00",
+    "window_start": "2026-12-30T15:58:55+08:00",
+    "window_end": "2026-12-31T15:58:55+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2026-12-31T15:58:55+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
   "has_new_video_last_24h": false,
-  "status_summary": "過去 24 小時內（12-29 15:58 ～ 12-30 15:58）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
+  "status_summary": "過去 24 小時內（12-30 15:58 ～ 12-31 15:58）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
   "latest_video": null,
   "recent_episodes_reference": []
 }
