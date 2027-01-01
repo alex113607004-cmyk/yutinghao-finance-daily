@@ -11,19 +11,40 @@
     "apple_podcasts_url": "https://podcasts.apple.com/tw/podcast/id1473187214"
   },
   "check_metadata": {
-    "reference_date": "2026-12-31",
-    "reference_weekday": "星期四",
-    "checked_at": "2026-12-31T15:58:55+08:00",
-    "window_start": "2026-12-30T15:58:55+08:00",
-    "window_end": "2026-12-31T15:58:55+08:00",
-    "date_verification_note": "由 GitHub Actions 於 2026-12-31T15:58:55+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
+    "reference_date": "2027-01-01",
+    "reference_weekday": "星期五",
+    "checked_at": "2027-01-01T16:27:54+08:00",
+    "window_start": "2026-12-31T16:27:54+08:00",
+    "window_end": "2027-01-01T16:27:54+08:00",
+    "date_verification_note": "由 GitHub Actions 於 2027-01-01T16:27:54+08:00 自動連線 YouTube 官方 Atom RSS（頻道 ID：UC0lbAQVpenvfA2QqzsRtL_g）精確核對影片發布時間戳記。",
     "tabs_checked": [
       "YouTube 官方頻道 Atom RSS Feed (UC0lbAQVpenvfA2QqzsRtL_g)",
       "YouTube 直播與影片最新上架時間戳記"
     ]
   },
   "has_new_video_last_24h": false,
-  "status_summary": "過去 24 小時內（12-30 15:58 ～ 12-31 15:58）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
+  "status_summary": "過去 24 小時內（12-31 16:27 ～ 01-01 16:27）YouTube 頻道「游庭皓的財經皓角」無新影片更新（可能為週末休播或尚未開播）。",
   "latest_video": null,
-  "recent_episodes_reference": []
+  "recent_episodes_reference": [
+    {
+      "date": "2026-12-31",
+      "weekday": "星期四",
+      "within_24h": false,
+      "title": "2026/12/31(四)還是正報酬!美股四年牛市 2027AI 盛宴誰買單?台美同步陷入錢荒電荒?【早晨財經速解讀】",
+      "type": "直播",
+      "views_approx": "約 15.4 萬次",
+      "youtube_url": "https://www.youtube.com/watch?v=vvB-e16OOd4",
+      "brief_recap": "2026/12/31 集數探討 2026 年美股正報酬與四年牛市背景下的 2027 年 AI 買單來源，從 Fed 會議紀要切入美國與台灣同步面臨的缺錢、缺電與缺水挑戰，並延伸追蹤美股選後格局與台灣對外投資潮。"
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "within_24h": false,
+      "title": "2026/12/30(三)標普死亡交叉 美債回5%!2027年資金大考驗 全球經濟被綁架?【早晨財經速解讀】",
+      "type": "直播",
+      "views_approx": "約 17.4 萬次",
+      "youtube_url": "https://www.youtube.com/watch?v=wqxVl7tkrzw",
+      "brief_recap": "2026/12/30 集數聚焦標普出現死亡交叉與美債殖利率重返 5% 關卡對 2027 年資金面的考驗，深入解析融資成本上升、舉債挑戰、AI 通膨壓力、房市疲態與 K 型資產分化現象。"
+    }
+  ]
 }
